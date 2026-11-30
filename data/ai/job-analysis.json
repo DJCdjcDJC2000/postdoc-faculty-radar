@@ -4054,5 +4054,63 @@
     "riskZh": "尚未完成 DeepSeek 深度分析；申请前需要核验官方原文、截止日期和材料要求。",
     "nextStepZh": "先入库观察，除非后续出现强方向匹配信号。",
     "depth": "brief"
+  },
+  "9e44649b29037bbd": {
+    "status": "deepseek",
+    "generatedAt": "2026-11-30T09:46:23.489Z",
+    "jobFingerprint": "B|64|Global · 博后 · computational mathematics / statistics|core|computational mathematics|statistics",
+    "notice": "AI 辅助生成，需核验",
+    "summaryZh": "圣母大学应用与计算数学及统计系通过 MathJobs.org 发布的 Society of Science Fellows 博士后岗位（编号 SSFPOSTDOC26），截止日期为 2026-11-30。公开信息仅包含岗位名称、所属机构、学科方向与截止日期，未提供薪酬、任期、教学负担、申请材料清单等细节。",
+    "tagsZh": [
+      "博士后",
+      "应用与计算数学",
+      "统计学",
+      "圣母大学",
+      "MathJobs.org",
+      "Society of Science Fellows"
+    ],
+    "positiveZh": [
+      "依托圣母大学应用与计算数学及统计系，学科方向与计算数学、统计学关键词匹配",
+      "Society of Science Fellows 属于有明确命名的博士后项目，通常具备一定的机构资源支持",
+      "截止日期较晚（2026-11-30），准备时间相对充裕"
+    ],
+    "negativeZh": [
+      "公开信息缺少薪酬、任期长度、教学与科研职责比例等关键条款",
+      "未列出申请材料清单、推荐信要求与遴选流程",
+      "岗位描述中同时混入其他教职招聘条目，信息颗粒度较低"
+    ],
+    "riskZh": "尚未完成 DeepSeek 深度分析；申请前需要核验官方原文、截止日期和材料要求。",
+    "nextStepZh": "优先打开官方链接，确认 host、申请材料和时间线。",
+    "depth": "basic"
+  },
+  "5df2d0084c158fec": {
+    "status": "deepseek",
+    "generatedAt": "2026-11-30T09:46:23.489Z",
+    "jobFingerprint": "C|57|Europe · 研究工程岗 · simulation|core|simulation",
+    "notice": "AI 辅助生成，需核验",
+    "summaryZh": "马德里卡洛斯三世大学（Universidad Carlos III de Madrid）通过 EURAXESS Jobs 发布兼职技术研究岗位，方向为 6G 感知系统的信号处理、仿真与校准，隶属 DISCO6G-CM 项目（面向先进场景的传感器与通信开发与集成）。岗位截止日期为 2026-12-10。公开信息仅含标题、机构、项目名与兼职性质，未提供具体职责、薪酬、合同期限与申请条件。",
+    "tagsZh": [
+      "6G感知",
+      "信号处理",
+      "仿真",
+      "校准",
+      "传感器与通信集成",
+      "西班牙"
+    ],
+    "positiveZh": [
+      "方向聚焦 6G 感知与通信一体化，属通信与感知交叉前沿领域",
+      "岗位强调信号处理、仿真与校准，技能可迁移性强",
+      "依托西班牙公立研究型大学，项目背景明确（DISCO6G-CM）",
+      "兼职性质可能便于与在读学业或其他研究任务并行"
+    ],
+    "negativeZh": [
+      "公开信息未说明薪酬、合同期限与工作时长，兼职可能意味着收入与福利有限",
+      "未列出具体申请条件、学历要求与所需技能细节",
+      "未说明是否支持签证或搬迁，国际申请人需自行确认",
+      "仅匹配到 simulation 一个关键词，与个人背景的契合度信息不足"
+    ],
+    "riskZh": "尚未完成 DeepSeek 深度分析；申请前需要核验官方原文、截止日期和材料要求。",
+    "nextStepZh": "先入库观察，除非后续出现强方向匹配信号。",
+    "depth": "basic"
   }
 }

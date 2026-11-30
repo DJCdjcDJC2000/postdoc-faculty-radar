@@ -1,24 +1,25 @@
-# 职业雷达周报 · 2026-11-23
+# 职业雷达周报 · 2026-11-30
 
-- 本周新增：5
+- 本周新增：1
 - 本周更新：0
-- 本周失效：3
-- A/B 高匹配：4
-- 30 天内截止：0
+- 本周失效：8
+- A/B 高匹配：5
+- 30 天内截止：2
 - 学术候选池：132
-- 完整公开档案：124
+- 完整公开档案：125
 - 导师组 / 青年学者：52 / 84
 
 ## 本周变化
 
-- **本周新增** [博士后-分布式统计学习、联邦学习与分布式优化方向 25-40万/年 博士研究生 若干人 中国科学院数学与系统科学研究院李韬课题组 北京](https://www.gaoxiaojob.com/job/detail/2345728.html) · 高校人才网 · Mainland China · C 50
-- **本周新增** [博士后-智慧能源系统能量管理、能源市场预测与优化调度等 25-40万/年 博士研究生 若干人 中国科学院数学与系统科学研究院李韬课题组 北京](https://www.gaoxiaojob.com/job/detail/2345729.html) · 高校人才网 · Mainland China · C 50
-- **已失效/已截止** [Assistant Professor in Applied Mathematics/Statistics](https://www.jobs.ac.uk/job/DTR697/assistant-professor-in-applied-mathematics-statistics) · jobs.ac.uk Mathematics · United Kingdom · C 44
-- **已失效/已截止** [JOHNVONNEUMANNFELLOWSHIP2027](https://www.mathjobs.org/jobs?joblst-1902-29209=) · MathJobs.org · Global · C 48
-- **已失效/已截止** [Faculty Position in Applied Mathematics (Any Rank)](https://www.jobs.ac.uk/job/DTR404/faculty-position-in-applied-mathematics-any-rank) · jobs.ac.uk Mathematics · United Kingdom · C 43
-- **本周新增** [Analysis and PDE Seminar](https://www.math.cuhk.edu.hk/research/analysis-and-pde-seminar) · CUHK Mathematics Career Opportunities · Hong Kong · B 65
-- **本周新增** [Hong Kong PhD Fellowship Scheme (HKPFS)](https://www.math.cuhk.edu.hk/postgraduates/financial-aid/hong-kong-phd-fellowship-scheme-hkpfs) · CUHK Mathematics Career Opportunities · Hong Kong · C 55
-- **本周新增** [Hong Kong PhD Fellowship Scheme](https://www.math.cuhk.edu.hk/postgraduates/research-programmes/hong-kong-phd-fellowship-scheme) · CUHK Mathematics Career Opportunities · Hong Kong · C 55
+- **本周新增** [SSFPOSTDOC26](https://www.mathjobs.org/jobs?joblst-481-28871=) · MathJobs.org · Global · B 64
+- **已失效/已截止** [Research Engineer / Technical Research Assistant in Signal Processing, Simulation and Calibration for 6G Sensing Systems](https://euraxess.ec.europa.eu/jobs/483198) · EURAXESS Jobs · Europe · C 57
+- **已失效/已截止** [博士后-大数据分析、智能决策与供应链运筹优化 33万/年 博士研究生 若干人 深圳大学经济学院 深圳](https://www.gaoxiaojob.com/job/detail/2351658.html) · 高校人才网 · Mainland China · B 65
+- **已失效/已截止** [博士后-供应链ESG与低碳智慧物流体系 33万/年 博士研究生 若干人 深圳大学经济学院 深圳](https://www.gaoxiaojob.com/job/detail/2351661.html) · 高校人才网 · Mainland China · C 50
+- **已失效/已截止** [博士后-低空物流专家智能体与垂域AI模型 33万/年 博士研究生 若干人 深圳大学经济学院 深圳](https://www.gaoxiaojob.com/job/detail/2351660.html) · 高校人才网 · Mainland China · C 46
+- **已失效/已截止** [博士后-跨境多式联运与全球供应链韧性 33万/年 博士研究生 若干人 深圳大学经济学院 深圳](https://www.gaoxiaojob.com/job/detail/2351659.html) · 高校人才网 · Mainland China · C 45
+- **已失效/已截止** [博士后-数字经济理论与供应链平台生态治理 33万/年 博士研究生 若干人 深圳大学经济学院 深圳](https://www.gaoxiaojob.com/job/detail/2351662.html) · 高校人才网 · Mainland China · C 45
+- **已失效/已截止** [博士后-分布式统计学习、联邦学习与分布式优化方向 25-40万/年 博士研究生 若干人 中国科学院数学与系统科学研究院李韬课题组 北京](https://www.gaoxiaojob.com/job/detail/2345728.html) · 高校人才网 · Mainland China · C 50
+- **已失效/已截止** [博士后-智慧能源系统能量管理、能源市场预测与优化调度等 25-40万/年 博士研究生 若干人 中国科学院数学与系统科学研究院李韬课题组 北京](https://www.gaoxiaojob.com/job/detail/2345729.html) · 高校人才网 · Mainland China · C 50
 
 ## 学术人物建设
 
@@ -43,7 +44,6 @@
 
 - 正常或有结果：4/20
 - 抓取失败：Academic Positions · HTTP 403
-- 抓取失败：HKUST Mathematics Employment · fetch failed
 - 抓取失败：NTU Careers · HTTP 429
 - 抓取失败：Huawei Noah's Ark Lab · fetch failed
 

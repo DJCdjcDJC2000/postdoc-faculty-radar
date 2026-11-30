@@ -50,12 +50,12 @@
     }
   },
   "metadata": {
-    "generatedAt": "2026-11-29T08:41:32.703Z",
+    "generatedAt": "2026-11-30T09:46:05.611Z",
     "offline": false,
-    "jobCount": 75,
-    "alertCount": 4,
+    "jobCount": 76,
+    "alertCount": 5,
     "sourceCount": 20,
-    "builtAt": "2026-11-29T08:41:51.291Z",
+    "builtAt": "2026-11-30T09:46:51.476Z",
     "mode": "public",
     "title": "博后教职职业情报门户",
     "publicBuild": true
@@ -79,13 +79,13 @@
     "careerPlanSummaryZh": "重点覆盖欧洲、香港、新加坡、内地和大厂研究岗，适用于应用数学、优化与科学计算方向的 PhD/Postdoc。"
   },
   "metrics": {
-    "totalJobs": 9,
+    "totalJobs": 10,
     "archivedJobs": 66,
-    "newJobs": 0,
+    "newJobs": 1,
     "updatedJobs": 0,
     "expiredJobs": 8,
-    "highMatchJobs": 4,
-    "dueSoonJobs": 1,
+    "highMatchJobs": 5,
+    "dueSoonJobs": 2,
     "activeSources": 4,
     "totalSources": 20,
     "peopleCount": 14,
@@ -126,7 +126,7 @@
       "trust": "lead",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-11-29T08:41:32.703Z",
+      "createdAt": "2026-11-30T09:46:05.611Z",
       "id": "c4f0adb87a8dfd89",
       "matchScore": 100,
       "priority": "A",
@@ -147,11 +147,11 @@
       "roleLabelZh": "博后",
       "sourceTrustLabelZh": "线索待核验",
       "simpleReason": "Global · 博后 · complementarity / stochastic complementarity",
-      "updatedAt": "2026-11-29T08:41:32.703Z",
+      "updatedAt": "2026-11-30T09:46:05.611Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-11-29T08:41:32.703Z",
+      "lastSeenAt": "2026-11-30T09:46:05.611Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -200,7 +200,7 @@
       "trust": "official",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-11-29T08:41:32.703Z",
+      "createdAt": "2026-11-30T09:46:05.611Z",
       "id": "1411a9a5c5c5768d",
       "matchScore": 74,
       "priority": "B",
@@ -213,11 +213,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Europe · Fellowship · scientific computing / applied mathematics",
-      "updatedAt": "2026-11-29T08:41:32.703Z",
+      "updatedAt": "2026-11-30T09:46:05.611Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-11-29T08:41:32.703Z",
+      "lastSeenAt": "2026-11-30T09:46:05.611Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -644,7 +644,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "official",
-      "fetchedAt": "2026-11-29T08:41:32.703Z",
+      "fetchedAt": "2026-11-30T09:46:05.611Z",
       "id": "e8c1c3510e8bd648",
       "matchScore": 65,
       "priority": "B",
@@ -656,11 +656,11 @@
       "roleLabelZh": "博后",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · 博后 · PDE",
-      "updatedAt": "2026-11-29T08:41:32.703Z",
+      "updatedAt": "2026-11-30T09:46:05.611Z",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-11-17T09:10:02.476Z",
-      "lastSeenAt": "2026-11-29T08:41:32.703Z",
+      "lastSeenAt": "2026-11-30T09:46:05.611Z",
       "lastChangedAt": "2026-11-17T09:10:02.476Z",
       "changeType": null,
       "archivedAt": null,
@@ -776,6 +776,82 @@
       }
     },
     {
+      "title": "SSFPOSTDOC26",
+      "institution": "MathJobs.org",
+      "department": "",
+      "region": "Global",
+      "country": "Global",
+      "roleType": "postdoc",
+      "track": "academia",
+      "sourceName": "MathJobs.org",
+      "sourceId": "mathjobs",
+      "sourceUrl": "https://www.mathjobs.org/jobs?joblst-481-28871=",
+      "originalSourceUrl": "https://www.mathjobs.org/jobs",
+      "description": "SSFPOSTDOC26 University of Notre Dame, Applied and Computational Math and Statistics [SSFPOSTDOC26] SOCIETY OF SCIENCE FELLOWS (deadline 2026/11/30 11:59PM) [TTT26] Instructor/Assistant/Associate/Full Professor in Applied and Computational Mathematics and Statistics - Multiple Positions (deadline 2026/11/30 11:59PM) https://www.mathjobs.org/jobs?joblst-481-28871=",
+      "keywords": [
+        "computational mathematics"
+      ],
+      "deadline": "2026-11-30",
+      "fieldRelevantSource": true,
+      "status": "active",
+      "trust": "academic_board",
+      "fetchedAt": "2026-11-30T09:46:05.611Z",
+      "id": "9e44649b29037bbd",
+      "matchScore": 64,
+      "priority": "B",
+      "matchedKeywords": [
+        "computational mathematics",
+        "statistics"
+      ],
+      "negativeKeywords": [],
+      "relevance": "core",
+      "roleLabelZh": "博后",
+      "sourceTrustLabelZh": "权威平台",
+      "simpleReason": "Global · 博后 · computational mathematics / statistics",
+      "updatedAt": "2026-11-30T09:46:05.611Z",
+      "lifecycleStatus": "active",
+      "lifecycleLabelZh": "当前有效",
+      "firstSeenAt": "2026-11-30T09:46:05.611Z",
+      "lastSeenAt": "2026-11-30T09:46:05.611Z",
+      "lastChangedAt": "2026-11-30T09:46:05.611Z",
+      "changeType": "new",
+      "archivedAt": null,
+      "stale": false,
+      "ai": {
+        "status": "deepseek",
+        "generatedAt": "2026-11-30T09:46:23.489Z",
+        "jobFingerprint": "B|64|Global · 博后 · computational mathematics / statistics|core|computational mathematics|statistics",
+        "notice": "AI 辅助生成，需核验",
+        "summaryZh": "圣母大学应用与计算数学及统计系通过 MathJobs.org 发布的 Society of Science Fellows 博士后岗位（编号 SSFPOSTDOC26），截止日期为 2026-11-30。公开信息仅包含岗位名称、所属机构、学科方向与截止日期，未提供薪酬、任期、教学负担、申请材料清单等细节。",
+        "tagsZh": [
+          "博士后",
+          "应用与计算数学",
+          "统计学",
+          "圣母大学",
+          "MathJobs.org",
+          "Society of Science Fellows"
+        ],
+        "positiveZh": [
+          "依托圣母大学应用与计算数学及统计系，学科方向与计算数学、统计学关键词匹配",
+          "Society of Science Fellows 属于有明确命名的博士后项目，通常具备一定的机构资源支持",
+          "截止日期较晚（2026-11-30），准备时间相对充裕"
+        ],
+        "negativeZh": [
+          "公开信息缺少薪酬、任期长度、教学与科研职责比例等关键条款",
+          "未列出申请材料清单、推荐信要求与遴选流程",
+          "岗位描述中同时混入其他教职招聘条目，信息颗粒度较低"
+        ],
+        "riskZh": "尚未完成 DeepSeek 深度分析；申请前需要核验官方原文、截止日期和材料要求。",
+        "nextStepZh": "优先打开官方链接，确认 host、申请材料和时间线。",
+        "depth": "basic"
+      },
+      "freshness": {
+        "type": "new",
+        "labelZh": "本周新增",
+        "highlighted": true
+      }
+    },
+    {
       "title": "RGC Junior Research Fellow Scheme",
       "institution": "University Grants Committee / Research Grants Council",
       "department": "Hong Kong UGC-funded universities",
@@ -795,7 +871,7 @@
       "trust": "official",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-11-29T08:41:32.703Z",
+      "createdAt": "2026-11-30T09:46:05.611Z",
       "id": "576a05e8b695f331",
       "matchScore": 64,
       "priority": "B",
@@ -805,11 +881,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · Fellowship",
-      "updatedAt": "2026-11-29T08:41:32.703Z",
+      "updatedAt": "2026-11-30T09:46:05.611Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-11-29T08:41:32.703Z",
+      "lastSeenAt": "2026-11-30T09:46:05.611Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -857,7 +933,7 @@
       "trust": "official",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-11-29T08:41:32.703Z",
+      "createdAt": "2026-11-30T09:46:05.611Z",
       "id": "bbac44b5da0bc36a",
       "matchScore": 64,
       "priority": "B",
@@ -867,11 +943,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Singapore · Fellowship",
-      "updatedAt": "2026-11-29T08:41:32.703Z",
+      "updatedAt": "2026-11-30T09:46:05.611Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-11-29T08:41:32.703Z",
+      "lastSeenAt": "2026-11-30T09:46:05.611Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -1140,7 +1216,7 @@
       "trust": "official",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-11-29T08:41:32.703Z",
+      "createdAt": "2026-11-30T09:46:05.611Z",
       "id": "e1e5047f5f87635e",
       "matchScore": 59,
       "priority": "C",
@@ -1150,11 +1226,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Europe · Fellowship",
-      "updatedAt": "2026-11-29T08:41:32.703Z",
+      "updatedAt": "2026-11-30T09:46:05.611Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-11-29T08:41:32.703Z",
+      "lastSeenAt": "2026-11-30T09:46:05.611Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -1302,18 +1378,34 @@
       "archivedAt": "2026-11-27T09:38:34.858Z",
       "stale": false,
       "ai": {
-        "status": "rule_fallback",
+        "status": "deepseek",
+        "generatedAt": "2026-11-30T09:46:23.489Z",
+        "jobFingerprint": "C|57|Europe · 研究工程岗 · simulation|core|simulation",
         "notice": "AI 辅助生成，需核验",
-        "summaryZh": "Europe · 研究工程岗 · simulation",
+        "summaryZh": "马德里卡洛斯三世大学（Universidad Carlos III de Madrid）通过 EURAXESS Jobs 发布兼职技术研究岗位，方向为 6G 感知系统的信号处理、仿真与校准，隶属 DISCO6G-CM 项目（面向先进场景的传感器与通信开发与集成）。岗位截止日期为 2026-12-10。公开信息仅含标题、机构、项目名与兼职性质，未提供具体职责、薪酬、合同期限与申请条件。",
         "tagsZh": [
-          "simulation"
+          "6G感知",
+          "信号处理",
+          "仿真",
+          "校准",
+          "传感器与通信集成",
+          "西班牙"
         ],
         "positiveZh": [
-          "Europe · 研究工程岗 · simulation"
+          "方向聚焦 6G 感知与通信一体化，属通信与感知交叉前沿领域",
+          "岗位强调信号处理、仿真与校准，技能可迁移性强",
+          "依托西班牙公立研究型大学，项目背景明确（DISCO6G-CM）",
+          "兼职性质可能便于与在读学业或其他研究任务并行"
         ],
-        "negativeZh": [],
-        "riskZh": "需打开官方原始链接核验岗位细节。",
-        "nextStepZh": "收藏后检查截止日期、host 要求和申请材料。"
+        "negativeZh": [
+          "公开信息未说明薪酬、合同期限与工作时长，兼职可能意味着收入与福利有限",
+          "未列出具体申请条件、学历要求与所需技能细节",
+          "未说明是否支持签证或搬迁，国际申请人需自行确认",
+          "仅匹配到 simulation 一个关键词，与个人背景的契合度信息不足"
+        ],
+        "riskZh": "尚未完成 DeepSeek 深度分析；申请前需要核验官方原文、截止日期和材料要求。",
+        "nextStepZh": "先入库观察，除非后续出现强方向匹配信号。",
+        "depth": "basic"
       },
       "freshness": {
         "type": "expired",
@@ -1339,7 +1431,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "official",
-      "fetchedAt": "2026-11-29T08:41:32.703Z",
+      "fetchedAt": "2026-11-30T09:46:05.611Z",
       "id": "590db377b3a38b8f",
       "matchScore": 55,
       "priority": "C",
@@ -1349,11 +1441,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · Fellowship",
-      "updatedAt": "2026-11-29T08:41:32.703Z",
+      "updatedAt": "2026-11-30T09:46:05.611Z",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-11-17T09:10:02.476Z",
-      "lastSeenAt": "2026-11-29T08:41:32.703Z",
+      "lastSeenAt": "2026-11-30T09:46:05.611Z",
       "lastChangedAt": "2026-11-17T09:10:02.476Z",
       "changeType": null,
       "archivedAt": null,
@@ -1406,7 +1498,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "official",
-      "fetchedAt": "2026-11-29T08:41:32.703Z",
+      "fetchedAt": "2026-11-30T09:46:05.611Z",
       "id": "90495fdf51b8a39a",
       "matchScore": 55,
       "priority": "C",
@@ -1416,11 +1508,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · Fellowship",
-      "updatedAt": "2026-11-29T08:41:32.703Z",
+      "updatedAt": "2026-11-30T09:46:05.611Z",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-11-17T09:10:02.476Z",
-      "lastSeenAt": "2026-11-29T08:41:32.703Z",
+      "lastSeenAt": "2026-11-30T09:46:05.611Z",
       "lastChangedAt": "2026-11-17T09:10:02.476Z",
       "changeType": null,
       "archivedAt": null,
@@ -4355,7 +4447,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "official",
-      "fetchedAt": "2026-11-29T08:41:32.703Z",
+      "fetchedAt": "2026-11-30T09:46:05.611Z",
       "id": "8f0378d469afbb63",
       "matchScore": 45,
       "priority": "C",
@@ -4367,14 +4459,14 @@
       "roleLabelZh": "Research Fellow",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · Research Fellow",
-      "updatedAt": "2026-11-29T08:41:32.703Z",
+      "updatedAt": "2026-11-30T09:46:05.611Z",
       "stale": false,
       "changeType": null,
       "sourceId": "hkust-math",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-11-29T08:41:32.703Z",
+      "lastSeenAt": "2026-11-30T09:46:05.611Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "ai": {
@@ -5603,6 +5695,20 @@
       "sourceUrl": "https://www.math.cuhk.edu.hk/research/analysis-and-pde-seminar",
       "reason": "Hong Kong · 博后 · PDE",
       "aiSummaryZh": "该岗位信息实为香港中文大学数学系“分析偏微分方程研讨会”的页面链接，并非独立的博士后招聘公告；仅凭给定信息无法确认具体职位、职责、薪酬或申请截止日期。"
+    },
+    {
+      "id": "9e44649b29037bbd",
+      "title": "SSFPOSTDOC26",
+      "institution": "MathJobs.org",
+      "region": "Global",
+      "roleType": "postdoc",
+      "roleLabelZh": "博后",
+      "priority": "B",
+      "matchScore": 64,
+      "sourceName": "MathJobs.org",
+      "sourceUrl": "https://www.mathjobs.org/jobs?joblst-481-28871=",
+      "reason": "Global · 博后 · computational mathematics / statistics",
+      "aiSummaryZh": "圣母大学应用与计算数学及统计系通过 MathJobs.org 发布的 Society of Science Fellows 博士后岗位（编号 SSFPOSTDOC26），截止日期为 2026-11-30。公开信息仅包含岗位名称、所属机构、学科方向与截止日期，未提供薪酬、任期、教学负担、申请材料清单等细节。"
     },
     {
       "id": "576a05e8b695f331",
@@ -8008,7 +8114,7 @@
     "qualityGate": {
       "enforced": true,
       "migrationMode": false,
-      "publishedProfiles": 124,
+      "publishedProfiles": 125,
       "trackedProfiles": 132,
       "minimumProfile": {
         "officialIdentitySources": 1,
@@ -19836,7 +19942,7 @@
             "power systems",
             "operations research"
           ],
-          "summaryZh": "公开资料将其研究方向概括为：nonconvex optimization、semidefinite programming、control、power systems、operations research。",
+          "summaryZh": "公开资料将研究主线概括为非凸优化、半定规划、控制、电力系统与运筹学；近期演进包括从半定松弛与零对偶间隙推进最优潮流和分布式控制，转向非凸矩阵恢复、在线非凸优化与强化学习，并近年集中于对抗环境系统辨识、随机 SQP、低秩神经网络与 AI 赋能的能源系统优化。",
           "recentEvolution": [
             "早期通过半定松弛和零对偶间隙推进最优潮流与分布式控制；随后转向非凸矩阵恢复、在线非凸优化和强化学习；近年集中发展对抗环境下系统辨识、随机 SQP、低秩神经网络和 AI 赋能的能源系统优化。"
           ],
@@ -19851,9 +19957,9 @@
             "decision-making and operations"
           ],
           "featureProvenance": {
-            "summary": "derived_from_public_tags",
-            "methods": "derived_from_public_research_fields",
-            "applications": "derived_from_public_research_fields"
+            "summary": "public_source_or_verified_summary",
+            "methods": "public_source_or_verified_supplement",
+            "applications": "public_source_or_verified_supplement"
           }
         },
         "publicationMetrics": {
@@ -20084,13 +20190,16 @@
           "people": []
         },
         "publicAnalysis": {
-          "careerPatternZh": "公开经历尚不足以形成可靠的职业路径归纳。",
+          "careerPatternZh": "输入未提供公开教育、博后或任职变化的时间线信息，仅显示当前任职于 University of California, Berkeley。",
           "caveatsZh": [
-            "公开经历尚不足以形成可靠的职业路径归纳。",
-            "研究方法由公开研究标签与摘要归纳，不等同于作者自述的方法清单。"
+            "论文计数为作者官方论文页逐条核验的 8 篇 2023-2026 代表作，属近期正式论文下界，完整目录远长于此。",
+            "顶会/顶刊计数仅基于已核验代表作中可识别的核心 venue，为保守下限，不等同完整履历总数。",
+            "输入未提供教育、博后、任职变化时间线，无法总结职业路径细节。",
+            "招聘信号为 no_public_signal，未见常驻 openings，不能据此推断招聘可能性。"
           ],
-          "notice": "公开事实归纳，需回到证据台账核验",
-          "source": "deterministic_public_fact_summary"
+          "notice": "AI 辅助归纳，需回到公开证据核验",
+          "source": "deepseek_public_fact_summary",
+          "generatedAt": "2026-11-30T09:46:32.000Z"
         },
         "uncertainties": [],
         "quality": {
@@ -20734,7 +20843,7 @@
             "semidefinite optimization",
             "nonsmooth optimization"
           ],
-          "summaryZh": "公开资料将其研究方向概括为：semismooth Newton methods、interior point methods、stochastic variational inequalities、semidefinite optimization、nonsmooth optimization。",
+          "summaryZh": "公开资料将研究主线概括为半光滑 Newton 方法、内点法、随机变分不等式、半定优化与非光滑优化；近期发展包括随机变分不等式、渐进套期保值与多阶段随机优化。",
           "recentEvolution": [
             "早期以非光滑 Newton、半光滑矩阵函数和内点法建立优化算法主线；随后研究锥互补、机会约束和鲁棒优化；近年进一步发展随机变分不等式、渐进套期保值与多阶段随机优化。"
           ],
@@ -20749,8 +20858,8 @@
           ],
           "applications": [],
           "featureProvenance": {
-            "summary": "derived_from_public_tags",
-            "methods": "derived_from_public_research_fields",
+            "summary": "public_source_or_verified_summary",
+            "methods": "public_source_or_verified_supplement",
             "applications": "not_publicly_specified"
           }
         },
@@ -20986,13 +21095,13 @@
           "people": []
         },
         "publicAnalysis": {
-          "careerPatternZh": "公开经历尚不足以形成可靠的职业路径归纳。",
+          "careerPatternZh": "公开信息仅显示其任职于新加坡国立大学，NUS Discovery 显示为 emeritus professor；未提供完整教育、博后及任职变化时间线。",
           "caveatsZh": [
-            "公开经历尚不足以形成可靠的职业路径归纳。",
-            "研究方法由公开研究标签与摘要归纳，不等同于作者自述的方法清单。"
+            "论文计数与招聘状态需以原始来源为准。"
           ],
-          "notice": "公开事实归纳，需回到证据台账核验",
-          "source": "deterministic_public_fact_summary"
+          "notice": "AI 辅助归纳，需回到公开证据核验",
+          "source": "deepseek_public_fact_summary",
+          "generatedAt": "2026-11-30T09:46:32.000Z"
         },
         "uncertainties": [],
         "quality": {
@@ -23666,23 +23775,29 @@
             "uncertainty quantification",
             "scientific machine learning"
           ],
-          "summaryZh": "SIAM Fellow，计算数学、降阶建模、高阶PDE数值方法和SciML领域顶级课题组。",
+          "summaryZh": "该公开资料显示，Jan S. Hesthaven 的研究主线是计算数学与数值 PDE：早期以高阶谱方法和间断 Galerkin 方法处理双曲守恒律、电磁与流体问题，随后发展降阶模型、分数阶方程与高性能科学计算，近年将神经网络、物理信息学习与神经经验插值用于参数化 PDE 和模型降阶。资料将其标注为 SIAM Fellow，并称其为计算数学、降阶建模、高阶 PDE 数值方法和 SciML 领域顶级课题组。",
           "recentEvolution": [
             "早期以高阶谱方法和间断 Galerkin 方法解决双曲守恒律、电磁与流体问题；随后发展降阶模型、分数阶方程和高性能科学计算；近年把神经网络、物理信息学习和神经经验插值用于参数化 PDE 与模型降阶。"
           ],
           "methods": [
             "stochastic optimization and uncertainty methods",
             "numerical analysis and scientific computing",
-            "scientific machine learning"
+            "scientific machine learning",
+            "high-order spectral methods",
+            "discontinuous Galerkin methods",
+            "reduced-order modeling"
           ],
           "applications": [
             "machine learning and data science",
-            "physical simulation and scientific computing"
+            "physical simulation and scientific computing",
+            "hyperbolic conservation laws",
+            "electromagnetic and fluid problems",
+            "parametric PDEs"
           ],
           "featureProvenance": {
             "summary": "public_source_or_verified_summary",
-            "methods": "derived_from_public_research_fields",
-            "applications": "derived_from_public_research_fields"
+            "methods": "public_source_or_verified_supplement",
+            "applications": "public_source_or_verified_supplement"
           }
         },
         "publicationMetrics": {
@@ -23960,13 +24075,13 @@
           "people": []
         },
         "publicAnalysis": {
-          "careerPatternZh": "公开经历尚不足以形成可靠的职业路径归纳。",
+          "careerPatternZh": "输入未提供可核验的教育经历、博士后经历或任职变动时间线（timeline 为空），仅显示其当前身份为 EPFL 教授兼 MCSS 主任；因此无法总结公开的教育、博后与任职变化路径。",
           "caveatsZh": [
-            "公开经历尚不足以形成可靠的职业路径归纳。",
-            "研究方法由公开研究标签与摘要归纳，不等同于作者自述的方法清单。"
+            "论文计数与招聘状态需以原始来源为准。"
           ],
-          "notice": "公开事实归纳，需回到证据台账核验",
-          "source": "deterministic_public_fact_summary"
+          "notice": "AI 辅助归纳，需回到公开证据核验",
+          "source": "deepseek_public_fact_summary",
+          "generatedAt": "2026-11-30T09:46:32.000Z"
         },
         "uncertainties": [],
         "quality": {
@@ -28285,6 +28400,691 @@
         }
       },
       {
+        "id": "at-tu-graz-vlo-pock",
+        "canonicalId": "at-tu-graz-vlo-pock",
+        "profileType": "mentor_group",
+        "profileTypes": [
+          "mentor_group"
+        ],
+        "name": "Thomas Pock",
+        "currentPosition": "Professor / IVC head / VLO lead",
+        "institution": "Graz University of Technology",
+        "country": "Austria",
+        "region": "Europe",
+        "roleType": "principal_investigator",
+        "group": {
+          "name": "Thomas Pock research group",
+          "homepage": "https://ivc.tugraz.at/",
+          "members": [],
+          "alumni": []
+        },
+        "research": {
+          "tags": [
+            "variational imaging",
+            "nonsmooth optimization",
+            "bilevel optimization",
+            "computer vision",
+            "machine learning"
+          ],
+          "summaryZh": "Thomas Pock 的研究主线集中在变分成像、非光滑优化与双层优化，并将这些方法应用于计算机视觉与机器学习。其公开成果涉及 Chambolle-Pock 算法、变分方法与逆问题、机器学习优化，以及医学图像重建等方向。",
+          "recentEvolution": [
+            {
+              "topic": "Stochastic and robust optimization",
+              "trend": "stable_or_low",
+              "worksCount": 1,
+              "citedByCount": null,
+              "shareOfWorks": 0.083,
+              "yearly": [
+                {
+                  "year": 2022,
+                  "worksCount": 1
+                },
+                {
+                  "year": 2023,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2024,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2025,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2026,
+                  "worksCount": 0
+                }
+              ]
+            },
+            {
+              "topic": "Machine learning optimization",
+              "trend": "rising_or_active",
+              "worksCount": 3,
+              "citedByCount": null,
+              "shareOfWorks": 0.25,
+              "yearly": [
+                {
+                  "year": 2022,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2023,
+                  "worksCount": 3
+                },
+                {
+                  "year": 2024,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2025,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2026,
+                  "worksCount": 0
+                }
+              ]
+            },
+            {
+              "topic": "Variational methods, imaging, and inverse problems",
+              "trend": "rising_or_active",
+              "worksCount": 5,
+              "citedByCount": null,
+              "shareOfWorks": 0.417,
+              "yearly": [
+                {
+                  "year": 2022,
+                  "worksCount": 3
+                },
+                {
+                  "year": 2023,
+                  "worksCount": 1
+                },
+                {
+                  "year": 2024,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2025,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2026,
+                  "worksCount": 1
+                }
+              ]
+            },
+            {
+              "topic": "Control, energy, and network systems",
+              "trend": "stable_or_low",
+              "worksCount": 1,
+              "citedByCount": null,
+              "shareOfWorks": 0.083,
+              "yearly": [
+                {
+                  "year": 2022,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2023,
+                  "worksCount": 1
+                },
+                {
+                  "year": 2024,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2025,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2026,
+                  "worksCount": 0
+                }
+              ]
+            },
+            {
+              "topic": "Algorithms and complexity",
+              "trend": "stable_or_low",
+              "worksCount": 1,
+              "citedByCount": null,
+              "shareOfWorks": 0.083,
+              "yearly": [
+                {
+                  "year": 2022,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2023,
+                  "worksCount": 1
+                },
+                {
+                  "year": 2024,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2025,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2026,
+                  "worksCount": 0
+                }
+              ]
+            }
+          ],
+          "methods": [
+            "nonsmooth and variational analysis",
+            "bilevel optimization",
+            "mathematical optimization"
+          ],
+          "applications": [
+            "machine learning and data science",
+            "signal processing, imaging, and inverse problems"
+          ],
+          "featureProvenance": {
+            "summary": "public_source_or_verified_summary",
+            "methods": "public_source_or_verified_supplement",
+            "applications": "public_source_or_verified_supplement"
+          }
+        },
+        "publicationMetrics": {
+          "worksCount": 19,
+          "recentWorksCount": 12,
+          "citedByCount": null,
+          "hIndex": null,
+          "recent5Years": {
+            "fromYear": 2022,
+            "toYear": 2026,
+            "worksCount": 12,
+            "yearly": [
+              {
+                "year": 2022,
+                "worksCount": 4
+              },
+              {
+                "year": 2023,
+                "worksCount": 4
+              },
+              {
+                "year": 2024,
+                "worksCount": 0
+              },
+              {
+                "year": 2025,
+                "worksCount": 2
+              },
+              {
+                "year": 2026,
+                "worksCount": 2
+              }
+            ]
+          },
+          "countLabelZh": "ORCID / Crossref 关联成果记录",
+          "countCaveatZh": "合并作者 ORCID 公开记录与 Crossref 中明确携带同一 ORCID 的 DOI 元数据；去重后的记录通常仍是论文量下界。",
+          "sourceCounts": {
+            "orcidRecordCount": 0,
+            "crossrefOrcidWorksCount": 19,
+            "mergedRecordCount": 19,
+            "checkedAt": "2026-11-30T09:45:58.401Z"
+          },
+          "provider": "ORCID",
+          "authorId": "0000-0001-6120-1058",
+          "crossSourceCounts": {
+            "orcidRecordCount": 0,
+            "crossrefOrcidWorksCount": 19,
+            "mergedRecordCount": 19,
+            "checkedAt": "2026-11-30T09:45:58.401Z"
+          },
+          "updatedAt": "2026-11-30T09:45:58.401Z",
+          "topVenueCountsLowerBound": [],
+          "topVenueCountBasisZh": "仅按已核验代表作中可识别的核心 venue 统计，是保守下限，不等同于完整履历总数。"
+        },
+        "venueBreakdown": [
+          {
+            "track": "optimization_operations_research",
+            "tier": "top_core",
+            "count": 0
+          },
+          {
+            "track": "optimization_operations_research",
+            "tier": "important_mainstream",
+            "count": 0
+          },
+          {
+            "track": "optimization_operations_research",
+            "tier": "related_reference",
+            "count": 0
+          },
+          {
+            "track": "numerical_analysis_scientific_computing",
+            "tier": "top_core",
+            "count": 0
+          },
+          {
+            "track": "numerical_analysis_scientific_computing",
+            "tier": "important_mainstream",
+            "count": 0
+          },
+          {
+            "track": "numerical_analysis_scientific_computing",
+            "tier": "related_reference",
+            "count": 0
+          },
+          {
+            "track": "complementarity_vi_nonsmooth",
+            "tier": "top_core",
+            "count": 0
+          },
+          {
+            "track": "complementarity_vi_nonsmooth",
+            "tier": "important_mainstream",
+            "count": 0
+          },
+          {
+            "track": "complementarity_vi_nonsmooth",
+            "tier": "related_reference",
+            "count": 0
+          },
+          {
+            "track": "machine_learning_optimization",
+            "tier": "top_core",
+            "count": 0
+          },
+          {
+            "track": "machine_learning_optimization",
+            "tier": "important_mainstream",
+            "count": 1
+          },
+          {
+            "track": "machine_learning_optimization",
+            "tier": "related_reference",
+            "count": 0
+          },
+          {
+            "track": "interdisciplinary_applications",
+            "tier": "top_core",
+            "count": 0
+          },
+          {
+            "track": "interdisciplinary_applications",
+            "tier": "important_mainstream",
+            "count": 1
+          },
+          {
+            "track": "interdisciplinary_applications",
+            "tier": "related_reference",
+            "count": 0
+          }
+        ],
+        "representativeWorks": [
+          {
+            "title": "Bigger Isn’t Always Better: Towards a General Prior for Medical Image Reconstruction",
+            "year": 2026,
+            "publicationDate": "2026-6",
+            "venue": "International Journal of Computer Vision",
+            "doi": "https://doi.org/10.1007/s11263-026-02904-1",
+            "url": "https://doi.org/10.1007/s11263-026-02904-1",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "journal-article",
+            "source": {
+              "displayName": "International Journal of Computer Vision"
+            }
+          },
+          {
+            "title": "Synthetische Generierung von Trainingsdaten für kontrollierbares Lernen von Bilderkennungsverfahren im Recycling",
+            "year": 2026,
+            "publicationDate": "2026-2-3",
+            "venue": "Österreichische Wasser- und Abfallwirtschaft",
+            "doi": "https://doi.org/10.1007/s00506-026-01208-5",
+            "url": "https://doi.org/10.1007/s00506-026-01208-5",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "journal-article",
+            "source": {
+              "displayName": "Österreichische Wasser- und Abfallwirtschaft"
+            }
+          },
+          {
+            "title": "ELEN – Predicting Loop Quality in Protein Structure Models",
+            "year": 2025,
+            "publicationDate": "2025-8-10",
+            "venue": null,
+            "doi": "https://doi.org/10.1101/2025.08.07.668890",
+            "url": "https://doi.org/10.1101/2025.08.07.668890",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "preprint",
+            "source": null
+          },
+          {
+            "title": "Product of Gaussian Mixture Diffusion Model for Non-linear MRI Inversion",
+            "year": 2025,
+            "publicationDate": "2025",
+            "venue": "Lecture Notes in Computer Science",
+            "doi": "https://doi.org/10.1007/978-3-031-92366-1_12",
+            "url": "https://doi.org/10.1007/978-3-031-92366-1_12",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "book-chapter",
+            "source": {
+              "displayName": "Lecture Notes in Computer Science"
+            }
+          },
+          {
+            "title": "Deep Learning Reconstruction Enables Prospectively Accelerated Clinical Knee MRI",
+            "year": 2023,
+            "publicationDate": "2023-4-1",
+            "venue": "Radiology",
+            "doi": "https://doi.org/10.1148/radiol.220425",
+            "url": "https://doi.org/10.1148/radiol.220425",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "journal-article",
+            "source": {
+              "displayName": "Radiology"
+            }
+          },
+          {
+            "title": "Explicit Diffusion of Gaussian Mixture Model Based Image Priors",
+            "year": 2023,
+            "publicationDate": "2023",
+            "venue": "Lecture Notes in Computer Science",
+            "doi": "https://doi.org/10.1007/978-3-031-31975-4_1",
+            "url": "https://doi.org/10.1007/978-3-031-31975-4_1",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "book-chapter",
+            "source": {
+              "displayName": "Lecture Notes in Computer Science"
+            }
+          },
+          {
+            "title": "Quantum transport in open spin chains using neural-network quantum states",
+            "year": 2023,
+            "publicationDate": "2023-5-1",
+            "venue": "Physical Review B",
+            "doi": "https://doi.org/10.1103/physrevb.107.205102",
+            "url": "https://doi.org/10.1103/physrevb.107.205102",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "journal-article",
+            "source": {
+              "displayName": "Physical Review B"
+            }
+          },
+          {
+            "title": "Stable Deep MRI Reconstruction Using Generative Priors",
+            "year": 2023,
+            "publicationDate": "2023-12",
+            "venue": "IEEE Transactions on Medical Imaging",
+            "doi": "https://doi.org/10.1109/tmi.2023.3311345",
+            "url": "https://doi.org/10.1109/tmi.2023.3311345",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "journal-article",
+            "source": {
+              "displayName": "IEEE Transactions on Medical Imaging"
+            }
+          },
+          {
+            "title": "Bayesian Uncertainty Estimation of Learned Variational MRI Reconstruction",
+            "year": 2022,
+            "publicationDate": "2022-2",
+            "venue": "IEEE Transactions on Medical Imaging",
+            "doi": "https://doi.org/10.1109/tmi.2021.3112040",
+            "url": "https://doi.org/10.1109/tmi.2021.3112040",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "journal-article",
+            "source": {
+              "displayName": "IEEE Transactions on Medical Imaging"
+            }
+          },
+          {
+            "title": "Is Appearance Free Action Recognition Possible?",
+            "year": 2022,
+            "publicationDate": "2022",
+            "venue": "Lecture Notes in Computer Science",
+            "doi": "https://doi.org/10.1007/978-3-031-19772-7_10",
+            "url": "https://doi.org/10.1007/978-3-031-19772-7_10",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "book-chapter",
+            "source": {
+              "displayName": "Lecture Notes in Computer Science"
+            }
+          },
+          {
+            "title": "Learned Variational Video Color Propagation",
+            "year": 2022,
+            "publicationDate": "2022",
+            "venue": "Lecture Notes in Computer Science",
+            "doi": "https://doi.org/10.1007/978-3-031-20050-2_30",
+            "url": "https://doi.org/10.1007/978-3-031-20050-2_30",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "book-chapter",
+            "source": {
+              "displayName": "Lecture Notes in Computer Science"
+            }
+          },
+          {
+            "title": "Total Deep Variation: A Stable Regularization Method for Inverse Problems",
+            "year": 2022,
+            "publicationDate": "2022-12-1",
+            "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "doi": "https://doi.org/10.1109/tpami.2021.3124086",
+            "url": "https://doi.org/10.1109/tpami.2021.3124086",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "journal-article",
+            "source": {
+              "displayName": "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+            }
+          }
+        ],
+        "timeline": [
+          {
+            "type": "phd",
+            "degree": "PhD",
+            "institution": "Technische Universität Graz",
+            "department": null,
+            "startYear": "2005",
+            "endYear": "2008"
+          },
+          {
+            "type": "phd",
+            "degree": "MSc",
+            "institution": "Technische Universität Graz",
+            "department": null,
+            "startYear": "1998",
+            "endYear": "2004"
+          },
+          {
+            "type": "current_position",
+            "role": "Univ.-Prof.",
+            "institution": "Technische Universität Graz",
+            "department": "Institute of Computer Graphics and Vision",
+            "startYear": "2014",
+            "endYear": null
+          }
+        ],
+        "grantsAwards": [],
+        "recruitmentSignals": [
+          {
+            "type": "no_public_signal",
+            "summaryZh": "未发现当前公开岗位。",
+            "sourceUrl": "https://ivc.tugraz.at/people/thomas-pock/",
+            "sourceType": "public_signal",
+            "confidence": "A"
+          }
+        ],
+        "links": {
+          "homepage": "https://ivc.tugraz.at/people/thomas-pock/",
+          "groupHomepage": "https://ivc.tugraz.at/",
+          "openings": "https://ivc.tugraz.at/people/thomas-pock/",
+          "googleScholar": null,
+          "openalex": null,
+          "orcid": "https://orcid.org/0000-0001-6120-1058"
+        },
+        "evidence": [
+          {
+            "type": "profile_homepage",
+            "url": "https://ivc.tugraz.at/people/thomas-pock/",
+            "confidence": "A",
+            "checkedAt": null,
+            "supportsClaims": [
+              "identity",
+              "position",
+              "research"
+            ]
+          },
+          {
+            "type": "research_source",
+            "url": "https://ivc.tugraz.at/people/thomas-pock/",
+            "confidence": "A",
+            "checkedAt": null,
+            "supportsClaims": [
+              "identity",
+              "position",
+              "research",
+              "career_stage"
+            ]
+          },
+          {
+            "type": "research_source",
+            "url": "https://www.tugraz.at/institute/ivc/home",
+            "confidence": "A",
+            "checkedAt": null,
+            "supportsClaims": [
+              "identity",
+              "position",
+              "research",
+              "career_stage"
+            ]
+          },
+          {
+            "type": "recruitment_signal",
+            "url": "https://ivc.tugraz.at/people/thomas-pock/",
+            "confidence": "A",
+            "checkedAt": null,
+            "supportsClaims": [
+              "recruitment_signal"
+            ]
+          },
+          {
+            "type": "orcid_record",
+            "url": "https://orcid.org/0000-0001-6120-1058",
+            "checkedAt": "2026-11-30T09:45:58.401Z",
+            "confidence": "exact_orcid_and_name",
+            "supportsClaims": [
+              "bibliographic_identity",
+              "publication_metrics",
+              "representative_works",
+              "research_evolution"
+            ]
+          }
+        ],
+        "lastVerifiedAt": "2026-11-30T09:45:58.401Z",
+        "sourceKind": "legacy_lab",
+        "sourceRecordIds": {
+          "labs": [
+            "at-tu-graz-vlo-pock"
+          ],
+          "people": []
+        },
+        "publicationAnalysis": {
+          "provider": "ORCID",
+          "updatedAt": "2026-11-30T09:45:58.401Z",
+          "inputWorks": 19,
+          "countedWorks": 1,
+          "excludedWorks": 1,
+          "unclassifiedWorks": 18,
+          "deduplicatedWorks": 0
+        },
+        "enrichmentStatus": {
+          "provider": "ORCID",
+          "identityStatus": "confirmed",
+          "confidence": "exact_orcid_and_name",
+          "updatedAt": "2026-11-30T09:45:58.401Z",
+          "crossSourceStatus": "orcid_self_linked",
+          "warnings": [
+            "ORCID 记录通常是论文量下界，不等同于完整论文总数。"
+          ]
+        },
+        "publicAnalysis": {
+          "careerPatternZh": "公开教育记录显示其于1998至2004年在 Technische Universität Graz 完成 MSc，2005至2008年在同校完成 PhD。自2014年起任 Technische Universität Graz 计算机图形与视觉研究所 Univ.-Prof.，当前同时担任 IVC head 与 VLO lead。",
+          "caveatsZh": [
+            "公开成果计数基于 ORCID 与 Crossref 中明确携带同一 ORCID 的 DOI 元数据合并去重，通常为论文量下界，不代表完整发表记录。",
+            "citedByCount 与 hIndex 在输入中为 null，无法据此评估引用影响力。",
+            "topVenueCountsLowerBound 为空，仅代表已核验代表作中可识别核心 venue 的保守下限。",
+            "招聘信号显示未发现当前公开岗位，不能据此推断是否存在未公开招聘。",
+            "近期研究主题的 worksCount 与 shareOfWorks 仅基于有限公开记录，趋势标签为输入中已有归纳。"
+          ],
+          "notice": "AI 辅助归纳，需回到公开证据核验",
+          "source": "deepseek_public_fact_summary",
+          "generatedAt": "2026-10-12T07:17:04.934Z"
+        },
+        "uncertainties": [],
+        "quality": {
+          "status": "ready",
+          "isPublicReady": true,
+          "score": 100,
+          "missing": []
+        }
+      },
+      {
         "id": "be-uclouvain-glineur-optimization",
         "canonicalId": "be-uclouvain-glineur-optimization",
         "profileType": "mentor_group",
@@ -30185,7 +30985,7 @@
           "crossSourceCounts": {
             "orcidRecordCount": 98,
             "crossrefOrcidWorksCount": 26,
-            "checkedAt": "2026-11-23T08:54:40.394Z"
+            "checkedAt": "2026-11-30T09:46:03.540Z"
           },
           "updatedAt": "2026-07-10T08:29:24.830Z",
           "topVenueCountsLowerBound": [
@@ -30637,7 +31437,7 @@
           {
             "type": "orcid_record",
             "url": "https://orcid.org/0000-0003-0481-272X",
-            "checkedAt": "2026-11-23T08:54:40.394Z",
+            "checkedAt": "2026-11-30T09:46:03.540Z",
             "confidence": "A",
             "supportsClaims": [
               "bibliographic_identity",
@@ -32027,7 +32827,7 @@
           "crossSourceCounts": {
             "orcidRecordCount": 496,
             "crossrefOrcidWorksCount": 163,
-            "checkedAt": "2026-11-23T08:54:40.807Z"
+            "checkedAt": "2026-11-30T09:46:04.348Z"
           },
           "updatedAt": "2026-07-10T08:29:30.945Z",
           "topVenueCountsLowerBound": [
@@ -32444,7 +33244,7 @@
           {
             "type": "orcid_record",
             "url": "https://orcid.org/0000-0001-6833-5227",
-            "checkedAt": "2026-11-23T08:54:40.807Z",
+            "checkedAt": "2026-11-30T09:46:04.348Z",
             "confidence": "A",
             "supportsClaims": [
               "bibliographic_identity",
@@ -33758,7 +34558,7 @@
           "crossSourceCounts": {
             "orcidRecordCount": 78,
             "crossrefOrcidWorksCount": 33,
-            "checkedAt": "2026-11-23T08:54:41.824Z"
+            "checkedAt": "2026-11-30T09:46:05.376Z"
           },
           "updatedAt": "2026-07-10T08:29:33.059Z",
           "topVenueCountsLowerBound": [
@@ -34200,7 +35000,7 @@
           {
             "type": "orcid_record",
             "url": "https://orcid.org/0000-0001-9798-2482",
-            "checkedAt": "2026-11-23T08:54:41.824Z",
+            "checkedAt": "2026-11-30T09:46:05.376Z",
             "confidence": "A",
             "supportsClaims": [
               "bibliographic_identity",
@@ -36222,20 +37022,30 @@
             "numerical analysis",
             "optimization software"
           ],
-          "summaryZh": "中国科学院院士；CMIP 约20人团队；国际运筹学会与中国运筹学会领导职务",
+          "summaryZh": "该学者围绕连续优化与数值优化建立简洁高效的一阶算法（非线性共轭梯度、Barzilai-Borwein 步长），并扩展到约束优化、内点与 SQP 方法、混合整数优化及信号处理等应用；近期关注强化学习选割、概率覆盖与大规模工程优化。",
           "recentEvolution": [
             "早期以非线性共轭梯度和 Barzilai-Borwein 步长为核心，建立简洁高效的一阶优化算法；随后扩展到约束优化、内点与 SQP 方法、混合整数优化和信号处理应用；近年进一步关注强化学习选割、概率覆盖和大规模工程优化。"
           ],
           "methods": [
             "discrete and mixed-integer optimization",
             "numerical analysis and scientific computing",
-            "mathematical optimization"
+            "mathematical optimization",
+            "nonlinear conjugate gradient and Barzilai-Borwein step sizes",
+            "interior-point and SQP methods",
+            "augmented Lagrangian methods"
           ],
-          "applications": [],
+          "applications": [
+            "signal processing",
+            "large-scale engineering optimization",
+            "probabilistic set covering",
+            "pooling problem",
+            "semidefinite programming",
+            "time-periodic parabolic optimal control"
+          ],
           "featureProvenance": {
             "summary": "public_source_or_verified_summary",
-            "methods": "derived_from_public_research_fields",
-            "applications": "not_publicly_specified"
+            "methods": "public_source_or_verified_supplement",
+            "applications": "public_source_or_verified_supplement"
           }
         },
         "publicationMetrics": {
@@ -36494,13 +37304,18 @@
           "people": []
         },
         "publicAnalysis": {
-          "careerPatternZh": "公开经历尚不足以形成可靠的职业路径归纳。",
+          "careerPatternZh": "公开信息显示其现任中国科学院数学与系统科学研究院院士、教授，并担任国际运筹学会与中国运筹学会领导职务；输入未提供具体教育经历、博士后经历及任职变动时间线。",
           "caveatsZh": [
-            "公开经历尚不足以形成可靠的职业路径归纳。",
-            "研究方法由公开研究标签与摘要归纳，不等同于作者自述的方法清单。"
+            "publicationMetrics.worksCount=8 仅为官方论文目录中逐条核验的 2022-2025 代表作，属近期正式论文下界，完整目录超过百篇。",
+            "topVenueCountsLowerBound 为空，未提供可识别的核心 venue 计数。",
+            "timeline 为空，教育、博后与任职变化缺少公开时间证据。",
+            "applications 部分由研究字段与代表作标题归纳，输入中 applications 字段本身为空。",
+            "recruitmentSignals 仅记录公开页面存在申请信号，未提供具体名额、岗位或录用证据。",
+            "OpenAlex 身份线索置信度为 B，未用于补充履历。"
           ],
-          "notice": "公开事实归纳，需回到证据台账核验",
-          "source": "deterministic_public_fact_summary"
+          "notice": "AI 辅助归纳，需回到公开证据核验",
+          "source": "deepseek_public_fact_summary",
+          "generatedAt": "2026-11-30T09:46:32.000Z"
         },
         "uncertainties": [],
         "quality": {
@@ -36537,7 +37352,7 @@
             "distributed optimization",
             "scientific computing"
           ],
-          "summaryZh": "国家杰青、国家优青；优化与非线性优化研究中心负责人；MPC 长期编委",
+          "summaryZh": "刘歆的研究主线围绕非光滑优化、流形优化、矩阵优化、分布式优化与科学计算展开；公开材料显示其早期工作聚焦大规模特征值、低秩矩阵和正交约束优化，随后形成无正交化流形优化、精确罚函数和分布式 Stiefel 流形算法主线，近年扩展到联邦学习、非光滑双层优化、科学计算和变分蒙特卡洛。",
           "recentEvolution": [
             "早期工作以大规模特征值、低秩矩阵和正交约束优化为核心；随后形成无正交化流形优化、精确罚函数和分布式 Stiefel 流形算法主线；近年扩展到联邦学习、非光滑双层优化、科学计算和变分蒙特卡洛。"
           ],
@@ -36554,8 +37369,8 @@
           ],
           "featureProvenance": {
             "summary": "public_source_or_verified_summary",
-            "methods": "derived_from_public_research_fields",
-            "applications": "derived_from_public_research_fields"
+            "methods": "public_source_or_verified_supplement",
+            "applications": "public_source_or_verified_supplement"
           }
         },
         "publicationMetrics": {
@@ -36824,13 +37639,13 @@
           "people": []
         },
         "publicAnalysis": {
-          "careerPatternZh": "公开经历尚不足以形成可靠的职业路径归纳。",
+          "careerPatternZh": "公开信息仅显示其现任中国科学院数学与系统科学研究院教授、优化与非线性优化研究中心负责人，并获国家杰青、国家优青；未提供可核验的完整教育、博士后及任职变动时间线。",
           "caveatsZh": [
-            "公开经历尚不足以形成可靠的职业路径归纳。",
-            "研究方法由公开研究标签与摘要归纳，不等同于作者自述的方法清单。"
+            "论文计数与招聘状态需以原始来源为准。"
           ],
-          "notice": "公开事实归纳，需回到证据台账核验",
-          "source": "deterministic_public_fact_summary"
+          "notice": "AI 辅助归纳，需回到公开证据核验",
+          "source": "deepseek_public_fact_summary",
+          "generatedAt": "2026-11-30T09:46:32.000Z"
         },
         "uncertainties": [],
         "quality": {
@@ -75632,9 +76447,125 @@
             "large-scale optimization",
             "multi-agent networks"
           ],
-          "summaryZh": "Operations Research、Mathematical Programming、IEEE TAC/TSP 连续成果；总统青年学者",
+          "summaryZh": "研究主线为分布式与随机优化，涵盖梯度跟踪、Push-Pull 方法、网络瞬态复杂度、压缩与异步去中心化优化，并延伸至双层优化与大模型训练；成果见于 Mathematical Programming、SIAM Journal on Optimization、IEEE TAC/TSP 等。",
           "recentEvolution": [
-            "早期从群集动力学、网络资源分配与随机优化切入；随后建立 Push-Pull、梯度跟踪和网络瞬态复杂度主线；近期聚焦压缩、异步和随机去中心化优化，并将分布式一阶方法延伸到双层优化与大模型训练。"
+            "早期从群集动力学、网络资源分配与随机优化切入；随后建立 Push-Pull、梯度跟踪和网络瞬态复杂度主线；近期聚焦压缩、异步和随机去中心化优化，并将分布式一阶方法延伸到双层优化与大模型训练。",
+            {
+              "topic": "Stochastic and robust optimization",
+              "trend": "rising_or_active",
+              "worksCount": 7,
+              "citedByCount": null,
+              "shareOfWorks": 0.438,
+              "yearly": [
+                {
+                  "year": 2022,
+                  "worksCount": 2
+                },
+                {
+                  "year": 2023,
+                  "worksCount": 2
+                },
+                {
+                  "year": 2024,
+                  "worksCount": 1
+                },
+                {
+                  "year": 2025,
+                  "worksCount": 1
+                },
+                {
+                  "year": 2026,
+                  "worksCount": 1
+                }
+              ]
+            },
+            {
+              "topic": "Nonsmooth and nonconvex optimization",
+              "trend": "stable_or_low",
+              "worksCount": 1,
+              "citedByCount": null,
+              "shareOfWorks": 0.063,
+              "yearly": [
+                {
+                  "year": 2022,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2023,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2024,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2025,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2026,
+                  "worksCount": 1
+                }
+              ]
+            },
+            {
+              "topic": "Control, energy, and network systems",
+              "trend": "rising_or_active",
+              "worksCount": 7,
+              "citedByCount": null,
+              "shareOfWorks": 0.438,
+              "yearly": [
+                {
+                  "year": 2022,
+                  "worksCount": 3
+                },
+                {
+                  "year": 2023,
+                  "worksCount": 2
+                },
+                {
+                  "year": 2024,
+                  "worksCount": 1
+                },
+                {
+                  "year": 2025,
+                  "worksCount": 1
+                },
+                {
+                  "year": 2026,
+                  "worksCount": 0
+                }
+              ]
+            },
+            {
+              "topic": "Algorithms and complexity",
+              "trend": "rising_or_active",
+              "worksCount": 8,
+              "citedByCount": null,
+              "shareOfWorks": 0.5,
+              "yearly": [
+                {
+                  "year": 2022,
+                  "worksCount": 5
+                },
+                {
+                  "year": 2023,
+                  "worksCount": 1
+                },
+                {
+                  "year": 2024,
+                  "worksCount": 0
+                },
+                {
+                  "year": 2025,
+                  "worksCount": 1
+                },
+                {
+                  "year": 2026,
+                  "worksCount": 1
+                }
+              ]
+            }
           ],
           "methods": [
             "stochastic optimization and uncertainty methods",
@@ -75648,8 +76579,8 @@
           ],
           "featureProvenance": {
             "summary": "public_source_or_verified_summary",
-            "methods": "derived_from_public_research_fields",
-            "applications": "derived_from_public_research_fields"
+            "methods": "public_source_or_verified_supplement",
+            "applications": "public_source_or_verified_supplement"
           }
         },
         "publicationMetrics": {
@@ -75715,7 +76646,7 @@
           {
             "track": "complementarity_vi_nonsmooth",
             "tier": "related_reference",
-            "count": 1
+            "count": 2
           },
           {
             "track": "machine_learning_optimization",
@@ -75740,7 +76671,7 @@
           {
             "track": "interdisciplinary_applications",
             "tier": "important_mainstream",
-            "count": 1
+            "count": 2
           },
           {
             "track": "interdisciplinary_applications",
@@ -75784,6 +76715,60 @@
             "venue": "Mathematical Programming",
             "url": "https://pu-shi.github.io/publications/",
             "selectionReason": "作者主页列出的分布式随机梯度跟踪代表作"
+          },
+          {
+            "title": "Accelerating Decentralized Optimization via Overlapping Local Steps",
+            "year": 2026,
+            "publicationDate": "2026",
+            "venue": "IEEE Control Systems Letters",
+            "doi": "https://doi.org/10.1109/lcsys.2026.3708613",
+            "url": "https://doi.org/10.1109/lcsys.2026.3708613",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "journal-article",
+            "source": {
+              "displayName": "IEEE Control Systems Letters"
+            }
+          },
+          {
+            "title": "Stochastic Push–Pull for Decentralized Nonconvex Optimization",
+            "year": 2026,
+            "publicationDate": "2026",
+            "venue": "IEEE Transactions on Signal Processing",
+            "doi": "https://doi.org/10.1109/tsp.2026.3675119",
+            "url": "https://doi.org/10.1109/tsp.2026.3675119",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "journal-article",
+            "source": {
+              "displayName": "IEEE Transactions on Signal Processing"
+            }
+          },
+          {
+            "title": "CEDAS: A Compressed Decentralized Stochastic Gradient Method With Improved Convergence",
+            "year": 2025,
+            "publicationDate": "2025-4",
+            "venue": "IEEE Transactions on Automatic Control",
+            "doi": "https://doi.org/10.1109/tac.2024.3471854",
+            "url": "https://doi.org/10.1109/tac.2024.3471854",
+            "citedByCount": null,
+            "selectionReason": "recent_crossref_orcid",
+            "selectionReasons": [
+              "recent_crossref_orcid"
+            ],
+            "isRecent": true,
+            "type": "journal-article",
+            "source": {
+              "displayName": "IEEE Transactions on Automatic Control"
+            }
           }
         ],
         "timeline": [
@@ -75791,6 +76776,22 @@
             "type": "current_position",
             "role": "Associate Professor / Presidential Young Fellow; PhD 2016",
             "institution": "Chinese University of Hong Kong, Shenzhen"
+          },
+          {
+            "type": "phd",
+            "degree": "Education",
+            "institution": "University of Virginia",
+            "department": null,
+            "startYear": null,
+            "endYear": null
+          },
+          {
+            "type": "current_position",
+            "role": "Employment",
+            "institution": "Chinese University of Hong Kong, Shenzhen",
+            "department": null,
+            "startYear": null,
+            "endYear": null
           }
         ],
         "grantsAwards": [],
@@ -75806,7 +76807,7 @@
           "homepage": "https://pu-shi.github.io/",
           "googleScholar": null,
           "openalex": null,
-          "orcid": null
+          "orcid": "https://orcid.org/0000-0002-5813-527X"
         },
         "evidence": [
           {
@@ -75866,9 +76867,21 @@
               "representative_works",
               "research_evolution"
             ]
+          },
+          {
+            "type": "orcid_record",
+            "url": "https://orcid.org/0000-0002-5813-527X",
+            "checkedAt": "2026-11-30T09:46:00.181Z",
+            "confidence": "exact_orcid_and_name",
+            "supportsClaims": [
+              "bibliographic_identity",
+              "publication_metrics",
+              "representative_works",
+              "research_evolution"
+            ]
           }
         ],
-        "lastVerifiedAt": "2026-07-10",
+        "lastVerifiedAt": "2026-11-30T09:46:00.181Z",
         "sourceKind": "legacy_person",
         "sourceRecordIds": {
           "labs": [],
@@ -75876,13 +76889,37 @@
             "cuhksz-shi-pu"
           ]
         },
+        "publicationAnalysis": {
+          "provider": "ORCID",
+          "updatedAt": "2026-11-30T09:46:00.181Z",
+          "inputWorks": 44,
+          "countedWorks": 13,
+          "excludedWorks": 0,
+          "unclassifiedWorks": 31,
+          "deduplicatedWorks": 0
+        },
+        "enrichmentStatus": {
+          "provider": "ORCID",
+          "identityStatus": "confirmed",
+          "confidence": "exact_orcid_and_name",
+          "updatedAt": "2026-11-30T09:46:00.181Z",
+          "crossSourceStatus": "orcid_self_linked",
+          "warnings": [
+            "ORCID 记录通常是论文量下界，不等同于完整论文总数。"
+          ]
+        },
         "publicAnalysis": {
-          "careerPatternZh": "公开教育与任职路径包括：Associate Professor / Presidential Young Fellow; PhD 2016 · Chinese University of Hong Kong, Shenzhen。",
+          "careerPatternZh": "公开信息显示其博士就读于 University of Virginia，2016 年获博士学位；现任香港中文大学（深圳）副教授、总统青年学者。其余任职起止时间未在输入中给出。",
           "caveatsZh": [
-            "研究方法由公开研究标签与摘要归纳，不等同于作者自述的方法清单。"
+            "论文计数 22 篇来自作者主页 Journal Papers 栏目逐条统计，未含预印本、会议论文与书章。",
+            "顶会/顶刊计数为已核验代表作中可识别 venue 的保守下限，不等同完整履历总数。",
+            "部分主题年度计数与占比来自公开研究字段的派生统计，引用数为空。",
+            "时间线未给出各任职起止年份，无法判断任职变化细节。",
+            "招聘信号为 no_public_signal，无公开招聘证据。"
           ],
-          "notice": "公开事实归纳，需回到证据台账核验",
-          "source": "deterministic_public_fact_summary"
+          "notice": "AI 辅助归纳，需回到公开证据核验",
+          "source": "deepseek_public_fact_summary",
+          "generatedAt": "2026-11-30T09:46:32.000Z"
         },
         "uncertainties": [],
         "quality": {
@@ -75895,8 +76932,8 @@
     ],
     "overview": {
       "totalProfiles": 132,
-      "readyProfiles": 124,
-      "incompleteProfiles": 8,
+      "readyProfiles": 125,
+      "incompleteProfiles": 7,
       "byType": [
         {
           "value": "young_scholar",
@@ -76049,7 +77086,7 @@
       "expansionSignals": 20,
       "acceptingApplications": 7,
       "fellowshipHosts": 4,
-      "metricsUpdatedAt": "2026-11-09T07:52:30.452Z"
+      "metricsUpdatedAt": "2026-11-30T09:45:58.401Z"
     }
   },
   "industry": {
@@ -81193,7 +82230,7 @@
           "Global PF 只面向欧盟/关联国国民或长期居民；当前应关注 European PF",
           "2026 起低于 80 分的重投受到限制"
         ],
-        "deadlineDays": -80,
+        "deadlineDays": -81,
         "lifecycle": "future"
       },
       {
@@ -81388,7 +82425,7 @@
           "host 每轮只能支持一名候选人",
           "候选人与 host 不应已有过度紧密合作"
         ],
-        "deadlineDays": -88,
+        "deadlineDays": -89,
         "lifecycle": "future"
       },
       {
@@ -81473,7 +82510,7 @@
           "必须先找到研究方向匹配的 KAUST host",
           "截止日期按官网年度节奏记录，申请前需重新核验当年 call"
         ],
-        "deadlineDays": -58,
+        "deadlineDays": -59,
         "lifecycle": "future"
       },
       {
@@ -81515,7 +82552,7 @@
           "需要两页 AI-integrated 研究计划和 NTU mentor 支持",
           "当前主论文仍需先建立核心数学贡献"
         ],
-        "deadlineDays": -29,
+        "deadlineDays": -30,
         "lifecycle": "future"
       },
       {
@@ -81595,7 +82632,7 @@
           "当前周期博士完成窗口不匹配，目标应是 2029 对应轮次",
           "无正式 host 要求不等于无需展示 Berkeley 研究连接"
         ],
-        "deadlineDays": -79,
+        "deadlineDays": -80,
         "lifecycle": "watch"
       },
       {
@@ -82199,7 +83236,7 @@
           "不是常规延续博士论文的项目",
           "需要强跨学科叙事和独立愿景"
         ],
-        "deadlineDays": 48,
+        "deadlineDays": 47,
         "lifecycle": "upcoming"
       },
       {
@@ -82278,7 +83315,7 @@
           "申请前需单独核验签证、旅行与安全条件",
           "当前轮次不适用于 2029 毕业时间，仅用于周期建模"
         ],
-        "deadlineDays": -17,
+        "deadlineDays": -18,
         "lifecycle": "watch"
       },
       {
@@ -82719,7 +83756,7 @@
           "当前并非直接可申请",
           "Ambizione 将结束，2028 新计划规则尚未公布"
         ],
-        "deadlineDays": -25,
+        "deadlineDays": -26,
         "lifecycle": "ineligible"
       },
       {
@@ -83517,8 +84554,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 413
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 258
     },
     {
       "id": "academic-positions",
@@ -83530,8 +84567,8 @@
       "status": "error",
       "message": "HTTP 403",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 63
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 93
     },
     {
       "id": "academic-transfer",
@@ -83543,8 +84580,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 948
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 1449
     },
     {
       "id": "mathjobs",
@@ -83554,10 +84591,10 @@
       "trust": "academic_board",
       "sourceType": "academic_board",
       "status": "ok",
-      "message": "1 candidates",
-      "count": 1,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 605
+      "message": "10 candidates",
+      "count": 10,
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 710
     },
     {
       "id": "academic-jobs-online",
@@ -83569,8 +84606,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 257
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 378
     },
     {
       "id": "jobs-ac-uk",
@@ -83582,8 +84619,8 @@
       "status": "ok",
       "message": "3 candidates",
       "count": 3,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 425
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 386
     },
     {
       "id": "polyu",
@@ -83595,8 +84632,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 2116
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 2174
     },
     {
       "id": "hku",
@@ -83608,8 +84645,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 1300
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 899
     },
     {
       "id": "hkust-math",
@@ -83621,8 +84658,8 @@
       "status": "ok",
       "message": "3 candidates",
       "count": 3,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 797
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 724
     },
     {
       "id": "cuhk-math",
@@ -83634,8 +84671,8 @@
       "status": "ok",
       "message": "6 candidates",
       "count": 6,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 1736
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 904
     },
     {
       "id": "nus",
@@ -83647,8 +84684,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 1439
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 1184
     },
     {
       "id": "ntu",
@@ -83660,8 +84697,8 @@
       "status": "error",
       "message": "HTTP 429",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 407
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 569
     },
     {
       "id": "astar",
@@ -83673,8 +84710,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 1390
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 1198
     },
     {
       "id": "chinapostdoctor",
@@ -83686,8 +84723,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 1158
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 1204
     },
     {
       "id": "gaoxiaojob",
@@ -83696,11 +84733,11 @@
       "url": "https://www.gaoxiaojob.com/",
       "trust": "aggregator",
       "sourceType": "aggregator",
-      "status": "error",
-      "message": "HTTP 403",
+      "status": "no_candidates",
+      "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 765
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 1365
     },
     {
       "id": "microsoft-research",
@@ -83712,8 +84749,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 828
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 789
     },
     {
       "id": "google-research",
@@ -83725,8 +84762,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 170
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 163
     },
     {
       "id": "deepmind",
@@ -83738,8 +84775,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 788
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 500
     },
     {
       "id": "huawei-noah",
@@ -83751,8 +84788,8 @@
       "status": "error",
       "message": "fetch failed",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 1050
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 1180
     },
     {
       "id": "bytedance-seed",
@@ -83764,16 +84801,16 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-29T08:41:32.703Z",
-      "latencyMs": 1783
+      "checkedAt": "2026-11-30T09:46:05.611Z",
+      "latencyMs": 1590
     }
   ],
   "reports": [
     {
       "kind": "weekly",
       "labelZh": "周报",
-      "date": "2026-11-23",
-      "content": "# 职业雷达周报 · 2026-11-23\n\n- 本周新增：5\n- 本周更新：0\n- 本周失效：3\n- A/B 高匹配：4\n- 30 天内截止：0\n- 学术候选池：132\n- 完整公开档案：124\n- 导师组 / 青年学者：52 / 84\n\n## 本周变化\n\n- **本周新增** [博士后-分布式统计学习、联邦学习与分布式优化方向 25-40万/年 博士研究生 若干人 中国科学院数学与系统科学研究院李韬课题组 北京](https://www.gaoxiaojob.com/job/detail/2345728.html) · 高校人才网 · Mainland China · C 50\n- **本周新增** [博士后-智慧能源系统能量管理、能源市场预测与优化调度等 25-40万/年 博士研究生 若干人 中国科学院数学与系统科学研究院李韬课题组 北京](https://www.gaoxiaojob.com/job/detail/2345729.html) · 高校人才网 · Mainland China · C 50\n- **已失效/已截止** [Assistant Professor in Applied Mathematics/Statistics](https://www.jobs.ac.uk/job/DTR697/assistant-professor-in-applied-mathematics-statistics) · jobs.ac.uk Mathematics · United Kingdom · C 44\n- **已失效/已截止** [JOHNVONNEUMANNFELLOWSHIP2027](https://www.mathjobs.org/jobs?joblst-1902-29209=) · MathJobs.org · Global · C 48\n- **已失效/已截止** [Faculty Position in Applied Mathematics (Any Rank)](https://www.jobs.ac.uk/job/DTR404/faculty-position-in-applied-mathematics-any-rank) · jobs.ac.uk Mathematics · United Kingdom · C 43\n- **本周新增** [Analysis and PDE Seminar](https://www.math.cuhk.edu.hk/research/analysis-and-pde-seminar) · CUHK Mathematics Career Opportunities · Hong Kong · B 65\n- **本周新增** [Hong Kong PhD Fellowship Scheme (HKPFS)](https://www.math.cuhk.edu.hk/postgraduates/financial-aid/hong-kong-phd-fellowship-scheme-hkpfs) · CUHK Mathematics Career Opportunities · Hong Kong · C 55\n- **本周新增** [Hong Kong PhD Fellowship Scheme](https://www.math.cuhk.edu.hk/postgraduates/research-programmes/hong-kong-phd-fellowship-scheme) · CUHK Mathematics Career Opportunities · Hong Kong · C 55\n\n## 学术人物建设\n\n- 官方明确招聘：16\n- 基金或项目扩组信号：20（不等于招聘）\n- 长期接受申请：7\n- Fellowship host：4\n- [何鸟 / Niao He](https://postdoc-faculty-radar-public.vercel.app/#people/person-niao-he) · ETH Zurich · ORCID\n- [杜锦泉 / Kim-Chuan Toh](https://postdoc-faculty-radar-public.vercel.app/#people/nus-math-kim-chuan-toh) · National University of Singapore · ORCID\n- [苏文藻 / Anthony Man-Cho So](https://postdoc-faculty-radar-public.vercel.app/#people/cuhk-seem-anthony-so) · The Chinese University of Hong Kong · ORCID\n- [阮越英 / Viet Anh Nguyen](https://postdoc-faculty-radar-public.vercel.app/#people/person-viet-anh-nguyen) · The Chinese University of Hong Kong · ORCID\n- [徐芦泽 / Luze Xu](https://postdoc-faculty-radar-public.vercel.app/#people/person-luze-xu) · The Hong Kong University of Science and Technology · ORCID\n- [梅三友 / Sanyou Mei](https://postdoc-faculty-radar-public.vercel.app/#people/person-sanyou-mei) · The Hong Kong University of Science and Technology · HKUSTResearchPortalAndAuthorHomepage\n- [谢岳 / Yue Xie](https://postdoc-faculty-radar-public.vercel.app/#people/hku-ids-yue-xie) · The University of Hong Kong · AuthorPublicationPage\n- [Daniel Kuhn](https://postdoc-faculty-radar-public.vercel.app/#people/epfl-rao-daniel-kuhn) · EPFL · ORCID\n- [Nicolas Boumal](https://postdoc-faculty-radar-public.vercel.app/#people/epfl-optim-nicolas-boumal) · EPFL · ORCID\n- [Wolfram Wiesemann](https://postdoc-faculty-radar-public.vercel.app/#people/imperial-wolfram-wiesemann) · Imperial College London · ORCID\n- [Coralia Cartis](https://postdoc-faculty-radar-public.vercel.app/#people/oxford-coralia-cartis) · University of Oxford · ORCID\n- [Michael Ulbrich](https://postdoc-faculty-radar-public.vercel.app/#people/tum-math-michael-ulbrich) · Technical University of Munich · ORCID\n\n## 数据源状态\n\n- 正常或有结果：4/20\n- 抓取失败：Academic Positions · HTTP 403\n- 抓取失败：HKUST Mathematics Employment · fetch failed\n- 抓取失败：NTU Careers · HTTP 429\n- 抓取失败：Huawei Noah's Ark Lab · fetch failed\n\n## 查看网站\n\n[打开博后教职职业情报门户](https://postdoc-faculty-radar-public.vercel.app/)\n\n> 自动生成的情报摘要。岗位状态与申请要求以官方原文为准。\n"
+      "date": "2026-11-30",
+      "content": "# 职业雷达周报 · 2026-11-30\n\n- 本周新增：1\n- 本周更新：0\n- 本周失效：8\n- A/B 高匹配：5\n- 30 天内截止：2\n- 学术候选池：132\n- 完整公开档案：125\n- 导师组 / 青年学者：52 / 84\n\n## 本周变化\n\n- **本周新增** [SSFPOSTDOC26](https://www.mathjobs.org/jobs?joblst-481-28871=) · MathJobs.org · Global · B 64\n- **已失效/已截止** [Research Engineer / Technical Research Assistant in Signal Processing, Simulation and Calibration for 6G Sensing Systems](https://euraxess.ec.europa.eu/jobs/483198) · EURAXESS Jobs · Europe · C 57\n- **已失效/已截止** [博士后-大数据分析、智能决策与供应链运筹优化 33万/年 博士研究生 若干人 深圳大学经济学院 深圳](https://www.gaoxiaojob.com/job/detail/2351658.html) · 高校人才网 · Mainland China · B 65\n- **已失效/已截止** [博士后-供应链ESG与低碳智慧物流体系 33万/年 博士研究生 若干人 深圳大学经济学院 深圳](https://www.gaoxiaojob.com/job/detail/2351661.html) · 高校人才网 · Mainland China · C 50\n- **已失效/已截止** [博士后-低空物流专家智能体与垂域AI模型 33万/年 博士研究生 若干人 深圳大学经济学院 深圳](https://www.gaoxiaojob.com/job/detail/2351660.html) · 高校人才网 · Mainland China · C 46\n- **已失效/已截止** [博士后-跨境多式联运与全球供应链韧性 33万/年 博士研究生 若干人 深圳大学经济学院 深圳](https://www.gaoxiaojob.com/job/detail/2351659.html) · 高校人才网 · Mainland China · C 45\n- **已失效/已截止** [博士后-数字经济理论与供应链平台生态治理 33万/年 博士研究生 若干人 深圳大学经济学院 深圳](https://www.gaoxiaojob.com/job/detail/2351662.html) · 高校人才网 · Mainland China · C 45\n- **已失效/已截止** [博士后-分布式统计学习、联邦学习与分布式优化方向 25-40万/年 博士研究生 若干人 中国科学院数学与系统科学研究院李韬课题组 北京](https://www.gaoxiaojob.com/job/detail/2345728.html) · 高校人才网 · Mainland China · C 50\n- **已失效/已截止** [博士后-智慧能源系统能量管理、能源市场预测与优化调度等 25-40万/年 博士研究生 若干人 中国科学院数学与系统科学研究院李韬课题组 北京](https://www.gaoxiaojob.com/job/detail/2345729.html) · 高校人才网 · Mainland China · C 50\n\n## 学术人物建设\n\n- 官方明确招聘：16\n- 基金或项目扩组信号：20（不等于招聘）\n- 长期接受申请：7\n- Fellowship host：4\n- [何鸟 / Niao He](https://postdoc-faculty-radar-public.vercel.app/#people/person-niao-he) · ETH Zurich · ORCID\n- [杜锦泉 / Kim-Chuan Toh](https://postdoc-faculty-radar-public.vercel.app/#people/nus-math-kim-chuan-toh) · National University of Singapore · ORCID\n- [苏文藻 / Anthony Man-Cho So](https://postdoc-faculty-radar-public.vercel.app/#people/cuhk-seem-anthony-so) · The Chinese University of Hong Kong · ORCID\n- [阮越英 / Viet Anh Nguyen](https://postdoc-faculty-radar-public.vercel.app/#people/person-viet-anh-nguyen) · The Chinese University of Hong Kong · ORCID\n- [徐芦泽 / Luze Xu](https://postdoc-faculty-radar-public.vercel.app/#people/person-luze-xu) · The Hong Kong University of Science and Technology · ORCID\n- [梅三友 / Sanyou Mei](https://postdoc-faculty-radar-public.vercel.app/#people/person-sanyou-mei) · The Hong Kong University of Science and Technology · HKUSTResearchPortalAndAuthorHomepage\n- [谢岳 / Yue Xie](https://postdoc-faculty-radar-public.vercel.app/#people/hku-ids-yue-xie) · The University of Hong Kong · AuthorPublicationPage\n- [Daniel Kuhn](https://postdoc-faculty-radar-public.vercel.app/#people/epfl-rao-daniel-kuhn) · EPFL · ORCID\n- [Nicolas Boumal](https://postdoc-faculty-radar-public.vercel.app/#people/epfl-optim-nicolas-boumal) · EPFL · ORCID\n- [Wolfram Wiesemann](https://postdoc-faculty-radar-public.vercel.app/#people/imperial-wolfram-wiesemann) · Imperial College London · ORCID\n- [Coralia Cartis](https://postdoc-faculty-radar-public.vercel.app/#people/oxford-coralia-cartis) · University of Oxford · ORCID\n- [Michael Ulbrich](https://postdoc-faculty-radar-public.vercel.app/#people/tum-math-michael-ulbrich) · Technical University of Munich · ORCID\n\n## 数据源状态\n\n- 正常或有结果：4/20\n- 抓取失败：Academic Positions · HTTP 403\n- 抓取失败：NTU Careers · HTTP 429\n- 抓取失败：Huawei Noah's Ark Lab · fetch failed\n\n## 查看网站\n\n[打开博后教职职业情报门户](https://postdoc-faculty-radar-public.vercel.app/)\n\n> 自动生成的情报摘要。岗位状态与申请要求以官方原文为准。\n"
     },
     {
       "kind": "monthly",
@@ -83796,11 +84833,24 @@
   ],
   "updates": {
     "windowDays": 7,
-    "generatedAt": "2026-11-29T08:41:51.291Z",
-    "newCount": 0,
+    "generatedAt": "2026-11-30T09:46:51.476Z",
+    "newCount": 1,
     "updatedCount": 0,
     "expiredCount": 8,
     "items": [
+      {
+        "id": "9e44649b29037bbd",
+        "kind": "job",
+        "type": "new",
+        "labelZh": "本周新增",
+        "title": "SSFPOSTDOC26",
+        "organization": "MathJobs.org",
+        "region": "Global",
+        "priority": "B",
+        "score": 64,
+        "sourceUrl": "https://www.mathjobs.org/jobs?joblst-481-28871=",
+        "changedAt": "2026-11-30T09:46:05.611Z"
+      },
       {
         "id": "5df2d0084c158fec",
         "kind": "job",
@@ -83929,7 +84979,7 @@
         "trust": "official",
         "evergreen": true,
         "fieldRelevantSource": false,
-        "createdAt": "2026-11-29T08:41:32.703Z",
+        "createdAt": "2026-11-30T09:46:05.611Z",
         "id": "1411a9a5c5c5768d",
         "matchScore": 74,
         "priority": "B",
@@ -83942,11 +84992,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Europe · Fellowship · scientific computing / applied mathematics",
-        "updatedAt": "2026-11-29T08:41:32.703Z",
+        "updatedAt": "2026-11-30T09:46:05.611Z",
         "lifecycleStatus": "watchlist",
         "lifecycleLabelZh": "长期关注",
         "firstSeenAt": "2026-07-09T16:37:03.501Z",
-        "lastSeenAt": "2026-11-29T08:41:32.703Z",
+        "lastSeenAt": "2026-11-30T09:46:05.611Z",
         "lastChangedAt": "2026-07-09T16:37:03.501Z",
         "archivedAt": null,
         "stale": false,
@@ -83994,7 +85044,7 @@
         "trust": "official",
         "evergreen": true,
         "fieldRelevantSource": false,
-        "createdAt": "2026-11-29T08:41:32.703Z",
+        "createdAt": "2026-11-30T09:46:05.611Z",
         "id": "576a05e8b695f331",
         "matchScore": 64,
         "priority": "B",
@@ -84004,11 +85054,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Hong Kong · Fellowship",
-        "updatedAt": "2026-11-29T08:41:32.703Z",
+        "updatedAt": "2026-11-30T09:46:05.611Z",
         "lifecycleStatus": "watchlist",
         "lifecycleLabelZh": "长期关注",
         "firstSeenAt": "2026-07-09T16:37:03.501Z",
-        "lastSeenAt": "2026-11-29T08:41:32.703Z",
+        "lastSeenAt": "2026-11-30T09:46:05.611Z",
         "lastChangedAt": "2026-07-09T16:37:03.501Z",
         "archivedAt": null,
         "stale": false,
@@ -84056,7 +85106,7 @@
         "trust": "official",
         "evergreen": true,
         "fieldRelevantSource": false,
-        "createdAt": "2026-11-29T08:41:32.703Z",
+        "createdAt": "2026-11-30T09:46:05.611Z",
         "id": "bbac44b5da0bc36a",
         "matchScore": 64,
         "priority": "B",
@@ -84066,11 +85116,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Singapore · Fellowship",
-        "updatedAt": "2026-11-29T08:41:32.703Z",
+        "updatedAt": "2026-11-30T09:46:05.611Z",
         "lifecycleStatus": "watchlist",
         "lifecycleLabelZh": "长期关注",
         "firstSeenAt": "2026-07-09T16:37:03.501Z",
-        "lastSeenAt": "2026-11-29T08:41:32.703Z",
+        "lastSeenAt": "2026-11-30T09:46:05.611Z",
         "lastChangedAt": "2026-07-09T16:37:03.501Z",
         "archivedAt": null,
         "stale": false,
@@ -84117,7 +85167,7 @@
         "trust": "official",
         "evergreen": true,
         "fieldRelevantSource": false,
-        "createdAt": "2026-11-29T08:41:32.703Z",
+        "createdAt": "2026-11-30T09:46:05.611Z",
         "id": "e1e5047f5f87635e",
         "matchScore": 59,
         "priority": "C",
@@ -84127,11 +85177,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Europe · Fellowship",
-        "updatedAt": "2026-11-29T08:41:32.703Z",
+        "updatedAt": "2026-11-30T09:46:05.611Z",
         "lifecycleStatus": "watchlist",
         "lifecycleLabelZh": "长期关注",
         "firstSeenAt": "2026-07-09T16:37:03.501Z",
-        "lastSeenAt": "2026-11-29T08:41:32.703Z",
+        "lastSeenAt": "2026-11-30T09:46:05.611Z",
         "lastChangedAt": "2026-07-09T16:37:03.501Z",
         "archivedAt": null,
         "stale": false,
@@ -84186,7 +85236,7 @@
         "fieldRelevantSource": true,
         "status": "active",
         "trust": "official",
-        "fetchedAt": "2026-11-29T08:41:32.703Z",
+        "fetchedAt": "2026-11-30T09:46:05.611Z",
         "id": "590db377b3a38b8f",
         "matchScore": 55,
         "priority": "C",
@@ -84196,11 +85246,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Hong Kong · Fellowship",
-        "updatedAt": "2026-11-29T08:41:32.703Z",
+        "updatedAt": "2026-11-30T09:46:05.611Z",
         "lifecycleStatus": "active",
         "lifecycleLabelZh": "当前有效",
         "firstSeenAt": "2026-11-17T09:10:02.476Z",
-        "lastSeenAt": "2026-11-29T08:41:32.703Z",
+        "lastSeenAt": "2026-11-30T09:46:05.611Z",
         "lastChangedAt": "2026-11-17T09:10:02.476Z",
         "changeType": null,
         "archivedAt": null,
@@ -84253,7 +85303,7 @@
         "fieldRelevantSource": true,
         "status": "active",
         "trust": "official",
-        "fetchedAt": "2026-11-29T08:41:32.703Z",
+        "fetchedAt": "2026-11-30T09:46:05.611Z",
         "id": "90495fdf51b8a39a",
         "matchScore": 55,
         "priority": "C",
@@ -84263,11 +85313,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Hong Kong · Fellowship",
-        "updatedAt": "2026-11-29T08:41:32.703Z",
+        "updatedAt": "2026-11-30T09:46:05.611Z",
         "lifecycleStatus": "active",
         "lifecycleLabelZh": "当前有效",
         "firstSeenAt": "2026-11-17T09:10:02.476Z",
-        "lastSeenAt": "2026-11-29T08:41:32.703Z",
+        "lastSeenAt": "2026-11-30T09:46:05.611Z",
         "lastChangedAt": "2026-11-17T09:10:02.476Z",
         "changeType": null,
         "archivedAt": null,
@@ -84302,7 +85352,84 @@
         "freshness": null
       }
     ],
-    "deadlines": [],
+    "deadlines": [
+      {
+        "title": "SSFPOSTDOC26",
+        "institution": "MathJobs.org",
+        "department": "",
+        "region": "Global",
+        "country": "Global",
+        "roleType": "postdoc",
+        "track": "academia",
+        "sourceName": "MathJobs.org",
+        "sourceId": "mathjobs",
+        "sourceUrl": "https://www.mathjobs.org/jobs?joblst-481-28871=",
+        "originalSourceUrl": "https://www.mathjobs.org/jobs",
+        "description": "SSFPOSTDOC26 University of Notre Dame, Applied and Computational Math and Statistics [SSFPOSTDOC26] SOCIETY OF SCIENCE FELLOWS (deadline 2026/11/30 11:59PM) [TTT26] Instructor/Assistant/Associate/Full Professor in Applied and Computational Mathematics and Statistics - Multiple Positions (deadline 2026/11/30 11:59PM) https://www.mathjobs.org/jobs?joblst-481-28871=",
+        "keywords": [
+          "computational mathematics"
+        ],
+        "deadline": "2026-11-30",
+        "fieldRelevantSource": true,
+        "status": "active",
+        "trust": "academic_board",
+        "fetchedAt": "2026-11-30T09:46:05.611Z",
+        "id": "9e44649b29037bbd",
+        "matchScore": 64,
+        "priority": "B",
+        "matchedKeywords": [
+          "computational mathematics",
+          "statistics"
+        ],
+        "negativeKeywords": [],
+        "relevance": "core",
+        "roleLabelZh": "博后",
+        "sourceTrustLabelZh": "权威平台",
+        "simpleReason": "Global · 博后 · computational mathematics / statistics",
+        "updatedAt": "2026-11-30T09:46:05.611Z",
+        "lifecycleStatus": "active",
+        "lifecycleLabelZh": "当前有效",
+        "firstSeenAt": "2026-11-30T09:46:05.611Z",
+        "lastSeenAt": "2026-11-30T09:46:05.611Z",
+        "lastChangedAt": "2026-11-30T09:46:05.611Z",
+        "changeType": "new",
+        "archivedAt": null,
+        "stale": false,
+        "ai": {
+          "status": "deepseek",
+          "generatedAt": "2026-11-30T09:46:23.489Z",
+          "jobFingerprint": "B|64|Global · 博后 · computational mathematics / statistics|core|computational mathematics|statistics",
+          "notice": "AI 辅助生成，需核验",
+          "summaryZh": "圣母大学应用与计算数学及统计系通过 MathJobs.org 发布的 Society of Science Fellows 博士后岗位（编号 SSFPOSTDOC26），截止日期为 2026-11-30。公开信息仅包含岗位名称、所属机构、学科方向与截止日期，未提供薪酬、任期、教学负担、申请材料清单等细节。",
+          "tagsZh": [
+            "博士后",
+            "应用与计算数学",
+            "统计学",
+            "圣母大学",
+            "MathJobs.org",
+            "Society of Science Fellows"
+          ],
+          "positiveZh": [
+            "依托圣母大学应用与计算数学及统计系，学科方向与计算数学、统计学关键词匹配",
+            "Society of Science Fellows 属于有明确命名的博士后项目，通常具备一定的机构资源支持",
+            "截止日期较晚（2026-11-30），准备时间相对充裕"
+          ],
+          "negativeZh": [
+            "公开信息缺少薪酬、任期长度、教学与科研职责比例等关键条款",
+            "未列出申请材料清单、推荐信要求与遴选流程",
+            "岗位描述中同时混入其他教职招聘条目，信息颗粒度较低"
+          ],
+          "riskZh": "尚未完成 DeepSeek 深度分析；申请前需要核验官方原文、截止日期和材料要求。",
+          "nextStepZh": "优先打开官方链接，确认 host、申请材料和时间线。",
+          "depth": "basic"
+        },
+        "freshness": {
+          "type": "new",
+          "labelZh": "本周新增",
+          "highlighted": true
+        }
+      }
+    ],
     "privateActions": []
   }
 }

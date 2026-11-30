@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
   "provider": "ORCID",
-  "generatedAt": "2026-11-23T08:54:39.576Z",
-  "fetchedAt": "2026-11-09T07:52:30.452Z",
+  "generatedAt": "2026-11-30T09:46:01.605Z",
+  "fetchedAt": "2026-11-30T09:46:00.181Z",
   "scopeNoteZh": "成果由作者 ORCID 公开记录与 Crossref 中带同一 ORCID 的 DOI 元数据合并，通常仍是论文量下界，不等同于完整论文总数。",
   "profiles": [
     {
@@ -39304,6 +39304,569 @@
           "department": "Electrical Engineering Department ESAT",
           "startYear": "2006",
           "endYear": "2013"
+        }
+      ]
+    },
+    {
+      "internalId": "at-tu-graz-vlo-pock",
+      "sourceKind": "lab",
+      "sourceKinds": [
+        "lab"
+      ],
+      "sourceRecordIds": {
+        "labs": [
+          "at-tu-graz-vlo-pock"
+        ],
+        "people": []
+      },
+      "name": "Thomas Pock",
+      "fetchedAt": "2026-11-30T09:45:58.401Z",
+      "resolution": {
+        "method": "explicit_orcid",
+        "status": "confirmed",
+        "confidence": "exact_orcid_and_name",
+        "reason": "The tracked record supplied an ORCID and the public ORCID name matches."
+      },
+      "author": {
+        "orcid": "0000-0001-6120-1058",
+        "orcidUrl": "https://orcid.org/0000-0001-6120-1058",
+        "displayName": "Thomas Pock"
+      },
+      "metrics": {
+        "worksCount": 19,
+        "recentWorksCount": 12,
+        "citedByCount": null,
+        "hIndex": null,
+        "recent5Years": {
+          "fromYear": 2022,
+          "toYear": 2026,
+          "worksCount": 12,
+          "yearly": [
+            {
+              "year": 2022,
+              "worksCount": 4
+            },
+            {
+              "year": 2023,
+              "worksCount": 4
+            },
+            {
+              "year": 2024,
+              "worksCount": 0
+            },
+            {
+              "year": 2025,
+              "worksCount": 2
+            },
+            {
+              "year": 2026,
+              "worksCount": 2
+            }
+          ]
+        },
+        "countLabelZh": "ORCID / Crossref 关联成果记录",
+        "countCaveatZh": "合并作者 ORCID 公开记录与 Crossref 中明确携带同一 ORCID 的 DOI 元数据；去重后的记录通常仍是论文量下界。",
+        "sourceCounts": {
+          "orcidRecordCount": 0,
+          "crossrefOrcidWorksCount": 19,
+          "mergedRecordCount": 19,
+          "checkedAt": "2026-11-30T09:45:58.401Z"
+        }
+      },
+      "works": [
+        {
+          "title": "Bigger Isn’t Always Better: Towards a General Prior for Medical Image Reconstruction",
+          "publicationYear": 2026,
+          "publicationDate": "2026-6",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1007/s11263-026-02904-1",
+          "url": "https://doi.org/10.1007/s11263-026-02904-1",
+          "source": {
+            "displayName": "International Journal of Computer Vision"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Synthetische Generierung von Trainingsdaten für kontrollierbares Lernen von Bilderkennungsverfahren im Recycling",
+          "publicationYear": 2026,
+          "publicationDate": "2026-2-3",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1007/s00506-026-01208-5",
+          "url": "https://doi.org/10.1007/s00506-026-01208-5",
+          "source": {
+            "displayName": "Österreichische Wasser- und Abfallwirtschaft"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "ELEN – Predicting Loop Quality in Protein Structure Models",
+          "publicationYear": 2025,
+          "publicationDate": "2025-8-10",
+          "type": "preprint",
+          "doi": "https://doi.org/10.1101/2025.08.07.668890",
+          "url": "https://doi.org/10.1101/2025.08.07.668890",
+          "source": null,
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Product of Gaussian Mixture Diffusion Model for Non-linear MRI Inversion",
+          "publicationYear": 2025,
+          "publicationDate": "2025",
+          "type": "book-chapter",
+          "doi": "https://doi.org/10.1007/978-3-031-92366-1_12",
+          "url": "https://doi.org/10.1007/978-3-031-92366-1_12",
+          "source": {
+            "displayName": "Lecture Notes in Computer Science"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Deep Learning Reconstruction Enables Prospectively Accelerated Clinical Knee MRI",
+          "publicationYear": 2023,
+          "publicationDate": "2023-4-1",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1148/radiol.220425",
+          "url": "https://doi.org/10.1148/radiol.220425",
+          "source": {
+            "displayName": "Radiology"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Explicit Diffusion of Gaussian Mixture Model Based Image Priors",
+          "publicationYear": 2023,
+          "publicationDate": "2023",
+          "type": "book-chapter",
+          "doi": "https://doi.org/10.1007/978-3-031-31975-4_1",
+          "url": "https://doi.org/10.1007/978-3-031-31975-4_1",
+          "source": {
+            "displayName": "Lecture Notes in Computer Science"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Quantum transport in open spin chains using neural-network quantum states",
+          "publicationYear": 2023,
+          "publicationDate": "2023-5-1",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1103/physrevb.107.205102",
+          "url": "https://doi.org/10.1103/physrevb.107.205102",
+          "source": {
+            "displayName": "Physical Review B"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Stable Deep MRI Reconstruction Using Generative Priors",
+          "publicationYear": 2023,
+          "publicationDate": "2023-12",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/tmi.2023.3311345",
+          "url": "https://doi.org/10.1109/tmi.2023.3311345",
+          "source": {
+            "displayName": "IEEE Transactions on Medical Imaging"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Bayesian Uncertainty Estimation of Learned Variational MRI Reconstruction",
+          "publicationYear": 2022,
+          "publicationDate": "2022-2",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/tmi.2021.3112040",
+          "url": "https://doi.org/10.1109/tmi.2021.3112040",
+          "source": {
+            "displayName": "IEEE Transactions on Medical Imaging"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Is Appearance Free Action Recognition Possible?",
+          "publicationYear": 2022,
+          "publicationDate": "2022",
+          "type": "book-chapter",
+          "doi": "https://doi.org/10.1007/978-3-031-19772-7_10",
+          "url": "https://doi.org/10.1007/978-3-031-19772-7_10",
+          "source": {
+            "displayName": "Lecture Notes in Computer Science"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Learned Variational Video Color Propagation",
+          "publicationYear": 2022,
+          "publicationDate": "2022",
+          "type": "book-chapter",
+          "doi": "https://doi.org/10.1007/978-3-031-20050-2_30",
+          "url": "https://doi.org/10.1007/978-3-031-20050-2_30",
+          "source": {
+            "displayName": "Lecture Notes in Computer Science"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Total Deep Variation: A Stable Regularization Method for Inverse Problems",
+          "publicationYear": 2022,
+          "publicationDate": "2022-12-1",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/tpami.2021.3124086",
+          "url": "https://doi.org/10.1109/tpami.2021.3124086",
+          "source": {
+            "displayName": "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Learning Atrial Fiber Orientations and Conductivity Tensors from Intracardiac Maps Using Physics-Informed Neural Networks",
+          "publicationYear": 2021,
+          "publicationDate": "2021",
+          "type": "book-chapter",
+          "doi": "https://doi.org/10.1007/978-3-030-78710-3_62",
+          "url": "https://doi.org/10.1007/978-3-030-78710-3_62",
+          "source": {
+            "displayName": "Lecture Notes in Computer Science"
+          },
+          "citedByCount": null,
+          "selectionReason": "crossref_orcid_record",
+          "selectionReasons": [
+            "crossref_orcid_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "Improving Optical Flow on a Pyramid Level",
+          "publicationYear": 2020,
+          "publicationDate": "2020",
+          "type": "book-chapter",
+          "doi": "https://doi.org/10.1007/978-3-030-58604-1_46",
+          "url": "https://doi.org/10.1007/978-3-030-58604-1_46",
+          "source": {
+            "displayName": "Lecture Notes in Computer Science"
+          },
+          "citedByCount": null,
+          "selectionReason": "crossref_orcid_record",
+          "selectionReasons": [
+            "crossref_orcid_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "3D Fluid Flow Estimation with Integrated Particle Reconstruction",
+          "publicationYear": 2019,
+          "publicationDate": "2019",
+          "type": "book-chapter",
+          "doi": "https://doi.org/10.1007/978-3-030-12939-2_22",
+          "url": "https://doi.org/10.1007/978-3-030-12939-2_22",
+          "source": {
+            "displayName": "Lecture Notes in Computer Science"
+          },
+          "citedByCount": null,
+          "selectionReason": "crossref_orcid_record",
+          "selectionReasons": [
+            "crossref_orcid_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "A Convex Variational Model for Learning Convolutional Image Atoms from Incomplete Data",
+          "publicationYear": 2019,
+          "publicationDate": "2019-11-18",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1007/s10851-019-00919-7",
+          "url": "https://doi.org/10.1007/s10851-019-00919-7",
+          "source": {
+            "displayName": "Journal of Mathematical Imaging and Vision"
+          },
+          "citedByCount": null,
+          "selectionReason": "crossref_orcid_record",
+          "selectionReasons": [
+            "crossref_orcid_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "Learned Collaborative Stereo Refinement",
+          "publicationYear": 2019,
+          "publicationDate": "2019",
+          "type": "book-chapter",
+          "doi": "https://doi.org/10.1007/978-3-030-33676-9_1",
+          "url": "https://doi.org/10.1007/978-3-030-33676-9_1",
+          "source": {
+            "displayName": "Lecture Notes in Computer Science"
+          },
+          "citedByCount": null,
+          "selectionReason": "crossref_orcid_record",
+          "selectionReasons": [
+            "crossref_orcid_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "Learning Energy Based Inpainting for Optical Flow",
+          "publicationYear": 2019,
+          "publicationDate": "2019",
+          "type": "book-chapter",
+          "doi": "https://doi.org/10.1007/978-3-030-20876-9_22",
+          "url": "https://doi.org/10.1007/978-3-030-20876-9_22",
+          "source": {
+            "displayName": "Lecture Notes in Computer Science"
+          },
+          "citedByCount": null,
+          "selectionReason": "crossref_orcid_record",
+          "selectionReasons": [
+            "crossref_orcid_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "Time Discrete Geodesics in Deep Feature Spaces for Image Morphing",
+          "publicationYear": 2019,
+          "publicationDate": "2019",
+          "type": "book-chapter",
+          "doi": "https://doi.org/10.1007/978-3-030-22368-7_14",
+          "url": "https://doi.org/10.1007/978-3-030-22368-7_14",
+          "source": {
+            "displayName": "Lecture Notes in Computer Science"
+          },
+          "citedByCount": null,
+          "selectionReason": "crossref_orcid_record",
+          "selectionReasons": [
+            "crossref_orcid_record"
+          ],
+          "isRecent": false
+        }
+      ],
+      "conceptTrends": [
+        {
+          "displayName": "Stochastic and robust optimization",
+          "worksCount": 1,
+          "citedByCount": null,
+          "shareOfWorks": 0.083,
+          "trend": "stable_or_low",
+          "yearly": [
+            {
+              "year": 2022,
+              "worksCount": 1
+            },
+            {
+              "year": 2023,
+              "worksCount": 0
+            },
+            {
+              "year": 2024,
+              "worksCount": 0
+            },
+            {
+              "year": 2025,
+              "worksCount": 0
+            },
+            {
+              "year": 2026,
+              "worksCount": 0
+            }
+          ]
+        },
+        {
+          "displayName": "Machine learning optimization",
+          "worksCount": 3,
+          "citedByCount": null,
+          "shareOfWorks": 0.25,
+          "trend": "rising_or_active",
+          "yearly": [
+            {
+              "year": 2022,
+              "worksCount": 0
+            },
+            {
+              "year": 2023,
+              "worksCount": 3
+            },
+            {
+              "year": 2024,
+              "worksCount": 0
+            },
+            {
+              "year": 2025,
+              "worksCount": 0
+            },
+            {
+              "year": 2026,
+              "worksCount": 0
+            }
+          ]
+        },
+        {
+          "displayName": "Variational methods, imaging, and inverse problems",
+          "worksCount": 5,
+          "citedByCount": null,
+          "shareOfWorks": 0.417,
+          "trend": "rising_or_active",
+          "yearly": [
+            {
+              "year": 2022,
+              "worksCount": 3
+            },
+            {
+              "year": 2023,
+              "worksCount": 1
+            },
+            {
+              "year": 2024,
+              "worksCount": 0
+            },
+            {
+              "year": 2025,
+              "worksCount": 0
+            },
+            {
+              "year": 2026,
+              "worksCount": 1
+            }
+          ]
+        },
+        {
+          "displayName": "Control, energy, and network systems",
+          "worksCount": 1,
+          "citedByCount": null,
+          "shareOfWorks": 0.083,
+          "trend": "stable_or_low",
+          "yearly": [
+            {
+              "year": 2022,
+              "worksCount": 0
+            },
+            {
+              "year": 2023,
+              "worksCount": 1
+            },
+            {
+              "year": 2024,
+              "worksCount": 0
+            },
+            {
+              "year": 2025,
+              "worksCount": 0
+            },
+            {
+              "year": 2026,
+              "worksCount": 0
+            }
+          ]
+        },
+        {
+          "displayName": "Algorithms and complexity",
+          "worksCount": 1,
+          "citedByCount": null,
+          "shareOfWorks": 0.083,
+          "trend": "stable_or_low",
+          "yearly": [
+            {
+              "year": 2022,
+              "worksCount": 0
+            },
+            {
+              "year": 2023,
+              "worksCount": 1
+            },
+            {
+              "year": 2024,
+              "worksCount": 0
+            },
+            {
+              "year": 2025,
+              "worksCount": 0
+            },
+            {
+              "year": 2026,
+              "worksCount": 0
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "type": "phd",
+          "degree": "PhD",
+          "institution": "Technische Universität Graz",
+          "department": null,
+          "startYear": "2005",
+          "endYear": "2008"
+        },
+        {
+          "type": "phd",
+          "degree": "MSc",
+          "institution": "Technische Universität Graz",
+          "department": null,
+          "startYear": "1998",
+          "endYear": "2004"
+        },
+        {
+          "type": "current_position",
+          "role": "Univ.-Prof.",
+          "institution": "Technische Universität Graz",
+          "department": "Institute of Computer Graphics and Vision",
+          "startYear": "2014",
+          "endYear": null
         }
       ]
     },
@@ -105811,6 +106374,1011 @@
           "department": "Scientific Computing and Imaging Institute",
           "startYear": "2016",
           "endYear": "2016"
+        }
+      ]
+    },
+    {
+      "internalId": "cuhksz-shi-pu",
+      "sourceKind": "person",
+      "sourceKinds": [
+        "person"
+      ],
+      "sourceRecordIds": {
+        "labs": [],
+        "people": [
+          "cuhksz-shi-pu"
+        ]
+      },
+      "name": "Shi Pu",
+      "fetchedAt": "2026-11-30T09:46:00.181Z",
+      "resolution": {
+        "method": "explicit_orcid",
+        "status": "confirmed",
+        "confidence": "exact_orcid_and_name",
+        "reason": "The tracked record supplied an ORCID and the public ORCID name matches."
+      },
+      "author": {
+        "orcid": "0000-0002-5813-527X",
+        "orcidUrl": "https://orcid.org/0000-0002-5813-527X",
+        "displayName": "Shi Pu"
+      },
+      "metrics": {
+        "worksCount": 44,
+        "recentWorksCount": 16,
+        "citedByCount": null,
+        "hIndex": null,
+        "recent5Years": {
+          "fromYear": 2022,
+          "toYear": 2026,
+          "worksCount": 16,
+          "yearly": [
+            {
+              "year": 2022,
+              "worksCount": 6
+            },
+            {
+              "year": 2023,
+              "worksCount": 5
+            },
+            {
+              "year": 2024,
+              "worksCount": 1
+            },
+            {
+              "year": 2025,
+              "worksCount": 2
+            },
+            {
+              "year": 2026,
+              "worksCount": 2
+            }
+          ]
+        },
+        "countLabelZh": "ORCID / Crossref 关联成果记录",
+        "countCaveatZh": "合并作者 ORCID 公开记录与 Crossref 中明确携带同一 ORCID 的 DOI 元数据；去重后的记录通常仍是论文量下界。",
+        "sourceCounts": {
+          "orcidRecordCount": 38,
+          "crossrefOrcidWorksCount": 20,
+          "mergedRecordCount": 44,
+          "checkedAt": "2026-11-30T09:46:00.181Z"
+        }
+      },
+      "works": [
+        {
+          "title": "Accelerating Decentralized Optimization via Overlapping Local Steps",
+          "publicationYear": 2026,
+          "publicationDate": "2026",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/lcsys.2026.3708613",
+          "url": "https://doi.org/10.1109/lcsys.2026.3708613",
+          "source": {
+            "displayName": "IEEE Control Systems Letters"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Stochastic Push–Pull for Decentralized Nonconvex Optimization",
+          "publicationYear": 2026,
+          "publicationDate": "2026",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/tsp.2026.3675119",
+          "url": "https://doi.org/10.1109/tsp.2026.3675119",
+          "source": {
+            "displayName": "IEEE Transactions on Signal Processing"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "CEDAS: A Compressed Decentralized Stochastic Gradient Method With Improved Convergence",
+          "publicationYear": 2025,
+          "publicationDate": "2025-4",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/tac.2024.3471854",
+          "url": "https://doi.org/10.1109/tac.2024.3471854",
+          "source": {
+            "displayName": "IEEE Transactions on Automatic Control"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Distributed Random Reshuffling Methods With Improved Convergence",
+          "publicationYear": 2025,
+          "publicationDate": "2025-9",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/tac.2025.3552743",
+          "url": "https://doi.org/10.1109/tac.2025.3552743",
+          "source": {
+            "displayName": "IEEE Transactions on Automatic Control"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Distributed Stochastic Optimization Under a General Variance Condition",
+          "publicationYear": 2024,
+          "publicationDate": "2024-9",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/tac.2024.3393169",
+          "url": "https://doi.org/10.1109/tac.2024.3393169",
+          "source": {
+            "displayName": "IEEE Transactions on Automatic Control"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "orcidPutCode": 132350235,
+          "title": "A Linearly Convergent Robust Compressed Push-Pull Method for Decentralized Optimization",
+          "publicationYear": 2023,
+          "publicationDate": "2023",
+          "type": "other",
+          "doi": "https://doi.org/10.48550/arXiv.2303.07091",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85150768569&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent",
+          "selectionReasons": [
+            "recent"
+          ],
+          "isRecent": true
+        },
+        {
+          "orcidPutCode": 132350257,
+          "title": "CEDAS: A COMPRESSED DECENTRALIZED STOCHASTIC GRADIENT METHOD WITH IMPROVED CONVERGENCE",
+          "publicationYear": 2023,
+          "publicationDate": "2023",
+          "type": "other",
+          "doi": "https://doi.org/10.48550/arXiv.2301.05872",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85146877464&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent",
+          "selectionReasons": [
+            "recent"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Distributed Random Reshuffling Over Networks",
+          "publicationYear": 2023,
+          "publicationDate": "2023",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/tsp.2023.3262181",
+          "url": "https://doi.org/10.1109/tsp.2023.3262181",
+          "source": {
+            "displayName": "IEEE Transactions on Signal Processing"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent_crossref_orcid",
+          "selectionReasons": [
+            "recent_crossref_orcid"
+          ],
+          "isRecent": true
+        },
+        {
+          "orcidPutCode": 132350252,
+          "title": "DISTRIBUTED STOCHASTIC OPTIMIZATION UNDER A GENERAL VARIANCE CONDITION",
+          "publicationYear": 2023,
+          "publicationDate": "2023",
+          "type": "other",
+          "doi": "https://doi.org/10.48550/arXiv.2301.12677",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85147695334&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent",
+          "selectionReasons": [
+            "recent"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "Private and Accurate Decentralized Optimization via Encrypted and Structured Functional Perturbation",
+          "publicationYear": 2023,
+          "publicationDate": "2023",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/LCSYS.2022.3232210",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85146229393&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "IEEE Control Systems Letters"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent",
+          "selectionReasons": [
+            "recent_crossref_orcid",
+            "recent"
+          ],
+          "isRecent": true,
+          "orcidPutCode": 132350255
+        },
+        {
+          "orcidPutCode": 132350247,
+          "title": "A Compressed Gradient Tracking Method for Decentralized Optimization with Linear Convergence",
+          "publicationYear": 2022,
+          "publicationDate": "2022",
+          "type": "other",
+          "doi": "https://doi.org/10.48550/arXiv.2205.12623",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85131521270&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent",
+          "selectionReasons": [
+            "recent"
+          ],
+          "isRecent": true
+        },
+        {
+          "title": "A Compressed Gradient Tracking Method for Decentralized Optimization With Linear Convergence",
+          "publicationYear": 2022,
+          "publicationDate": "2022",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/TAC.2022.3180695",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85131724040&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "IEEE Transactions on Automatic Control"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent",
+          "selectionReasons": [
+            "recent_crossref_orcid",
+            "recent"
+          ],
+          "isRecent": true,
+          "orcidPutCode": 132350253
+        },
+        {
+          "title": "A Sharp Estimate on the Transient Time of Distributed Stochastic Gradient Descent",
+          "publicationYear": 2022,
+          "publicationDate": "2022",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/TAC.2021.3126253",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85141477479&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "IEEE Transactions on Automatic Control"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent",
+          "selectionReasons": [
+            "recent_crossref_orcid",
+            "recent"
+          ],
+          "isRecent": true,
+          "orcidPutCode": 132350254
+        },
+        {
+          "title": "Compressed Gradient Tracking for Decentralized Optimization Over General Directed Networks",
+          "publicationYear": 2022,
+          "publicationDate": "2022",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/TSP.2022.3160238",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85126716860&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "IEEE Transactions on Signal Processing"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent",
+          "selectionReasons": [
+            "recent_crossref_orcid",
+            "recent"
+          ],
+          "isRecent": true,
+          "orcidPutCode": 132350232
+        },
+        {
+          "title": "Improving the Transient Times for Distributed Stochastic Gradient Methods",
+          "publicationYear": 2022,
+          "publicationDate": "2022",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/TAC.2022.3201141",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85137611675&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "IEEE Transactions on Automatic Control"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent",
+          "selectionReasons": [
+            "recent_crossref_orcid",
+            "recent"
+          ],
+          "isRecent": true,
+          "orcidPutCode": 132350258
+        },
+        {
+          "orcidPutCode": 132350234,
+          "title": "Private and Accurate Decentralized Optimization via Encrypted and Structured Functional Perturbation",
+          "publicationYear": 2022,
+          "publicationDate": "2022",
+          "type": "other",
+          "doi": "https://doi.org/10.48550/arXiv.2209.01756",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85138001233&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "recent",
+          "selectionReasons": [
+            "recent"
+          ],
+          "isRecent": true
+        },
+        {
+          "orcidPutCode": 132350218,
+          "title": "Compressed Gradient Tracking for Decentralized Optimization Over General Directed Networks",
+          "publicationYear": 2021,
+          "publicationDate": "2021",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85109062673&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "orcidPutCode": 132350220,
+          "title": "Compressed gradient tracking methods for decentralized optimization with linear convergence",
+          "publicationYear": 2021,
+          "publicationDate": "2021",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85110984773&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "orcidPutCode": 132350245,
+          "title": "Distributed Random Reshuffling over Networks",
+          "publicationYear": 2021,
+          "publicationDate": "2021",
+          "type": "other",
+          "doi": "https://doi.org/10.48550/arXiv.2112.15287",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85134406663&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "Distributed stochastic gradient tracking methods",
+          "publicationYear": 2021,
+          "publicationDate": "2021",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1007/s10107-020-01487-0",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85082773201&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "Mathematical Programming"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "crossref_orcid_record",
+            "career_record"
+          ],
+          "isRecent": false,
+          "orcidPutCode": 132350250
+        },
+        {
+          "orcidPutCode": 132350219,
+          "title": "Improving the transient times for distributed stochastic gradient methods",
+          "publicationYear": 2021,
+          "publicationDate": "2021",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85108547313&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "orcidPutCode": 132350216,
+          "title": "Optimal Gradient Tracking for Decentralized Optimization",
+          "publicationYear": 2021,
+          "publicationDate": "2021",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85118304528&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "orcidPutCode": 132350217,
+          "title": "Provably accelerated decentralized gradient method over unbalanced directed graphs",
+          "publicationYear": 2021,
+          "publicationDate": "2021",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85112565595&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "Push-Pull Gradient Methods for Distributed Optimization in Networks",
+          "publicationYear": 2021,
+          "publicationDate": "2021",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/TAC.2020.2972824",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85098326167&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "IEEE Transactions on Automatic Control"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "crossref_orcid_record",
+            "career_record"
+          ],
+          "isRecent": false,
+          "orcidPutCode": 132350249
+        },
+        {
+          "orcidPutCode": 132350221,
+          "title": "A general framework for decentralized optimization with first-order methods",
+          "publicationYear": 2020,
+          "publicationDate": "2020",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85098386076&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "A General Framework for Decentralized Optimization with First-Order Methods",
+          "publicationYear": 2020,
+          "publicationDate": "2020",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/JPROC.2020.3024266",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85095718721&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "Proceedings of the IEEE"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "crossref_orcid_record",
+            "career_record"
+          ],
+          "isRecent": false,
+          "orcidPutCode": 132350239
+        },
+        {
+          "orcidPutCode": 132350246,
+          "title": "A Robust Gradient Tracking Method for Distributed Optimization over Directed Networks",
+          "publicationYear": 2020,
+          "publicationDate": "2020",
+          "type": "conference-paper",
+          "doi": "https://doi.org/10.1109/CDC42340.2020.9303917",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85099880566&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "Proceedings of the IEEE Conference on Decision and Control"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "orcidPutCode": 132350222,
+          "title": "A Robust Gradient Tracking Method for Distributed Optimization over Directed Networks",
+          "publicationYear": 2020,
+          "publicationDate": "2020",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85093783218&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "An Online Mechanism for Resource Allocation in Networks",
+          "publicationYear": 2020,
+          "publicationDate": "2020",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/TCNS.2020.2964142",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85083730217&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "IEEE Transactions on Control of Network Systems"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "crossref_orcid_record",
+            "career_record"
+          ],
+          "isRecent": false,
+          "orcidPutCode": 132350238
+        },
+        {
+          "title": "Asymptotic Network Independence in Distributed Stochastic Optimization for Machine Learning: Examining Distributed and Centralized Stochastic Gradient Descent",
+          "publicationYear": 2020,
+          "publicationDate": "2020",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/MSP.2020.2975212",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85084565745&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "IEEE Signal Processing Magazine"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "crossref_orcid_record",
+            "career_record"
+          ],
+          "isRecent": false,
+          "orcidPutCode": 132350256
+        },
+        {
+          "orcidPutCode": 132350224,
+          "title": "A sharp estimate on the transient time of distributed stochastic gradient descent",
+          "publicationYear": 2019,
+          "publicationDate": "2019",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85104194318&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "orcidPutCode": 132350223,
+          "title": "Asymptotic network independence in distributed optimization for machine learning",
+          "publicationYear": 2019,
+          "publicationDate": "2019",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85094058028&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "orcidPutCode": 132350228,
+          "title": "A distributed stochastic gradient tracking method",
+          "publicationYear": 2018,
+          "publicationDate": "2018",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85092816421&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "orcidPutCode": 132350259,
+          "title": "A Distributed Stochastic Gradient Tracking Method",
+          "publicationYear": 2018,
+          "publicationDate": "2018",
+          "type": "conference-paper",
+          "doi": "https://doi.org/10.1109/CDC.2018.8618708",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85062168618&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "Proceedings of the IEEE Conference on Decision and Control"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "A flocking-based approach for distributed stochastic optimization",
+          "publicationYear": 2018,
+          "publicationDate": "2018",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1287/opre.2017.1666",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85042858705&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "Operations Research"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "crossref_orcid_record",
+            "career_record"
+          ],
+          "isRecent": false,
+          "orcidPutCode": 132350251
+        },
+        {
+          "orcidPutCode": 132350229,
+          "title": "A push-pull gradient method for distributed optimization in networks",
+          "publicationYear": 2018,
+          "publicationDate": "2018",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85094345337&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "orcidPutCode": 132350248,
+          "title": "A Push-Pull Gradient Method for Distributed Optimization in Networks",
+          "publicationYear": 2018,
+          "publicationDate": "2018",
+          "type": "conference-paper",
+          "doi": "https://doi.org/10.1109/CDC.2018.8619047",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85062168090&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "Proceedings of the IEEE Conference on Decision and Control"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "orcidPutCode": 132350227,
+          "title": "Distributed stochastic gradient tracking methods",
+          "publicationYear": 2018,
+          "publicationDate": "2018",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85092875648&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "Erratum: Swarming for faster convergence in stochastic optimization",
+          "publicationYear": 2018,
+          "publicationDate": "2018",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1137/18M1209672",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85060052479&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "SIAM Journal on Control and Optimization"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "crossref_orcid_record",
+            "career_record"
+          ],
+          "isRecent": false,
+          "orcidPutCode": 132350244
+        },
+        {
+          "orcidPutCode": 132350225,
+          "title": "Push-pull gradient methods for distributed optimization in networks",
+          "publicationYear": 2018,
+          "publicationDate": "2018",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85092853337&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "Swarming for faster convergence in stochastic optimization",
+          "publicationYear": 2018,
+          "publicationDate": "2018",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1137/17M1111085",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85053561758&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "SIAM Journal on Control and Optimization"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "crossref_orcid_record",
+            "career_record"
+          ],
+          "isRecent": false,
+          "orcidPutCode": 132350240
+        },
+        {
+          "orcidPutCode": 132350226,
+          "title": "Swarming for faster convergence in stochastic optimization",
+          "publicationYear": 2018,
+          "publicationDate": "2018",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85093716193&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "orcidPutCode": 132350230,
+          "title": "A flocking-based approach for distributed stochastic optimization",
+          "publicationYear": 2017,
+          "publicationDate": "2017",
+          "type": "other",
+          "doi": null,
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85094403223&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "arXiv"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "career_record"
+          ],
+          "isRecent": false
+        },
+        {
+          "title": "Noise Reduction by Swarming in Social Foraging",
+          "publicationYear": 2016,
+          "publicationDate": "2016",
+          "type": "journal-article",
+          "doi": "https://doi.org/10.1109/TAC.2016.2529958",
+          "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85004125615&partnerID=MN8TOARS",
+          "source": {
+            "displayName": "IEEE Transactions on Automatic Control"
+          },
+          "citedByCount": null,
+          "selectionReason": "career_record",
+          "selectionReasons": [
+            "crossref_orcid_record",
+            "career_record"
+          ],
+          "isRecent": false,
+          "orcidPutCode": 132350237
+        }
+      ],
+      "conceptTrends": [
+        {
+          "displayName": "Stochastic and robust optimization",
+          "worksCount": 7,
+          "citedByCount": null,
+          "shareOfWorks": 0.438,
+          "trend": "rising_or_active",
+          "yearly": [
+            {
+              "year": 2022,
+              "worksCount": 2
+            },
+            {
+              "year": 2023,
+              "worksCount": 2
+            },
+            {
+              "year": 2024,
+              "worksCount": 1
+            },
+            {
+              "year": 2025,
+              "worksCount": 1
+            },
+            {
+              "year": 2026,
+              "worksCount": 1
+            }
+          ]
+        },
+        {
+          "displayName": "Nonsmooth and nonconvex optimization",
+          "worksCount": 1,
+          "citedByCount": null,
+          "shareOfWorks": 0.063,
+          "trend": "stable_or_low",
+          "yearly": [
+            {
+              "year": 2022,
+              "worksCount": 0
+            },
+            {
+              "year": 2023,
+              "worksCount": 0
+            },
+            {
+              "year": 2024,
+              "worksCount": 0
+            },
+            {
+              "year": 2025,
+              "worksCount": 0
+            },
+            {
+              "year": 2026,
+              "worksCount": 1
+            }
+          ]
+        },
+        {
+          "displayName": "Control, energy, and network systems",
+          "worksCount": 7,
+          "citedByCount": null,
+          "shareOfWorks": 0.438,
+          "trend": "rising_or_active",
+          "yearly": [
+            {
+              "year": 2022,
+              "worksCount": 3
+            },
+            {
+              "year": 2023,
+              "worksCount": 2
+            },
+            {
+              "year": 2024,
+              "worksCount": 1
+            },
+            {
+              "year": 2025,
+              "worksCount": 1
+            },
+            {
+              "year": 2026,
+              "worksCount": 0
+            }
+          ]
+        },
+        {
+          "displayName": "Algorithms and complexity",
+          "worksCount": 8,
+          "citedByCount": null,
+          "shareOfWorks": 0.5,
+          "trend": "rising_or_active",
+          "yearly": [
+            {
+              "year": 2022,
+              "worksCount": 5
+            },
+            {
+              "year": 2023,
+              "worksCount": 1
+            },
+            {
+              "year": 2024,
+              "worksCount": 0
+            },
+            {
+              "year": 2025,
+              "worksCount": 1
+            },
+            {
+              "year": 2026,
+              "worksCount": 1
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "type": "phd",
+          "degree": "Education",
+          "institution": "University of Virginia",
+          "department": null,
+          "startYear": null,
+          "endYear": null
+        },
+        {
+          "type": "current_position",
+          "role": "Employment",
+          "institution": "Chinese University of Hong Kong, Shenzhen",
+          "department": null,
+          "startYear": null,
+          "endYear": null
         }
       ]
     }

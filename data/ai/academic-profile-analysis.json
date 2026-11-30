@@ -2351,5 +2351,155 @@
       "招聘信号为 no_public_signal，个人组是否招 postdoc 需逐次核验，置信度 C。",
       "输入未包含教育、博后与任职变化记录，无法归纳职业路径细节。"
     ]
+  },
+  "cuhksz-shi-pu": {
+    "status": "deepseek",
+    "generatedAt": "2026-11-30T09:46:32.000Z",
+    "profileFingerprint": "12ee7dc2470016595b0de18a24726a41d8a8c6fc6990e33bc9cda3ff4748f5eb",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "研究主线为分布式与随机优化，涵盖梯度跟踪、Push-Pull 方法、网络瞬态复杂度、压缩与异步去中心化优化，并延伸至双层优化与大模型训练；成果见于 Mathematical Programming、SIAM Journal on Optimization、IEEE TAC/TSP 等。",
+    "methods": [
+      "stochastic optimization and uncertainty methods",
+      "first-order methods",
+      "distributed and federated optimization",
+      "mathematical optimization"
+    ],
+    "applications": [
+      "networked and distributed systems",
+      "decision-making and operations"
+    ],
+    "careerPatternZh": "公开信息显示其博士就读于 University of Virginia，2016 年获博士学位；现任香港中文大学（深圳）副教授、总统青年学者。其余任职起止时间未在输入中给出。",
+    "caveatsZh": [
+      "论文计数 22 篇来自作者主页 Journal Papers 栏目逐条统计，未含预印本、会议论文与书章。",
+      "顶会/顶刊计数为已核验代表作中可识别 venue 的保守下限，不等同完整履历总数。",
+      "部分主题年度计数与占比来自公开研究字段的派生统计，引用数为空。",
+      "时间线未给出各任职起止年份，无法判断任职变化细节。",
+      "招聘信号为 no_public_signal，无公开招聘证据。"
+    ]
+  },
+  "berkeley-lavaei-optimization-control": {
+    "status": "deepseek",
+    "generatedAt": "2026-11-30T09:46:32.000Z",
+    "profileFingerprint": "fe636220b970b569c5b5d3e3f6a17d9ef8436e4f0c8cb93d767c1b94eb619abc",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "公开资料将研究主线概括为非凸优化、半定规划、控制、电力系统与运筹学；近期演进包括从半定松弛与零对偶间隙推进最优潮流和分布式控制，转向非凸矩阵恢复、在线非凸优化与强化学习，并近年集中于对抗环境系统辨识、随机 SQP、低秩神经网络与 AI 赋能的能源系统优化。",
+    "methods": [
+      "conic and semidefinite optimization",
+      "optimal-control methods",
+      "mathematical optimization"
+    ],
+    "applications": [
+      "energy and power systems",
+      "control and dynamical systems",
+      "decision-making and operations"
+    ],
+    "careerPatternZh": "输入未提供公开教育、博后或任职变化的时间线信息，仅显示当前任职于 University of California, Berkeley。",
+    "caveatsZh": [
+      "论文计数为作者官方论文页逐条核验的 8 篇 2023-2026 代表作，属近期正式论文下界，完整目录远长于此。",
+      "顶会/顶刊计数仅基于已核验代表作中可识别的核心 venue，为保守下限，不等同完整履历总数。",
+      "输入未提供教育、博后、任职变化时间线，无法总结职业路径细节。",
+      "招聘信号为 no_public_signal，未见常驻 openings，不能据此推断招聘可能性。"
+    ]
+  },
+  "nus-jie-sun-optimization-benchmark": {
+    "status": "deepseek",
+    "generatedAt": "2026-11-30T09:46:32.000Z",
+    "profileFingerprint": "2c1bb896da49627ad745116dd6bd6a756a001bc1d76aa1b13cc94ee96310ba8b",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "公开资料将研究主线概括为半光滑 Newton 方法、内点法、随机变分不等式、半定优化与非光滑优化；近期发展包括随机变分不等式、渐进套期保值与多阶段随机优化。",
+    "methods": [
+      "stochastic optimization and uncertainty methods",
+      "variational-inequality and monotone-operator methods",
+      "nonsmooth and variational analysis",
+      "Newton and semismooth Newton methods",
+      "conic and semidefinite optimization",
+      "interior-point methods",
+      "mathematical optimization"
+    ],
+    "applications": [],
+    "careerPatternZh": "公开信息仅显示其任职于新加坡国立大学，NUS Discovery 显示为 emeritus professor；未提供完整教育、博后及任职变化时间线。",
+    "caveatsZh": [
+      "论文计数与招聘状态需以原始来源为准。"
+    ]
+  },
+  "ch-epfl-mcss-hesthaven": {
+    "status": "deepseek",
+    "generatedAt": "2026-11-30T09:46:32.000Z",
+    "profileFingerprint": "d53ec6bd163163494ac69ba2925656f6e3eaf0d5d91291cae4b91edd5f6a9187",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "该公开资料显示，Jan S. Hesthaven 的研究主线是计算数学与数值 PDE：早期以高阶谱方法和间断 Galerkin 方法处理双曲守恒律、电磁与流体问题，随后发展降阶模型、分数阶方程与高性能科学计算，近年将神经网络、物理信息学习与神经经验插值用于参数化 PDE 和模型降阶。资料将其标注为 SIAM Fellow，并称其为计算数学、降阶建模、高阶 PDE 数值方法和 SciML 领域顶级课题组。",
+    "methods": [
+      "stochastic optimization and uncertainty methods",
+      "numerical analysis and scientific computing",
+      "scientific machine learning",
+      "high-order spectral methods",
+      "discontinuous Galerkin methods",
+      "reduced-order modeling"
+    ],
+    "applications": [
+      "machine learning and data science",
+      "physical simulation and scientific computing",
+      "hyperbolic conservation laws",
+      "electromagnetic and fluid problems",
+      "parametric PDEs"
+    ],
+    "careerPatternZh": "输入未提供可核验的教育经历、博士后经历或任职变动时间线（timeline 为空），仅显示其当前身份为 EPFL 教授兼 MCSS 主任；因此无法总结公开的教育、博后与任职变化路径。",
+    "caveatsZh": [
+      "论文计数与招聘状态需以原始来源为准。"
+    ]
+  },
+  "amss-yuhong-dai": {
+    "status": "deepseek",
+    "generatedAt": "2026-11-30T09:46:32.000Z",
+    "profileFingerprint": "a541e9abb79c618c86a40ea7f31c472b6a9a1dfeb9f7b8b57596248ce848f08d",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "该学者围绕连续优化与数值优化建立简洁高效的一阶算法（非线性共轭梯度、Barzilai-Borwein 步长），并扩展到约束优化、内点与 SQP 方法、混合整数优化及信号处理等应用；近期关注强化学习选割、概率覆盖与大规模工程优化。",
+    "methods": [
+      "discrete and mixed-integer optimization",
+      "numerical analysis and scientific computing",
+      "mathematical optimization",
+      "nonlinear conjugate gradient and Barzilai-Borwein step sizes",
+      "interior-point and SQP methods",
+      "augmented Lagrangian methods"
+    ],
+    "applications": [
+      "signal processing",
+      "large-scale engineering optimization",
+      "probabilistic set covering",
+      "pooling problem",
+      "semidefinite programming",
+      "time-periodic parabolic optimal control"
+    ],
+    "careerPatternZh": "公开信息显示其现任中国科学院数学与系统科学研究院院士、教授，并担任国际运筹学会与中国运筹学会领导职务；输入未提供具体教育经历、博士后经历及任职变动时间线。",
+    "caveatsZh": [
+      "publicationMetrics.worksCount=8 仅为官方论文目录中逐条核验的 2022-2025 代表作，属近期正式论文下界，完整目录超过百篇。",
+      "topVenueCountsLowerBound 为空，未提供可识别的核心 venue 计数。",
+      "timeline 为空，教育、博后与任职变化缺少公开时间证据。",
+      "applications 部分由研究字段与代表作标题归纳，输入中 applications 字段本身为空。",
+      "recruitmentSignals 仅记录公开页面存在申请信号，未提供具体名额、岗位或录用证据。",
+      "OpenAlex 身份线索置信度为 B，未用于补充履历。"
+    ]
+  },
+  "amss-xin-liu": {
+    "status": "deepseek",
+    "generatedAt": "2026-11-30T09:46:32.000Z",
+    "profileFingerprint": "fecd6a0bd0a0fc5a0ac782b2332050170441a06ef4b28aef9d0f7d9ef951c066",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "刘歆的研究主线围绕非光滑优化、流形优化、矩阵优化、分布式优化与科学计算展开；公开材料显示其早期工作聚焦大规模特征值、低秩矩阵和正交约束优化，随后形成无正交化流形优化、精确罚函数和分布式 Stiefel 流形算法主线，近年扩展到联邦学习、非光滑双层优化、科学计算和变分蒙特卡洛。",
+    "methods": [
+      "nonsmooth and variational analysis",
+      "distributed and federated optimization",
+      "numerical linear algebra",
+      "numerical analysis and scientific computing",
+      "Riemannian and manifold optimization",
+      "mathematical optimization"
+    ],
+    "applications": [
+      "physical simulation and scientific computing"
+    ],
+    "careerPatternZh": "公开信息仅显示其现任中国科学院数学与系统科学研究院教授、优化与非线性优化研究中心负责人，并获国家杰青、国家优青；未提供可核验的完整教育、博士后及任职变动时间线。",
+    "caveatsZh": [
+      "论文计数与招聘状态需以原始来源为准。"
+    ]
   }
 }
