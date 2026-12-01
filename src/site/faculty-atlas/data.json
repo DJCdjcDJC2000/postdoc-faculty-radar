@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "港校学术路径",
-    "updatedAt": "2026-11-16",
-    "windowStart": "2020-11-16",
-    "windowEnd": "2026-11-16",
-    "version": "2026.11 · 人物解读增补",
-    "sourceCount": 235,
+    "updatedAt": "2026-12-01",
+    "windowStart": "2020-12-01",
+    "windowEnd": "2026-12-01",
+    "version": "2026.12 · 月度核查与方法解读",
+    "sourceCount": 248,
     "scope": "五校主要数学院系及交叉案例",
-    "coverageNote": "已收录档案与精选书目持续补证。历史离职、跨院系全量覆盖及部分入职日期、长期聘任决定仍待核实。",
+    "coverageNote": "四校现行名录于 2026-12-01 复核。CityU 实时名录访问受限，采用 2026-10-23 官方招生手册快照及可读个人研究库、本人履历交叉核查。历史离职、跨院系全量覆盖、部分入职日期与长期聘任决定继续补证。",
     "schedule": {
       "cadence": "monthly",
       "day": 1,
@@ -16,18 +16,18 @@
       "status": "active",
       "automationId": "automation-4",
       "execution": "codex-local",
-      "nextRun": "2026-12-01T10:00:00+08:00"
+      "nextRun": "2027-01-01T10:00:00+08:00"
     },
     "report": {
-      "pages": 216,
-      "edition": "2026-11-16 修订版"
+      "pages": 221,
+      "edition": "2026-12-01 修订版"
     },
     "assessmentCoverage": {
       "profiles": 96,
-      "mentorBiographies": 31,
-      "profilesWithMentorBiographies": 28,
+      "mentorBiographies": 37,
+      "profilesWithMentorBiographies": 31,
       "profilesWithWorks": 96,
-      "abstractReadProfiles": 9
+      "abstractReadProfiles": 13
     }
   },
   "people": [
@@ -77,7 +77,8 @@
         "https://lexiaolai.com/",
         "https://academicdevelopment.hku.hk/new-academic-staff-2024/",
         "https://arxiv.org/abs/2308.00899",
-        "https://hub.hku.hk/handle/10722/345357"
+        "https://hub.hku.hk/handle/10722/345357",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "与你的优化算法路线直接相关。申请前已形成围绕 tame / semialgebraic functions 与一阶方法的连续理论成果，可以参考其问题主线、定理组织和研究陈述。",
       "notes": "博士后经历并非每位受聘者履历中的必要环节。2024 年论文的具体接收日与招聘决策先后仍需逐篇核查。",
@@ -87,8 +88,8 @@
       "topics": [
         "优化与运筹"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "facultyStart": "2024-07",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -119,7 +120,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Xinlin Cao",
@@ -235,7 +245,8 @@
         "https://arxiv.org/abs/2209.02413",
         "https://arxiv.org/abs/2411.18091",
         "https://www.oeaw.ac.at/ricam/staff/Mourad-Sini",
-        "https://www.cityu.edu.hk/stfprofile/hyliu.htm"
+        "https://www.cityu.edu.hk/stfprofile/hyliu.htm",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "与你设想的香港博士后赴欧洲再回港路径高度接近，且包含回港后的 RAP 过渡。比较其出国期间的研究扩展、合作成果和回港时已有成果最有参考价值。",
       "notes": "RAP 转 AP 是职级与岗位变化；个人合约及长期聘任状态未公开。",
@@ -246,8 +257,8 @@
         "计算数学",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "facultyStart": "2024-12",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -352,7 +363,16 @@
             "PolyU AP。2025—2026 年 Math. Ann. 和后续奖项属于后续研究发展。"
           ]
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Guanxing Fu",
@@ -380,7 +400,8 @@
       "sources": [
         "https://www.applied-financial-mathematics.de/guanxing-fu-prof-dr",
         "https://sites.google.com/view/guanxfu/research",
-        "https://www.polyu.edu.hk/ama/people/academic-staff/prof-fu-guanxing/"
+        "https://www.polyu.edu.hk/ama/people/academic-staff/prof-fu-guanxing/",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "提供欧洲训练加亚洲研究经历后进入香港教职的案例。其随机控制与均值场问题和数值优化有方法交集，具体选题仍需按你的 DSLCP 定义对齐。",
       "notes": "个人主页仍写助理教授，理大现行名录为副教授。本报告以名录记录现职，晋升年份与 tenure 决定尚未公开确证。",
@@ -393,8 +414,8 @@
         "概率与统计",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -424,7 +445,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Jiashun Hu",
@@ -458,7 +488,8 @@
       "sources": [
         "https://jiashhu.github.io/cv/",
         "https://jiashhu.github.io/",
-        "https://www.polyu.edu.hk/ama/people/academic-staff/prof-hu-jiashun/"
+        "https://www.polyu.edu.hk/ama/people/academic-staff/prof-hu-jiashun/",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "香港本地博后经 RAP 转 AP 的明确案例。对计算数学方向，值得比较其误差分析、稳定性、算法和多篇连续工作的组合。",
       "notes": "存在同名地球科学研究者。本档只采用清华数学博士、理大 AMA 的本人资料。2026 年论文与 5 月受聘先后需单独核对。",
@@ -469,8 +500,8 @@
         "计算数学",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "facultyStart": "2026-05",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -502,7 +533,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Rong Tang",
@@ -542,7 +582,8 @@
       "sources": [
         "https://ronglotus.github.io/",
         "https://www.polyu.edu.hk/ama/people/academic-staff/prof-tang-rong/",
-        "https://ira.lib.polyu.edu.hk/handle/10397/118256"
+        "https://ira.lib.polyu.edu.hk/handle/10397/118256",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "本地博后转本校教职的近期计算数学案例。可以直接研究她在约三年博后期间形成了怎样的理论与算法成果。",
       "notes": "与科大统计方向的 Rong Tang 唐荣为两位不同学者。本档 2026 年论文中的具体接收时间未逐篇复原。",
@@ -552,8 +593,8 @@
       "topics": [
         "计算数学"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "facultyStart": "2026-05",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -582,7 +623,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Guohao Shen",
@@ -623,7 +673,8 @@
         "https://ghshen1.github.io/cv/",
         "https://ghshen1.github.io/",
         "https://www.hkss.org.hk/images/japrize/2023-24/HKSSJAPrize_Result_2024.pdf",
-        "https://arxiv.org/abs/2104.06708"
+        "https://arxiv.org/abs/2104.06708",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "说明香港博士经本地 RAP 进入 AP 的现实路径。研究从明确的统计问题与非渐近理论出发，逐步延展到 AI，适合参考如何把数学训练转化为可辨识研究线。",
       "notes": "主页 CV 的部分论文仍保留旧 preprint 标注，论文状态以更近期个人首页、期刊或学会公告为准。",
@@ -634,8 +685,8 @@
         "AI 与学习理论",
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、书目与原始摘要核读",
@@ -665,7 +716,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Kexin Chen",
@@ -693,7 +753,8 @@
       "sources": [
         "https://sites.google.com/site/nemechenkexin",
         "https://sites.google.com/site/nemechenkexin/research",
-        "https://research.polyu.edu.hk/en/persons/kexin-chen/"
+        "https://research.polyu.edu.hk/en/persons/kexin-chen/",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "香港博士与本地 RAP 的职业路径参照。对比时应同时看成果深度、研究方向和具体岗位机会。",
       "notes": "本次未找到 AP 任命的准确起始日期；不可据此计算精确的 RAP 转教职等待时长。",
@@ -704,8 +765,8 @@
         "优化与运筹",
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -734,7 +795,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Shijun Zhang",
@@ -780,7 +850,8 @@
       "sources": [
         "https://shijunzhang.top/file/pdf/CV_ShijunZHANG.pdf",
         "https://shijunzhang.top/",
-        "https://www.polyu.edu.hk/ama/people/academic-staff/prof-zhang-shijun/"
+        "https://www.polyu.edu.hk/ama/people/academic-staff/prof-zhang-shijun/",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "数学型 AI 教职案例。其履历展示了从博士近似理论到博后新合作的延续与扩展，可用于思考你以后如何在原问题上发展更广的方法。",
       "notes": "2024 年 JMLR 论文与招聘决策的准确先后未核实；2025–2026 的成果需作为入职后发展读取。",
@@ -790,8 +861,8 @@
       "topics": [
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "facultyStart": "2024-07",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -823,7 +894,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Yancheng Yuan",
@@ -871,7 +951,8 @@
         "https://paulyuanmath.github.io/publications.html",
         "https://www.polyu.edu.hk/ama/people/academic-staff/prof-yuan-yancheng/",
         "https://www.sutd.edu.sg/events-listing/yancheng-yuan-the-hong-kong-polytechnic-university-convex-clustering-model-a-new-fashion-for-clustering",
-        "https://seminar.se.cuhk.edu.hk/node/329"
+        "https://seminar.se.cuhk.edu.hk/node/329",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "与你的研究环境和优化算法路线接近。可重点分析其优化理论、求解器实现和后续 AI 工作如何衔接，以及各自的实质贡献。",
       "notes": "已找到 RAP 与 AP 的带日期官方报告简介。旧活动页面可能更新，2024-01 仅说明当时公开简介已列 AP。首次进入理大日期及实际 AP 任命日仍待核。HPR-LP、HPR-QP、HOT 分别保留为软件项目。",
@@ -882,8 +963,8 @@
         "优化与运筹",
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -918,7 +999,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Jianbo Cui",
@@ -939,7 +1029,8 @@
       ],
       "sources": [
         "https://www.polyu.edu.hk/ama/profile/cuijb/index.html",
-        "https://research.polyu.edu.hk/en/persons/jianbo-cui/"
+        "https://research.polyu.edu.hk/en/persons/jianbo-cui/",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "谱算法后续若连接随机系统、结构保持或最优传输，可以参考其问题选择和理论计算结合方式。",
       "notes": "未核准精确入职月；本档列为日期待核。当前论文标题与接收状态详见本人持续更新的论文列表。",
@@ -950,8 +1041,8 @@
         "计算数学",
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -979,7 +1070,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Zhaoli Jiang",
@@ -1013,7 +1113,8 @@
       "sources": [
         "https://sites.google.com/view/zhaolijiang/short-bio",
         "https://sites.google.com/view/zhaolijiang/awards-and-publications",
-        "https://www.polyu.edu.hk/ama/people/academic-staff/prof-jiang-zhaoli/"
+        "https://www.polyu.edu.hk/ama/people/academic-staff/prof-jiang-zhaoli/",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "香港博士经新加坡研究岗和另一高校教职后进入理大的案例。其任职路径可与直接博后回港路径并列参考。",
       "notes": "",
@@ -1023,8 +1124,8 @@
       "topics": [
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -1053,7 +1154,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Yilie Huang",
@@ -1093,7 +1203,8 @@
       "sources": [
         "https://yiliehuang.github.io/files/CV_Yilie_Huang.pdf",
         "https://yiliehuang.github.io/",
-        "https://www.polyu.edu.hk/ama/people/academic-staff/prof-huang-yilie/"
+        "https://www.polyu.edu.hk/ama/people/academic-staff/prof-huang-yilie/",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "数学控制到 AI 的近期案例。可以参考其如何围绕既有控制工具扩展研究问题。",
       "notes": "2026 年接收成果中，哪些在招聘决定前已完成未逐篇核实。NeurIPS 2026 的接收与会议实际召开应分别记录。",
@@ -1103,8 +1214,8 @@
       "topics": [
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -1134,7 +1245,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Zhu Zhang",
@@ -1168,7 +1288,8 @@
       "sources": [
         "https://sites.google.com/view/zzhangpde724/cv",
         "https://sites.google.com/view/zzhangpde724/home",
-        "https://sites.google.com/view/zzhangpde724/research"
+        "https://sites.google.com/view/zzhangpde724/research",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "香港博士、本地另一校博后、再进入理大的明确案例。对本地路径的判断应纳入此类跨校合作和成果积累。",
       "notes": "",
@@ -1178,8 +1299,8 @@
       "topics": [
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -1208,7 +1329,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Yongcun Song",
@@ -1260,7 +1390,7 @@
         "优化与运筹",
         "计算数学"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -1300,7 +1430,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "本人履历或 CityU 官方研究库的当前岗位核对，其他字段沿用各自来源",
+          "sources": [
+            "https://sites.google.com/view/ycsong-math"
+          ]
+        }
+      ]
     },
     {
       "name": "Lina Zhao",
@@ -1334,7 +1473,8 @@
       "sources": [
         "https://www.cityu.edu.hk/ma/about-us/ma-academic-faculty/facultymembers/2326-proflinazhao",
         "https://scholars.cityu.edu.hk/en/persons/linazha/",
-        "https://sites.google.com/view/lina-zhao/home"
+        "https://sites.google.com/view/lina-zhao/home",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "本地博后后获得另一所港五教职的计算数学案例。可直接考察其数值分析成果与香港合作网络。",
       "notes": "2021 年论文与入职时间在年内的先后待核。",
@@ -1345,7 +1485,7 @@
         "优化与运筹",
         "计算数学"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -1375,7 +1515,23 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "CityU 官方研究库的当前 Assistant Professor 职称，履历和论文沿用各自来源。",
+          "sources": [
+            "https://scholars.cityu.edu.hk/en/persons/linazha/"
+          ]
+        }
+      ]
     },
     {
       "name": "Wing Tat Leung",
@@ -1392,11 +1548,19 @@
           "A multi-stage deep learning based algorithm for multiscale model reduction",
           "Journal of Computational and Applied Mathematics",
           "Chung、Leung、Pun、Zhang"
+        ],
+        [
+          2026,
+          "Dynamic nonlinear multicontinuum homogenization of systems with intrinsically evolving microstructure",
+          "Journal of Computational Physics 566, 115279；2026-08-06 在线，2026-12-01 卷期",
+          "Al Kobaisi、Ammosov、Efendiev、Leung、Shan"
         ]
       ],
       "sources": [
         "https://scholars.cityu.edu.hk/en/persons/wtleung27/",
-        "https://www.cityu.edu.hk/stfprofile/sidnet123.htm"
+        "https://www.cityu.edu.hk/stfprofile/sidnet123.htm",
+        "https://scholars.cityu.edu.hk/en/publications/dynamic-nonlinear-multicontinuum-homogenization-of-systems-with-i/",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "美国博士与美国 VAP 后回港的多尺度计算案例，研究同时覆盖模型降阶与深度学习。",
       "notes": "Visiting Assistant Professor 的合约属性需要逐岗查看。",
@@ -1407,15 +1571,17 @@
         "计算数学",
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
-        "updatedAt": "2026-11-16",
+        "updatedAt": "2026-12-01",
         "basis": "履历、研究介绍与书目核读",
         "training": "Texas A&M 与美国 VAP 训练，与 Chung、Efendiev 的多尺度和模型降阶合作形成方法网络。正式博士导师尚缺直接确证。",
         "competition": "现有深度学习模型降阶书目显示传统多尺度计算向学习方法延伸，完整申请前代表作仍需补充。",
         "lesson": "先确定谱方法在多尺度或降阶中解决的具体瓶颈，再考虑学习方法能提供什么增益。",
-        "mentorIds": [],
+        "mentorIds": [
+          "efendiev"
+        ],
         "works": [
           {
             "title": "A multi-stage deep learning based algorithm for multiscale model reduction",
@@ -1425,6 +1591,14 @@
               "https://scholars.cityu.edu.hk/en/persons/wtleung27/",
               "https://www.cityu.edu.hk/stfprofile/sidnet123.htm"
             ]
+          },
+          {
+            "title": "Dynamic nonlinear multicontinuum homogenization of systems with intrinsically evolving microstructure",
+            "reading": "原始摘要核读，未核读全文",
+            "assessment": "研究动态演化微结构中的非线性多尺度问题，以细尺度变量划分连续体，推导 Galerkin 与 mixed 宏观模型。对你的启发是说明降阶对象怎样随状态变化，并核对模型误差与求解误差。摘要报告数值验证，完整误差定理待正文核读。该作晚于 2022 年入职。",
+            "sources": [
+              "https://scholars.cityu.edu.hk/en/publications/dynamic-nonlinear-multicontinuum-homogenization-of-systems-with-i/"
+            ]
           }
         ],
         "sources": [
@@ -1432,10 +1606,25 @@
           "https://www.cityu.edu.hk/stfprofile/sidnet123.htm"
         ],
         "openQuestions": [
-          "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
-          "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
+          "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "本人履历或 CityU 官方研究库的当前岗位核对，其他字段沿用各自来源",
+          "sources": [
+            "https://scholars.cityu.edu.hk/en/persons/wtleung27/"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Bowen Li",
@@ -1474,7 +1663,8 @@
       ],
       "sources": [
         "https://bwlimath.github.io/",
-        "https://scholars.cityu.edu.hk/en/persons/boweli4/"
+        "https://scholars.cityu.edu.hk/en/persons/boweli4/",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "香港博士经三年美国研究型岗位回港的直接案例。其博士与博后研究主题扩展，可帮助你判断一段博后需要补足什么。",
       "notes": "",
@@ -1485,7 +1675,7 @@
         "计算数学",
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -1515,7 +1705,23 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "本人履历或 CityU 官方研究库的当前岗位核对，其他字段沿用各自来源",
+          "sources": [
+            "https://bwlimath.github.io/"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Fuqun Han",
@@ -1537,7 +1743,8 @@
       "sources": [
         "https://scholars.cityu.edu.hk/en/persons/fuqunhan2/",
         "https://www.cityu.edu.hk/stfprofile/FuqunHan.htm",
-        "https://ytchow.github.io/"
+        "https://ytchow.github.io/",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "香港博士与 UCLA 三年研究岗位后回港的近期优化相关案例。2026 入职尚不足以观察长期留任。",
       "notes": "论文题目已见官方记录，最终期刊书目信息在本次资料中未完整核实。",
@@ -1548,7 +1755,7 @@
         "优化与运筹",
         "计算数学"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -1579,7 +1786,23 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "本人履历或 CityU 官方研究库的当前岗位核对，其他字段沿用各自来源",
+          "sources": [
+            "https://scholars.cityu.edu.hk/en/persons/fuqunhan2/"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Lizuo Liu",
@@ -1619,7 +1842,8 @@
       "sources": [
         "https://leelizuoliu.github.io/pdfs/cv_LizuoLiu_202608.pdf",
         "https://leelizuoliu.github.io/",
-        "https://scholars.cityu.edu.hk/en/persons/lizuoliu/"
+        "https://scholars.cityu.edu.hk/en/persons/lizuoliu/",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "与你的谱方法训练有方法邻近性，但 spectral bias 和你的 DSLCP 谱方法是否相同需要按数学定义判断。可参考其如何把数值结构与学习方法形成持续贡献。",
       "notes": "2026 年论文接收在 8 月前后的具体时间需逐篇核实。",
@@ -1630,7 +1854,7 @@
         "计算数学",
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -1661,7 +1885,23 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "本人履历或 CityU 官方研究库的当前岗位核对，其他字段沿用各自来源",
+          "sources": [
+            "https://leelizuoliu.github.io/pdfs/cv_LizuoLiu_202608.pdf"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Yuchen He",
@@ -1701,7 +1941,8 @@
       "sources": [
         "https://roy-yuchenhe.github.io/cv/",
         "https://roy-yuchenhe.github.io/publications/",
-        "https://scholars.cityu.edu.hk/en/persons/royhe2/"
+        "https://scholars.cityu.edu.hk/en/persons/royhe2/",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "提供中、美、法研究经历相结合的计算与数据驱动路线。重叠任职的性质应在比较博后时长时查清。",
       "notes": "2021–2023 两段研究岗位的时间有重叠。2020–2021 法国经历为访问，具体岗位性质需按原始 CV 读取。",
@@ -1713,7 +1954,7 @@
         "计算数学",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -1743,7 +1984,23 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "本人履历或 CityU 官方研究库的当前岗位核对，其他字段沿用各自来源",
+          "sources": [
+            "https://roy-yuchenhe.github.io/cv/"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Zhichao Peng",
@@ -1770,14 +2027,37 @@
         [
           2026,
           "An Inexact Low-Rank Source Iteration for Steady-State Radiative Transfer Equation with Diffusion Synthetic Acceleration",
-          "Journal of Computational Physics 569, 115427",
+          "Journal of Computational Physics 569(Part 1), 115427；2026-09-26 在线，2027-01-15 预排卷期；按在线年记 2026",
           "Guo、Peng"
+        ],
+        [
+          2026,
+          "Highly Efficient Rank-Adaptive Sweep-based SI-DSA for the Radiative Transfer Equation via Mild Space Augmentation",
+          "SIAM Journal on Scientific Computing，2026 本人 CV 列 accepted；正式卷期与录用日待核",
+          "Guo、Peng"
+        ],
+        [
+          2021,
+          "Stability-enhanced AP IMEX1-LDG method: energy-based stability and rigorous AP property",
+          "SIAM Journal on Numerical Analysis 59(2), 925–954；DOI 10.1137/20M1336503",
+          "Peng、Cheng、Qiu、Li"
+        ],
+        [
+          2020,
+          "An Adaptive Discontinuous Petrov–Galerkin Method for the Grad–Shafranov Equation",
+          "SIAM Journal on Scientific Computing 42(5), B1227–B1249；本人 CV 及 arXiv:2001.04524",
+          "Peng、Q. Tang、X.-Z. Tang"
         ]
       ],
       "sources": [
         "https://zhichaopengmath.github.io/files/cv.pdf",
         "https://zhichaopengmath.github.io/",
-        "https://www.math.hkust.edu.hk/people/faculty/profile/pengzhic/"
+        "https://www.math.hkust.edu.hk/people/faculty/profile/pengzhic/",
+        "https://www.math.hkust.edu.hk/people/",
+        "https://arxiv.org/abs/2603.25233",
+        "https://epubs.siam.org/doi/10.1137/20M1336503",
+        "https://arxiv.org/abs/2001.04524",
+        "https://researchportal.hkust.edu.hk/en/publications/an-inexact-low-rank-source-iteration-for-steady-state-radiative-t/"
       ],
       "relevance": "对算法型计算数学最值得细读的案例之一。入职后出现独作算法论文，可具体研究其独立问题定义、数值分析和求解器能力。",
       "notes": "这里列出的 2024–2026 三篇论文属于入职后发展；入职前成果需结合完整 CV 读取。",
@@ -1788,13 +2068,13 @@
         "计算数学",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
-        "updatedAt": "2026-11-16",
+        "updatedAt": "2026-12-01",
         "basis": "履历、研究介绍与书目核读",
         "training": "Fengyan Li 的结构保持 DG 训练，接续 Appelö、Cheng 的计算合作。动力学、低秩和加速预条件构成可持续算法主线。",
-        "competition": "2024—2025 年独作 JCP 显示个人问题与算法表达，但属于入职后独立性证据。申请竞争力仍需要博士和博后时期的论文补齐。",
+        "competition": "2020 SISC 与 2021 SINUM 早于 2023-08 科大 AP，可作为申请前数值算法与分析的作品证据。2024—2025 独作 JCP 和 2026 接收稿属于入职后发展。各次申请时的稿件录用状态与推荐信仍待历史材料。",
         "lesson": "为谱方法积累求解器设计能力，并逐步提出由你主导、能够独立解释的后续问题。",
         "mentorIds": [
           "fengyan"
@@ -1809,6 +2089,33 @@
               "https://zhichaopengmath.github.io/",
               "https://www.math.hkust.edu.hk/people/faculty/profile/pengzhic/"
             ]
+          },
+          {
+            "title": "Highly Efficient Rank-Adaptive Sweep-based SI-DSA for the Radiative Transfer Equation via Mild Space Augmentation",
+            "reading": "原始摘要核读，未核读全文",
+            "assessment": "用与当前秩无关的小规模空间增广及残差驱动角向抽样降低秩自适应开销。读者可追踪低秩存储、增广成本与截断误差的平衡。该作属于 2023 入职后的发展，录用依据为本人 CV，完整理论与实验范围待全文核读。",
+            "sources": [
+              "https://arxiv.org/abs/2603.25233",
+              "https://zhichaopengmath.github.io/files/cv.pdf"
+            ]
+          },
+          {
+            "title": "Stability-enhanced AP IMEX1-LDG method: energy-based stability and rigorous AP property",
+            "reading": "书目与研究介绍",
+            "assessment": "2021 年已发表，早于 2023 科大入职，可补足申请前的数值分析作品线索。题名明确指向能量稳定性与严格 AP 性质，具体假设、步长条件及证明仍需正文核读。",
+            "sources": [
+              "https://epubs.siam.org/doi/10.1137/20M1336503",
+              "https://zhichaopengmath.github.io/files/cv.pdf"
+            ]
+          },
+          {
+            "title": "An Adaptive Discontinuous Petrov–Galerkin Method for the Grad–Shafranov Equation",
+            "reading": "书目与研究介绍",
+            "assessment": "2020 年的自适应 DPG 工作早于科大入职，显示其输运与结构保持主线之外的离散化和自适应经验。可对照问题驱动的算法选择，完整误差估计和作者贡献仍待核。",
+            "sources": [
+              "https://zhichaopengmath.github.io/files/cv.pdf",
+              "https://arxiv.org/abs/2001.04524"
+            ]
           }
         ],
         "sources": [
@@ -1819,7 +2126,32 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ],
+      "bibliographyAudit": [
+        {
+          "title": "An Inexact Low-Rank Source Iteration for Steady-State Radiative Transfer Equation with Diffusion Synthetic Acceleration",
+          "checkedAt": "2026-12-01",
+          "sources": [
+            "https://researchportal.hkust.edu.hk/en/publications/an-inexact-low-rank-source-iteration-for-steady-state-radiative-t/"
+          ],
+          "record": [
+            2026,
+            "An Inexact Low-Rank Source Iteration for Steady-State Radiative Transfer Equation with Diffusion Synthetic Acceleration",
+            "Journal of Computational Physics 569(Part 1), 115427；2026-09-26 在线，2027-01-15 预排卷期；按在线年记 2026",
+            "Guo、Peng"
+          ],
+          "reason": "本人 CV 标 2026，大学研究库列 2026-09-26 early online、2027-01-15 卷期。保留两时点，未来卷期尚未到达。"
+        }
+      ]
     },
     {
       "name": "Luze Xu",
@@ -1860,7 +2192,8 @@
         "https://sites.google.com/view/xuluze/home",
         "https://sites.google.com/view/xuluze/publications",
         "https://hkustprovost.hkust.edu.hk/welcoming-new-faculty-members-2026",
-        "https://arxiv.org/abs/1802.09112"
+        "https://arxiv.org/abs/1802.09112",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "直接优化教职案例。其博后跨两组补充不同优化工具，适合用于比较你未来候选导师的方法互补性。",
       "notes": "2026 年入职，长期留任情况尚无观察期。",
@@ -1870,8 +2203,8 @@
       "topics": [
         "优化与运筹"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、书目与原始摘要核读",
@@ -1903,7 +2236,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Xun Tang",
@@ -1932,7 +2274,8 @@
         "https://www.math.hkust.edu.hk/people/faculty/profile/xuntang/",
         "https://researchportal.hkust.edu.hk/en/persons/xun-tang/",
         "https://xun-tang123.github.io/Xun_website/",
-        "https://researchportal.hkust.edu.hk/en/publications/solving-the-fokkerplanck-equation-of-discretized-deankawasaki-mod/"
+        "https://researchportal.hkust.edu.hk/en/publications/solving-the-fokkerplanck-equation-of-discretized-deankawasaki-mod/",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "高维计算与快速算法方向的近期教职案例。博后只有约一年，比较时应关注此前已完成的研究积累。",
       "notes": "已补准第二篇论文的卷页与线上出版日。其出版与 2026-08 入职同月，具体招聘决定时间仍待核。",
@@ -1944,8 +2287,8 @@
         "优化与运筹",
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -1977,7 +2320,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Junfeng Chen",
@@ -2012,12 +2364,21 @@
           "DUE: A Deep Learning Framework and Library for Modeling Unknown Equations",
           "SIAM Review 67(4), 873–902",
           "Chen、Wu、Xiu"
+        ],
+        [
+          2026,
+          "Diagnosing the conditional-mean barrier in scientific machine-learning surrogates",
+          "Journal of Machine Learning for Modeling and Computing；本人页列 2026 同行评审论文，DOI 10.1615/JMachLearnModelComput.2026065274",
+          "Chen"
         ]
       ],
       "sources": [
         "https://junfeng-chen.github.io/",
         "https://junfeng-chen.github.io/publications.html",
-        "https://www.math.hkust.edu.hk/people/faculty/profile/majfchen"
+        "https://www.math.hkust.edu.hk/people/faculty/profile/majfchen",
+        "https://www.math.hkust.edu.hk/people/",
+        "https://arxiv.org/abs/2605.28076",
+        "https://arxiv.org/abs/2405.09285"
       ],
       "relevance": "欧洲博士后经国内博后进入香港教职，体现跨地区训练与持续研究线的组合。数值方法、理论与开源框架可以共同构成成果。",
       "notes": "本案例在欧洲阶段为博士；博后地点为南科大。2025 年 SIAM Review 论文和受聘先后未核。",
@@ -2029,15 +2390,19 @@
         "AI 与学习理论",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
-        "updatedAt": "2026-11-16",
+        "updatedAt": "2026-12-01",
         "basis": "履历、研究介绍与书目核读",
         "training": "法国 Hachem、Viquerat 的流体与计算训练，连接国内 Wu 和 Xiu 的科学机器学习网络。方程发现、算子学习和多尺度动力学形成交叉路线。",
-        "competition": "现收录的早期流动预测工作能说明 SciML 训练起点，完整获聘成果组合仍需结合其后论文核读。",
+        "competition": "2023 Deep-OSG（JCP）与 2024 PiT（ICML）早于 2025 入职，呈现流体计算向算子学习的连续发展。2025 DUE（SIAM Review）的具体录用日仍需回溯，2026 独作归入获聘后发展。公开成果支持研究定位判断，获聘因果仍待直接材料。",
         "lesson": "你的数值方法背景可用于辨认学习算法在哪类方程和参数区域内有效，形成可以验证的研究问题。",
-        "mentorIds": [],
+        "mentorIds": [
+          "hachem",
+          "viquerat",
+          "kailiangwu"
+        ],
         "works": [
           {
             "title": "Graph neural networks for laminar flow prediction around random two-dimensional shapes",
@@ -2048,6 +2413,23 @@
               "https://junfeng-chen.github.io/publications.html",
               "https://www.math.hkust.edu.hk/people/faculty/profile/majfchen"
             ]
+          },
+          {
+            "title": "Diagnosing the conditional-mean barrier in scientific machine-learning surrogates",
+            "reading": "原始摘要核读，未核读全文",
+            "assessment": "粗粒化和部分观测可能形成一对多预测，平方损失的确定性模型倾向条件均值。论文用残差正交和效应量诊断欠拟合与条件随机性。对随机系统研究，可借鉴其先辨认目标是均值还是分布的做法。2026 独作提供获聘后研究发展证据。",
+            "sources": [
+              "https://arxiv.org/abs/2605.28076",
+              "https://junfeng-chen.github.io/publications.html"
+            ]
+          },
+          {
+            "title": "Positional Knowledge is All You Need: Position-induced Transformer (PiT) for Operator Learning",
+            "reading": "原始摘要核读，未核读全文",
+            "assessment": "PiT 用采样位置的空间关系构造注意力，并讨论离散化收敛。可借鉴其从 PDE 数值结构提出学习架构的问题选择。2024-05-15 已公开预印本，早于 2025 入职，正式获聘时的委员会评价仍待直接材料。",
+            "sources": [
+              "https://arxiv.org/abs/2405.09285"
+            ]
           }
         ],
         "sources": [
@@ -2056,10 +2438,18 @@
           "https://www.math.hkust.edu.hk/people/faculty/profile/majfchen"
         ],
         "openQuestions": [
-          "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
-          "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
+          "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Rong Tang",
@@ -2099,7 +2489,8 @@
       "sources": [
         "https://sites.google.com/view/rongtang",
         "https://sites.google.com/view/rongtang/research",
-        "https://www.math.hkust.edu.hk/people/faculty/profile/martang/"
+        "https://www.math.hkust.edu.hk/people/faculty/profile/martang/",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "展示数学系中统计学习方向的入口。对你的直接参考程度取决于你后续是否发展统计或采样理论。",
       "notes": "与理大计算数学方向唐榕为两位不同教师。",
@@ -2111,8 +2502,8 @@
         "AI 与学习理论",
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -2142,7 +2533,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Gary Pui Tung Choi",
@@ -2183,12 +2583,21 @@
           "An additive framework for kirigami design",
           "Nature Computational Science 3, 443–454",
           "Choi、Dudte、Becker、Mahadevan"
+        ],
+        [
+          2026,
+          "Conformal tubular parameterization and toroidal bending of tube-like surfaces",
+          "SIAM Journal on Imaging Sciences，主页记 2026-11 接收、to appear；arXiv v3 2026-11-23",
+          "Yao、Choi"
         ]
       ],
       "sources": [
         "https://garyptchoi.github.io/",
         "https://www.math.cuhk.edu.hk/people/academic-staff/ptchoi",
-        "https://sites.google.com/site/garyptchoi/home"
+        "https://sites.google.com/site/garyptchoi/home",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors",
+        "https://arxiv.org/abs/2605.16305",
+        "https://garyptchoi.github.io/publications.html"
       ],
       "relevance": "计算数学结合清晰跨学科问题的案例。可以研究其如何维持几何计算方法主线，同时开展图像、生物和材料合作。",
       "notes": "2023 年作品需要逐篇核对接收时间；VC Assistant Professor 是任职称号，长期聘任仍需明确公告。",
@@ -2201,15 +2610,18 @@
         "分析与 PDE",
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
-        "updatedAt": "2026-11-16",
+        "updatedAt": "2026-12-01",
         "basis": "履历、研究介绍与书目核读",
         "training": "Harvard Mahadevan、Rycroft 与 MIT Dunkel 的平台连接几何算法、材料和物理，Lui 的合作提供香港几何计算网络。",
         "competition": "2015—2018 年 SIIMS、2019 年 Nature Materials 和 2021 年 PNAS，早于 2023 年 AP。既有方法论文又有跨学科应用，形成可识别的几何计算定位。",
         "lesson": "学习如何让严谨算法解决一个其他学科确实关心的问题，并清楚说明你的方法贡献。",
-        "mentorIds": [],
+        "mentorIds": [
+          "mahadevan",
+          "rycroft"
+        ],
         "works": [
           {
             "title": "FLASH: Fast landmark aligned spherical harmonic parameterization for genus-0 closed brain surfaces",
@@ -2220,6 +2632,16 @@
               "https://www.math.cuhk.edu.hk/people/academic-staff/ptchoi",
               "https://sites.google.com/site/garyptchoi/home"
             ]
+          },
+          {
+            "title": "Conformal tubular parameterization and toroidal bending of tube-like surfaces",
+            "reading": "原始摘要核读，未核读全文",
+            "assessment": "针对管状曲面提出共形参数化，处理切缝畸变和含噪边界，再构造环面弯曲映射。可观察几何约束、局部校正与实际血管表面验证如何连接。2026-11 的接收声明属于入职后进展，接收具体日期和正式卷期待核。",
+            "sources": [
+              "https://arxiv.org/abs/2605.16305",
+              "https://garyptchoi.github.io/",
+              "https://garyptchoi.github.io/publications.html"
+            ]
           }
         ],
         "sources": [
@@ -2228,10 +2650,18 @@
           "https://sites.google.com/site/garyptchoi/home"
         ],
         "openQuestions": [
-          "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
-          "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
+          "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Kuang Huang",
@@ -2265,7 +2695,8 @@
       "sources": [
         "https://hkumath.hku.hk/MathWWW/people.php?faculty.khmath",
         "https://www.math.cuhk.edu.hk/people/academic-staff/khuang",
-        "https://kuanghuang.github.io/"
+        "https://kuanghuang.github.io/",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "香港 RAP 经跨校聘任进入 AP 的科学计算与 AI 案例。其现职与旧网页冲突，尤其需要按时间顺序读取材料。",
       "notes": "本人 GitHub 主页正在建设。准确入港大年月与博士导师仍待 CV 补充。",
@@ -2276,8 +2707,8 @@
         "计算数学",
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -2306,7 +2737,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Yunwen Lei",
@@ -2341,13 +2781,20 @@
           "Stochastic Proximal AUC Maximization",
           "JMLR 22(61), 1–45",
           "Lei、Ying"
+        ],
+        [
+          2026,
+          "Stochastic Gradient Methods: Bias, Stability and Generalization",
+          "Journal of Machine Learning Research 27, 1–55；本人研究主页书目，文章编号待核",
+          "Zeng、Lei"
         ]
       ],
       "sources": [
         "https://leiyw.github.io/",
         "https://hub.hku.hk/cris/rp/rp03153",
         "https://academicdevelopment.hku.hk/new-academic-staff-2023/",
-        "https://www.cityu.edu.hk/rcms/pdf/XDZhou/dxZhou2019b.pdf"
+        "https://www.cityu.edu.hk/rcms/pdf/XDZhou/dxZhou2019b.pdf",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "与你的优化背景直接相关。可参考其长期围绕随机优化、稳定性与泛化误差形成问题体系的方式。",
       "notes": "德国研究机构、Humboldt 实际执行起止和浸会任职起止未在本次材料中完整复原，出国时长待核。",
@@ -2359,10 +2806,10 @@
         "AI 与学习理论",
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
-        "updatedAt": "2026-11-16",
+        "updatedAt": "2026-12-01",
         "basis": "履历、研究介绍与书目核读",
         "training": "计算机博士与 CityU、Humboldt、HKBU 经历连接 Zhou、Kloft、Tang、Ying 等，形成稳定性、泛化和随机优化研究网络。",
         "competition": "2019 年 IEEE IT、2020 年 ACHA、2021 年 TPAMI 与 JMLR，早于 2023 年 HKU 任职。跨刊物的一致理论议题比单纯 AI 标签更能识别专长。",
@@ -2379,6 +2826,14 @@
               "https://academicdevelopment.hku.hk/new-academic-staff-2023/",
               "https://www.cityu.edu.hk/rcms/pdf/XDZhou/dxZhou2019b.pdf"
             ]
+          },
+          {
+            "title": "Stochastic Gradient Methods: Bias, Stability and Generalization",
+            "reading": "书目与研究介绍",
+            "assessment": "题名将梯度偏差、算法稳定性与泛化连接，适合追踪随机优化理论的持续发展。当前依据为作者书目，完整假设与定理尚待原文核读。2026 年成果属于 2023 来港后的研究。",
+            "sources": [
+              "https://leiyw.github.io/"
+            ]
           }
         ],
         "sources": [
@@ -2391,7 +2846,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Man-Chung Yue",
@@ -2430,7 +2894,8 @@
       ],
       "sources": [
         "https://manchungyue.com/",
-        "https://www.polyu.edu.hk/ama/people/academic-staff/prof-yue-man-chung/"
+        "https://www.polyu.edu.hk/ama/people/academic-staff/prof-yue-man-chung/",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "香港博士、英国研究经历、香港教职与跨校流动的优化案例，与你的欧洲博后设想直接相关。",
       "notes": "回理大准确年月和完整早期任职序列仍待本人 CV；第三方自动生成履历未作为确定证据。",
@@ -2441,8 +2906,8 @@
         "优化与运筹",
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -2471,7 +2936,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Zhigang Bao",
@@ -2504,7 +2978,8 @@
       ],
       "sources": [
         "https://sites.google.com/view/zhigangbaohomepage/",
-        "https://hkumath.hku.hk/MathWWW/people.php?faculty.zgbao"
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty.zgbao",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "随机矩阵与高维统计。属于已有香港教职后的跨校流动，可参考其长期方法主线。",
       "notes": "",
@@ -2514,8 +2989,8 @@
       "topics": [
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -2542,7 +3017,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Wei Qian",
@@ -2575,7 +3059,8 @@
       ],
       "sources": [
         "https://qian.perso.math.cnrs.fr/",
-        "https://hkumath.hku.hk/MathWWW/people.php?faculty.weiqian0"
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty.weiqian0",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "概率与数学物理。欧洲研究训练后进入香港，再在香港跨校流动。",
       "notes": "2025 David G. Kendall Award。2025 年论文及奖项与当年转校聘任决定的先后未核。",
@@ -2585,8 +3070,8 @@
       "topics": [
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -2613,7 +3098,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Atsushi Suzuki",
@@ -2639,7 +3133,8 @@
         ]
       ],
       "sources": [
-        "https://ash-suzuki.github.io/"
+        "https://ash-suzuki.github.io/",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "应用数学与 AI。英国阶段包含正式教职，其回港路径需要与博后后首次求职分开理解。",
       "notes": "此处两篇用于展示入职后的研究延续。2025 年初招聘时的完整论文组合仍需回溯其 CV。",
@@ -2650,8 +3145,8 @@
         "AI 与学习理论",
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -2676,7 +3171,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Mo Dick Wong",
@@ -2708,7 +3212,8 @@
         ]
       ],
       "sources": [
-        "https://sites.google.com/view/dickmwong/home"
+        "https://sites.google.com/view/dickmwong/home",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "香港本科、欧洲博士及博后、英国教职后回港。欧洲任职包括独立教职阶段。",
       "notes": "",
@@ -2718,8 +3223,8 @@
       "topics": [
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -2744,7 +3249,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Kei Yuen Chan",
@@ -2777,7 +3291,8 @@
       ],
       "sources": [
         "https://sites.google.com/site/keichanmath/about-me",
-        "https://sites.google.com/site/keichanmath/research"
+        "https://sites.google.com/site/keichanmath/research",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "表示论。欧洲经历后经过其他地区研究岗位再回港，不能将全部博士后年份记为欧洲。",
       "notes": "",
@@ -2787,8 +3302,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -2815,7 +3330,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Jinhe Ye",
@@ -2849,7 +3373,8 @@
       "sources": [
         "https://sites.google.com/view/vincentye",
         "https://sites.google.com/view/vincentye/research",
-        "https://www.scifac.hku.hk/public-engagement/faculty-publication/2026/fresh-faces-aboard"
+        "https://www.scifac.hku.hk/public-engagement/faculty-publication/2026/fresh-faces-aboard",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "数理逻辑。用于了解其他数学方向的聘任背景，具体成果评价标准应按领域比较。",
       "notes": "",
@@ -2859,8 +3384,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -2889,7 +3414,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Man Chun Lee",
@@ -2922,7 +3456,8 @@
       ],
       "sources": [
         "https://sites.google.com/view/mcleemath/home",
-        "https://sites.google.com/view/mcleemath/research"
+        "https://sites.google.com/view/mcleemath/research",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "微分几何与几何分析。可研究其从博士问题扩展到多个合作网络的过程。",
       "notes": "2021 论文归为入职同年，具体先后待核。重叠任职不能相加估算博士后时长。",
@@ -2933,8 +3468,8 @@
         "分析与 PDE",
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -2961,7 +3496,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Ziquan Yang",
@@ -2993,7 +3537,8 @@
         ]
       ],
       "sources": [
-        "https://sites.google.com/view/zqyang"
+        "https://sites.google.com/view/zqyang",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "算术几何。博士后单位、独立论文与合作者组合均可从 CV 追溯。",
       "notes": "",
@@ -3003,8 +3548,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -3029,7 +3574,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Mykola Matviichuk",
@@ -3063,7 +3617,8 @@
       "sources": [
         "https://sites.google.com/view/mykola-matviichuk",
         "https://sites.google.com/view/mykola-matviichuk/publications",
-        "https://www.sci.cuhk.edu.hk/enewsletter/issue84/new_staff.pdf"
+        "https://www.sci.cuhk.edu.hk/enewsletter/issue84/new_staff.pdf",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "Poisson 几何及代数几何。欧洲 fellowship 后受聘案例。",
       "notes": "",
@@ -3073,8 +3628,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -3103,7 +3658,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Omar Kidwai",
@@ -3129,7 +3693,8 @@
         ]
       ],
       "sources": [
-        "https://www.math.cuhk.edu.hk/people/academic-staff/kidwai"
+        "https://www.math.cuhk.edu.hk/people/academic-staff/kidwai",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "代数几何、常微分方程与量子场论。",
       "notes": "课程记录只给出在职时间下界，不能确定首次入职日期。",
@@ -3140,8 +3705,8 @@
         "分析与 PDE",
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -3166,7 +3731,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Qiao He",
@@ -3200,7 +3774,8 @@
       "sources": [
         "https://qiaohe-math.github.io/",
         "https://qiaohe-math.github.io/papers/cv.pdf",
-        "https://www.math.cuhk.edu.hk/people/academic-staff/qiaohe"
+        "https://www.math.cuhk.edu.hk/people/academic-staff/qiaohe",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "数论与算术几何。美国博士及研究岗位后回港。",
       "notes": "",
@@ -3210,8 +3785,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -3240,7 +3815,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Zhiyu Zhang",
@@ -3273,7 +3857,8 @@
       ],
       "sources": [
         "https://stanford.edu/~zyuzhang/CV2026.pdf",
-        "https://www.math.cuhk.edu.hk/people/academic-staff/zhiyuzhang"
+        "https://www.math.cuhk.edu.hk/people/academic-staff/zhiyuzhang",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "算术几何。直接进入副教授职级的案例，关联 Zhizhen School。",
       "notes": "该例具有独特的方向和招聘背景，不能据此预期其他博士后普遍可跳过 AP。",
@@ -3283,8 +3868,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -3311,7 +3896,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Shuoqing Deng",
@@ -3350,7 +3944,8 @@
       ],
       "sources": [
         "https://sites.google.com/view/shuoqingdeng/",
-        "https://www.math.hkust.edu.hk/people/faculty/profile/masdeng"
+        "https://www.math.hkust.edu.hk/people/faculty/profile/masdeng",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "随机控制、最优停止、均值场博弈、最优输运。欧洲博士训练后经美国研究岗位来港。",
       "notes": "欧洲阶段为博士训练。主页明确 tenure-track，个人长期聘任决定未查到。",
@@ -3360,8 +3955,8 @@
       "topics": [
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -3388,7 +3983,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Shuaijie Qian",
@@ -3420,7 +4024,8 @@
         ]
       ],
       "sources": [
-        "https://sites.google.com/view/shuaijie-qian"
+        "https://sites.google.com/view/shuaijie-qian",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "非凹优化、金融随机控制。适合追踪从博士问题到 Management Science、OR 的成果链。",
       "notes": "",
@@ -3431,8 +4036,8 @@
         "优化与运筹",
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -3457,7 +4062,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Quoc Ho",
@@ -3484,7 +4098,8 @@
       ],
       "sources": [
         "https://quocho.com/",
-        "https://www.math.hkust.edu.hk/people/faculty/profile/maqho"
+        "https://www.math.hkust.edu.hk/people/faculty/profile/maqho",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "美国博士、奥地利研究经历、香港教职。与优化招聘池的研究评价尺度存在领域差异。",
       "notes": "",
@@ -3494,8 +4109,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "bibliographyAudit": [
         {
           "record": [
@@ -3542,7 +4157,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Qingyuan Jiang",
@@ -3575,7 +4199,8 @@
       ],
       "sources": [
         "https://sites.google.com/view/qyjiang",
-        "https://sites.google.com/view/qyjiang/research"
+        "https://sites.google.com/view/qyjiang/research",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "导出代数几何。香港博士、欧美研究岗位、回港的案例。",
       "notes": "",
@@ -3585,8 +4210,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -3613,7 +4238,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Yu Min",
@@ -3639,7 +4273,8 @@
         ]
       ],
       "sources": [
-        "https://sites.google.com/view/yu-min"
+        "https://sites.google.com/view/yu-min",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "p-adic Hodge theory。欧洲博士加英国研究岗位后入港。",
       "notes": "",
@@ -3649,8 +4284,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -3675,7 +4310,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Maximilian Nitzschner",
@@ -3707,7 +4351,8 @@
         ]
       ],
       "sources": [
-        "https://www.math.hkust.edu.hk/~mnitzschner/CV.pdf"
+        "https://www.math.hkust.edu.hk/~mnitzschner/CV.pdf",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "欧洲博士、美国博士后后进入香港。",
       "notes": "",
@@ -3718,8 +4363,8 @@
         "概率与统计",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -3744,7 +4389,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Xinzhou Guo",
@@ -3770,7 +4424,8 @@
         ]
       ],
       "sources": [
-        "https://www.math.hkust.edu.hk/people/faculty/profile/xinzhoug/"
+        "https://www.math.hkust.edu.hk/people/faculty/profile/xinzhoug/",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "统计推断、临床试验、亚组分析。",
       "notes": "",
@@ -3780,8 +4435,8 @@
       "topics": [
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -3806,7 +4461,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Wei Su",
@@ -3838,7 +4502,8 @@
         ]
       ],
       "sources": [
-        "https://weisu-mae.github.io/"
+        "https://weisu-mae.github.io/",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "稀薄气体动力学与计算方法。可作为应用数学和工程联合聘任观察样本。",
       "notes": "不能由联合聘任推断两个独立职位，也未将未复原的英国经历全部归为博后。",
@@ -3849,8 +4514,8 @@
         "计算数学",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -3875,7 +4540,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Tsz Kiu Aaron Chow",
@@ -3902,7 +4576,8 @@
       ],
       "sources": [
         "https://www.math.hkust.edu.hk/people/faculty/profile/chowtka",
-        "https://hkustprovost.hkust.edu.hk/welcoming-new-faculty-members-2025"
+        "https://hkustprovost.hkust.edu.hk/welcoming-new-faculty-members-2025",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "微分几何与几何 PDE。",
       "notes": "",
@@ -3913,8 +4588,8 @@
         "分析与 PDE",
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -3941,7 +4616,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Naijian Eric Shen",
@@ -3968,7 +4652,8 @@
       ],
       "sources": [
         "https://www.math.hkust.edu.hk/people/faculty/profile/njshen",
-        "https://hkustprovost.hkust.edu.hk/welcoming-new-faculty-members-2025"
+        "https://hkustprovost.hkust.edu.hk/welcoming-new-faculty-members-2025",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "流体力学、等离子体、数学流行病学。",
       "notes": "博士毕业年份存在来源冲突，数学系写 2020，Provost 介绍写 2021。保留冲突待核。",
@@ -3978,8 +4663,8 @@
       "topics": [
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -4006,7 +4691,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Chi Hoi Kyle Yip",
@@ -4040,7 +4734,8 @@
       "sources": [
         "https://sites.google.com/view/kyle-chi-hoi-yip/home",
         "https://hkustprovost.hkust.edu.hk/welcoming-new-faculty-members-2026",
-        "https://www.math.hkust.edu.hk/people/faculty/profile/machyip"
+        "https://www.math.hkust.edu.hk/people/faculty/profile/machyip",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "组合数论、有限域与相关分析。香港本科后海外博士及研究岗位，再回母校任职。",
       "notes": "",
@@ -4050,8 +4745,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -4080,7 +4775,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Neil Kumar Chada",
@@ -4107,7 +4811,8 @@
       ],
       "sources": [
         "https://scholars.cityu.edu.hk/en/persons/nkchada/",
-        "https://sites.google.com/view/neilc/home/research"
+        "https://sites.google.com/view/neilc/home/research",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "Monte Carlo、反问题、数据同化与计算统计。英国已有教职后转港，研究联系与优化采样方向相近。",
       "notes": "上列两篇均为入职后出版，求职时的预印本或接收状态需回溯。",
@@ -4119,7 +4824,7 @@
         "计算数学",
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -4147,7 +4852,23 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "本人履历或 CityU 官方研究库的当前岗位核对，其他字段沿用各自来源",
+          "sources": [
+            "https://scholars.cityu.edu.hk/en/persons/nkchada/"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Fushuai Jiang",
@@ -4180,7 +4901,8 @@
       ],
       "sources": [
         "https://jfsmath.github.io/",
-        "https://scholars.cityu.edu.hk/en/persons/fusjiang/"
+        "https://scholars.cityu.edu.hk/en/persons/fusjiang/",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "Whitney 延拓、逼近、最优输运及机器学习数学基础。",
       "notes": "",
@@ -4190,7 +4912,7 @@
       "topics": [
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -4218,7 +4940,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Jongchon Kim",
@@ -4251,7 +4982,8 @@
       ],
       "sources": [
         "https://personal.cityu.edu.hk/jongckim/",
-        "https://scholars.cityu.edu.hk/en/persons/jongckim/"
+        "https://scholars.cityu.edu.hk/en/persons/jongckim/",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "调和分析。可与其他纯数学招聘轨迹对照。",
       "notes": "",
@@ -4261,7 +4993,7 @@
       "topics": [
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -4289,7 +5021,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Zongyuan Li",
@@ -4322,7 +5063,8 @@
       ],
       "sources": [
         "https://zongyuan-li.github.io/assets/CV.pdf",
-        "https://scholars.cityu.edu.hk/en/persons/zongyuli/"
+        "https://scholars.cityu.edu.hk/en/persons/zongyuli/",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "椭圆与抛物 PDE。短期访问需要与完整博后阶段区分。",
       "notes": "",
@@ -4332,7 +5074,7 @@
       "topics": [
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -4360,7 +5102,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Moritz Reintjes",
@@ -4380,7 +5131,8 @@
         ]
       ],
       "sources": [
-        "https://scholars.cityu.edu.hk/en/persons/areintje/"
+        "https://scholars.cityu.edu.hk/en/persons/areintje/",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "数学物理、广义相对论与冲击波。多国长期研究经历后受聘，时长具有个体差异。",
       "notes": "",
@@ -4390,7 +5142,7 @@
       "topics": [
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -4416,7 +5168,23 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "本人履历或 CityU 官方研究库的当前岗位核对，其他字段沿用各自来源",
+          "sources": [
+            "https://scholars.cityu.edu.hk/en/persons/areintje/"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Panpan Ren",
@@ -4442,7 +5210,8 @@
         ]
       ],
       "sources": [
-        "https://scholars.cityu.edu.hk/en/persons/panparen/"
+        "https://scholars.cityu.edu.hk/en/persons/panparen/",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "分布依赖随机微分方程、遍历性、随机梯度流。与采样和均值场数学有交集。",
       "notes": "Humboldt 获奖年份不能确定实际执行时长，也不能代替 CityU 入职证据。",
@@ -4453,7 +5222,7 @@
         "概率与统计",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -4479,7 +5248,23 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "本人履历或 CityU 官方研究库的当前岗位核对，其他字段沿用各自来源",
+          "sources": [
+            "https://scholars.cityu.edu.hk/en/persons/panparen/"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Laurent Mertz",
@@ -4508,7 +5293,8 @@
         "https://www.cityu.edu.hk/stfprofile/laurent-mertz.htm",
         "https://sites.google.com/view/laurentmertz",
         "https://arxiv.org/abs/2403.16058",
-        "https://arxiv.org/abs/2502.01200"
+        "https://arxiv.org/abs/2502.01200",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "应用概率与控制。可进一步回溯其纽约和上海任职期间的研究独立性。",
       "notes": "本人主页提供首次入职年，完整各阶段月份待 CV 补充。",
@@ -4520,7 +5306,7 @@
         "概率与统计",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -4552,7 +5338,23 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "本人履历或 CityU 官方研究库的当前岗位核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.cityu.edu.hk/stfprofile/laurent-mertz.htm"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Mengqi Zhang",
@@ -4578,7 +5380,8 @@
         ]
       ],
       "sources": [
-        "https://www.cityu.edu.hk/stfprofile/mazmq.htm"
+        "https://www.cityu.edu.hk/stfprofile/mazmq.htm",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "欧洲博士与博后、亚洲教职后转港。适合观察计算流体与 AI 的结合。",
       "notes": "2024 Humboldt Experienced Researcher Fellowship 是已有教职后的资助类型。",
@@ -4589,7 +5392,7 @@
         "AI 与学习理论",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -4615,7 +5418,23 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "本人履历或 CityU 官方研究库的当前岗位核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.cityu.edu.hk/stfprofile/mazmq.htm"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Guanglian Li",
@@ -4642,7 +5461,8 @@
       ],
       "sources": [
         "https://sites.google.com/site/lotusli0707/",
-        "https://sites.google.com/site/lotusli0707/research"
+        "https://sites.google.com/site/lotusli0707/research",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "欧洲博后及教职后回港的计算数学对照案例。",
       "notes": "",
@@ -4654,8 +5474,8 @@
         "概率与统计",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -4682,7 +5502,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Chenyun Luo",
@@ -4708,7 +5537,8 @@
         ]
       ],
       "sources": [
-        "https://chenyunluo.github.io/"
+        "https://chenyunluo.github.io/",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "流体 PDE。展示入职与六年后职称晋升两个不同的时间节点。",
       "notes": "公开职称晋升记录尚不足以确认个人 tenure 合约。",
@@ -4718,8 +5548,8 @@
       "topics": [
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -4744,7 +5574,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Michael McBreen",
@@ -4766,7 +5605,8 @@
       "sources": [
         "https://sites.google.com/view/mmcbreen/home",
         "https://www.na.cuhk.edu.hk/e_newsletter/promotion-of-college-teaching-staff-9/?cat=alumni-bonding",
-        "https://academic.oup.com/imrn/article-abstract/2022/19/15271/6304410"
+        "https://academic.oup.com/imrn/article-abstract/2022/19/15271/6304410",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "2020 边界对照及近期晋升案例。",
       "notes": "",
@@ -4776,8 +5616,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -4806,7 +5646,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Liu Liu",
@@ -4838,7 +5687,8 @@
         ]
       ],
       "sources": [
-        "https://www.math.cuhk.edu.hk/people/academic-staff/lliu"
+        "https://www.math.cuhk.edu.hk/people/academic-staff/lliu",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "香港本科、美国博士及博后、回港的计算数学案例。",
       "notes": "",
@@ -4850,8 +5700,8 @@
         "概率与统计",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -4876,7 +5726,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Chenchen Mou",
@@ -4896,7 +5755,8 @@
         ]
       ],
       "sources": [
-        "https://scholars.cityu.edu.hk/en/persons/chencmou/"
+        "https://scholars.cityu.edu.hk/en/persons/chencmou/",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "均值场与控制领域的 2020 边界对照。",
       "notes": "",
@@ -4907,7 +5767,7 @@
         "概率与统计",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -4933,7 +5793,23 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "本人履历或 CityU 官方研究库的当前岗位核对，其他字段沿用各自来源",
+          "sources": [
+            "https://scholars.cityu.edu.hk/en/persons/chencmou/"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Lin Fu",
@@ -4955,7 +5831,8 @@
       "sources": [
         "https://www.math.hkust.edu.hk/people/faculty/profile/linfu/",
         "https://facultyprofiles.hkust.edu.hk/profiles.php?profile=lin-fu-linfu",
-        "https://linfu.people.ust.hk/publications.html"
+        "https://linfu.people.ust.hk/publications.html",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "数值 PDE 与流体，工程与数学联合聘任。",
       "notes": "博士年份按全校 faculty profile 的 2017 记录。当前职称未用于推定入职年。",
@@ -4966,8 +5843,8 @@
         "计算数学",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -4996,7 +5873,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Ke Wang",
@@ -5017,7 +5903,8 @@
       ],
       "sources": [
         "https://www.math.hkust.edu.hk/~kewang/",
-        "https://www.math.hkust.edu.hk/~kewang/research.html"
+        "https://www.math.hkust.edu.hk/~kewang/research.html",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "随机矩阵。香港本地研究岗转教职及晋升的历史对照。",
       "notes": "",
@@ -5027,8 +5914,8 @@
       "topics": [
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5055,7 +5942,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Julian Mak",
@@ -5076,7 +5972,8 @@
       ],
       "sources": [
         "https://julianmak.github.io/about.html",
-        "https://julianmak.github.io/publications.html"
+        "https://julianmak.github.io/publications.html",
+        "https://www.math.hkust.edu.hk/people/"
       ],
       "relevance": "地球物理流体、海洋建模及计算方法。欧洲多个研究岗位后回港。",
       "notes": "",
@@ -5086,8 +5983,8 @@
       "topics": [
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5114,7 +6011,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.hkust.edu.hk/people/"
+          ]
+        }
+      ]
     },
     {
       "name": "Buyang Li",
@@ -5136,7 +6042,8 @@
       "sources": [
         "https://libuyang.com/CV.pdf",
         "https://www.polyu.edu.hk/ama/people/academic-staff/prof-li-buyang/",
-        "https://libuyang.com/Publication.htm"
+        "https://libuyang.com/Publication.htm",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "本地博后转教职的培养平台，同时具有欧洲经历。适合比较研究题目、培养结果及独立性。",
       "notes": "",
@@ -5147,8 +6054,8 @@
         "计算数学",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5178,7 +6085,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Zhi Zhou",
@@ -5199,7 +6115,8 @@
       ],
       "sources": [
         "https://sites.google.com/site/zhizhou0125/",
-        "https://sites.google.com/site/zhizhou0125/publications"
+        "https://sites.google.com/site/zhizhou0125/publications",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "计算数学连续研究主线与香港晋升的历史对照。",
       "notes": "",
@@ -5210,8 +6127,8 @@
         "计算数学",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5238,7 +6155,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Ting Kei Pong",
@@ -5283,7 +6209,8 @@
       ],
       "sources": [
         "https://www.polyu.edu.hk/ama/people/academic-staff/prof-pong-ting-kei/",
-        "https://www.polyu.edu.hk/ama/profile/pong/"
+        "https://www.polyu.edu.hk/ama/profile/pong/",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "与你的优化方向相关的长期发展对照。",
       "notes": "本轮按本人主页纠正原档案中 2013 年入职的错误，并补全加拿大博后序列。属于六年窗口外对照。",
@@ -5293,8 +6220,8 @@
       "topics": [
         "优化与运筹"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "facultyStart": "2014-08",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -5322,7 +6249,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Xuhua He",
@@ -5344,7 +6280,8 @@
       "sources": [
         "https://hkumath.hku.hk/~xuhuahe/cv.pdf",
         "https://hkumath.hku.hk/MathWWW/people.php?faculty.xuhuahe",
-        "https://hkumath.hku.hk/~xuhuahe/selected.html"
+        "https://hkumath.hku.hk/~xuhuahe/selected.html",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "资深教授跨校引进，可观察香港多个研究集群之间的流动。",
       "notes": "",
@@ -5354,8 +6291,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5384,7 +6321,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Dong Li",
@@ -5406,7 +6352,8 @@
       "sources": [
         "https://hkumath.hku.hk/MathWWW/people.php?faculty.dl",
         "https://academicdevelopment.hku.hk/new-academic-staff-2023/",
-        "https://mathdl137.github.io/"
+        "https://mathdl137.github.io/",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "高级引进背景，不适合直接充当首次 AP 求职论文门槛。",
       "notes": "",
@@ -5417,8 +6364,8 @@
         "计算数学",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5447,7 +6394,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Ngô Bảo Châu",
@@ -5468,7 +6424,8 @@
       ],
       "sources": [
         "https://www-2.hku.hk/press/press-releases/detail/28928.html",
-        "https://numdam.org/item/PMIHES_2010__111__1_0/"
+        "https://numdam.org/item/PMIHES_2010__111__1_0/",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "国际资深引进，用于说明数学系招聘包含不同资历阶段。",
       "notes": "",
@@ -5478,8 +6435,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5506,7 +6463,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Van H. Vu",
@@ -5527,7 +6493,8 @@
       ],
       "sources": [
         "https://www.scifac.hku.hk/news/prof-van-h-vu-joins-hku",
-        "https://hub.hku.hk/handle/10722/370268"
+        "https://hub.hku.hk/handle/10722/370268",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "资深国际引进及其学术培养网络。",
       "notes": "",
@@ -5537,8 +6504,8 @@
       "topics": [
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5565,7 +6532,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Yang Wang",
@@ -5586,7 +6562,8 @@
       ],
       "sources": [
         "https://hkumath.hku.hk/MathWWW/people.php?faculty.ywang63",
-        "https://www.math.hkust.edu.hk/~yangwang/Reprints/jfa97.pdf"
+        "https://www.math.hkust.edu.hk/~yangwang/Reprints/jfa97.pdf",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "资深引进兼管理岗位，岗位性质需要单独考虑。",
       "notes": "",
@@ -5596,8 +6573,8 @@
       "topics": [
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5624,7 +6601,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Pierre Nolin",
@@ -5646,7 +6632,8 @@
       "sources": [
         "https://hkumath.hku.hk/MathWWW/people.php?faculty.nolin",
         "https://scholars.cityu.edu.hk/en/persons/bpmnolin/",
-        "https://scholars.cityu.edu.hk/en/publications/near-critical-percolation-in-two-dimensions/"
+        "https://scholars.cityu.edu.hk/en/publications/near-critical-percolation-in-two-dimensions/",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "概率研究集群与香港跨校流动。",
       "notes": "",
@@ -5656,8 +6643,8 @@
       "topics": [
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5686,7 +6673,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Bangti Jin",
@@ -5718,7 +6714,8 @@
         ]
       ],
       "sources": [
-        "https://www.math.cuhk.edu.hk/people/academic-staff/btjin"
+        "https://www.math.cuhk.edu.hk/people/academic-staff/btjin",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "香港博士、国际研究与独立教职后回港的计算数学资深案例。",
       "notes": "",
@@ -5729,8 +6726,8 @@
         "计算数学",
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5756,7 +6753,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Juncheng Wei",
@@ -5777,7 +6783,8 @@
       ],
       "sources": [
         "https://www.math.cuhk.edu.hk/people/academic-staff/wei",
-        "https://annals.math.princeton.edu/2011/174-3/p03"
+        "https://annals.math.princeton.edu/2011/174-3/p03",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "资深回聘案例。",
       "notes": "精确回聘时间未核，未计作已确认窗口内首次入职。",
@@ -5787,8 +6794,8 @@
       "topics": [
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5815,7 +6822,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Sebastian Heller",
@@ -5835,7 +6851,8 @@
         ]
       ],
       "sources": [
-        "https://www.math.cuhk.edu.hk/people/academic-staff/sheller"
+        "https://www.math.cuhk.edu.hk/people/academic-staff/sheller",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "待进一步补充的资深档案。",
       "notes": "",
@@ -5845,8 +6862,8 @@
       "topics": [
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5871,7 +6888,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Tong Yang",
@@ -5892,7 +6918,8 @@
       ],
       "sources": [
         "https://www.polyu.edu.hk/ama/people/academic-staff/prof-yang-tong/",
-        "https://www.sciencedirect.com/science/article/pii/S0167278903003142"
+        "https://www.sciencedirect.com/science/article/pii/S0167278903003142",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "香港跨校高级引进及年轻研究者培养网络。",
       "notes": "",
@@ -5902,8 +6929,8 @@
       "topics": [
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5930,7 +6957,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Xianpeng Hu",
@@ -5952,7 +6988,8 @@
       "sources": [
         "https://sites.google.com/view/xianpenghu/",
         "https://www.polyu.edu.hk/ama/people/academic-staff/prof-hu-xianpeng/",
-        "https://scholars.cityu.edu.hk/en/publications/incompressible-limit-for-compressible-viscoelastic-flows-with-lar/"
+        "https://scholars.cityu.edu.hk/en/publications/incompressible-limit-for-compressible-viscoelastic-flows-with-lar/",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "本港高级流动案例。",
       "notes": "",
@@ -5962,8 +6999,8 @@
       "topics": [
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -5992,7 +7029,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Houduo Qi",
@@ -6013,7 +7059,8 @@
       ],
       "sources": [
         "https://www.polyu.edu.hk/ama/people/academic-staff/prof-qi-houduo/",
-        "https://epubs.siam.org/doi/10.1137/050624509"
+        "https://epubs.siam.org/doi/10.1137/050624509",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "与你的矩阵及谱算法背景有方法交集的资深平台。",
       "notes": "",
@@ -6024,8 +7071,8 @@
         "优化与运筹",
         "计算数学"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -6053,7 +7100,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Jian Huang",
@@ -6075,7 +7131,8 @@
       "sources": [
         "https://sites.google.com/view/prof-jian-huang",
         "https://www.polyu.edu.hk/ama/people/academic-staff/prof-huang-jian/",
-        "https://ghshen1.github.io/"
+        "https://ghshen1.github.io/",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "统计与 AI 资深引进平台。",
       "notes": "",
@@ -6086,8 +7143,8 @@
         "AI 与学习理论",
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -6117,7 +7174,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Chenlei Leng",
@@ -6139,7 +7205,8 @@
       "sources": [
         "https://chenlei-leng.github.io/",
         "https://www.polyu.edu.hk/ama/people/academic-staff/prof-leng-chenlei/",
-        "https://academic.oup.com/jrsssb/article-abstract/78/3/589/7040971"
+        "https://academic.oup.com/jrsssb/article-abstract/78/3/589/7040971",
+        "https://www.polyu.edu.hk/ama/people/academic-staff/"
       ],
       "relevance": "统计学习资深平台。",
       "notes": "招生开始年份未用于推定首次入职年。",
@@ -6150,8 +7217,8 @@
         "AI 与学习理论",
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -6180,7 +7247,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Hongyu Liu",
@@ -6201,7 +7277,8 @@
       ],
       "sources": [
         "https://scholars.cityu.edu.hk/en/persons/hongyliu/",
-        "https://sites.google.com/view/xlcao/research"
+        "https://sites.google.com/view/xlcao/research",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "香港博士、海外经历及香港跨校高级流动。",
       "notes": "",
@@ -6211,7 +7288,7 @@
       "topics": [
         "计算数学"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -6240,7 +7317,23 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "本人履历或 CityU 官方研究库的当前岗位核对，其他字段沿用各自来源",
+          "sources": [
+            "https://scholars.cityu.edu.hk/en/persons/hongyliu/"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Chun Liu",
@@ -6261,7 +7354,8 @@
       ],
       "sources": [
         "https://www.cityu.edu.hk/stfprofile/chunliu.htm",
-        "https://pure.psu.edu/en/publications/energetic-variational-approach-in-complex-fluids-maximum-dissipat/"
+        "https://pure.psu.edu/en/publications/energetic-variational-approach-in-complex-fluids-maximum-dissipat/",
+        "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
       ],
       "relevance": "国际资深引进。与同校电机工程 Chunhua Liu 为不同研究者。",
       "notes": "",
@@ -6271,7 +7365,7 @@
       "topics": [
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-01",
       "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
       "assessment": {
         "updatedAt": "2026-11-16",
@@ -6299,7 +7393,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "2026-10-23 官方招生手册中的职称快照，结合可读本人履历及研究库交叉核对。实时名录访问受限。",
+          "sources": [
+            "https://www.cityu.edu.hk/ma/-/media/project/cityuhk/academic/ma/files/2026-10/2026-10-23-ma_phd_2027_final.pdf"
+          ]
+        }
+      ]
     },
     {
       "name": "Yue Xie",
@@ -6353,7 +7456,8 @@
         "https://yue-xie.github.io/",
         "https://yue-xie.github.io/files/CV_YX_2026.pdf",
         "https://yue-xie.github.io/publications/",
-        "https://arxiv.org/abs/1503.03490"
+        "https://arxiv.org/abs/1503.03490",
+        "https://hkumath.hku.hk/MathWWW/people.php?faculty"
       ],
       "relevance": "在优化方向可重点对照鲁棒互补问题、投影 Newton-CG、增广拉格朗日复杂度与最优传输的研究延伸。其公开现职为 RAP。",
       "notes": "本人 2026 CV 明确入职日期。RAP 转 AP 或个人长期聘任的公开决定尚未发现。SIOPT 2016 论文与互补问题直接相关，具体结论需阅读原文。",
@@ -6364,8 +7468,8 @@
         "优化与运筹",
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、书目与原始摘要核读",
@@ -6396,7 +7500,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://hkumath.hku.hk/MathWWW/people.php?faculty"
+          ]
+        }
+      ]
     },
     {
       "name": "Shiping Cao",
@@ -6437,23 +7550,24 @@
         "https://sites.google.com/view/shipingcao",
         "https://www.math.cuhk.edu.hk/people/academic-staff/spcao",
         "https://www.sci.cuhk.edu.hk/enewsletter/issue84/new_staff.pdf",
-        "https://research.cuhk.edu.hk/en/persons/shiping-cao/"
+        "https://research.cuhk.edu.hk/en/persons/shiping-cao/",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "分形上的随机过程与分析。",
-      "notes": "2025 官方新教师公告、院系分类名录、大学研究库与本人主页均记录 RAP。院系个人页标题写 Assistant Professor。当前按多份一致来源展示 RAP，同时保留冲突，AP 任命日期待公开证明。",
+      "notes": "2025 官方新教师公告、院系分类名录、大学研究库与本人主页均记录 RAP。院系个人页标题写 Assistant Professor。当前按多份一致来源展示 RAP，同时保留冲突，AP 任命日期待公开证明。 2026-12-01 分类名录和本人主页仍列 RAP，院系个人页仍写 AP，尚无新的 AP 任命日期证据。",
       "progress": "现职按院系名录记录。个人合约及长期聘任状态未公开核实。",
       "id": "P089",
       "zhName": "曹仕平",
       "topics": [
         "概率与统计"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
         "training": "Strichartz、Saloff-Coste 的 Cornell 训练接续 Zhen-Qing Chen 的 Washington 博后，分形分析、扩散和 Dirichlet form 保持连贯。",
-        "competition": "2021—2023 年 Adv. Math. 含独作，2024 年 PTRF 早于 2025 年 CUHK RAP。本人网页与官方职称有差异，长期岗位状态待核。",
+        "competition": "2021—2023 年 Adv. Math. 含独作，2024 年 PTRF 早于 2025 年 CUHK RAP。本人主页及分类名录列 RAP，院系个人页写 AP，长期岗位状态待核。",
         "lesson": "研究岗位已有强作品也仍需观察后续转换，申请规划应保留多个时间节点。",
         "mentorIds": [],
         "works": [
@@ -6479,7 +7593,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Jin Tan",
@@ -6517,18 +7640,19 @@
         ]
       ],
       "sources": [
-        "https://sites.google.com/view/math-jintan/"
+        "https://sites.google.com/view/math-jintan/",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "流体 PDE。可观察法国博士及博后后进入香港研究岗位的过程。",
-      "notes": "本轮本人主页仍列 RAP 且在求职市场。主页所列 GRF 项目期为 2025-09 至 2028-08，合约续期仍待正式任职证据。",
+      "notes": "本轮本人主页仍列 RAP 且在求职市场。主页所列 GRF 项目期为 2025-09 至 2028-08，合约续期仍待正式任职证据。 2026-12-01 分类名录及本人主页仍列 RAP，本人页注明求职中。当前合约期限与续约文件仍待核。",
       "progress": "现职按院系名录记录。个人合约及长期聘任状态未公开核实。",
       "id": "P090",
       "zhName": "",
       "topics": [
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -6553,7 +7677,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Neng Wan",
@@ -6561,8 +7694,8 @@
       "joined": "2025 RAP（官方新教师公告）",
       "role": "Research Assistant Professor / CMAI Deputy Director",
       "category": "研究岗位",
-      "education": "学历与完整 CV 本轮未完成核验。",
-      "career": "2025 官方新教师公告记载加入 CUHK 数学系任 RAP。CMAI 官方人员页列 Deputy Director 及 Research Assistant Professor，大学研究库亦列 RAP。院系个人页另用 Principal Scientist 描述其工作。",
+      "education": "西北工业大学工学学士 1998、工学硕士 2001；上海理工大学管理科学与工程博士 2020，依据中大数学系个人官方简介。博士导师仍待核。",
+      "career": "官方简介列 Nokia Shanghai Bell 研发工作 11 年，2009 任研发管理总监；2012 创办 Cluing AIoT，任 CEO 约九年；2020 博士毕业后在西安交大研究一年，2021 起中大数学系博后，2023 起 CMAI Principal Scientist，2026 起 Deputy Director。2025 新教师公告与现行分类名录另列 RAP，合约与各职衔对应关系待核。",
       "connections": "正式指导关系尚未核实。",
       "papers": [
         [
@@ -6582,10 +7715,11 @@
         "https://www.math.cuhk.edu.hk/people/academic-staff/nengwan",
         "https://www.sci.cuhk.edu.hk/enewsletter/issue84/new_staff.pdf",
         "https://cmai.math.cuhk.edu.hk/People.html",
-        "https://research.cuhk.edu.hk/en/persons/neng-wan/"
+        "https://research.cuhk.edu.hk/en/persons/neng-wan/",
+        "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
       ],
       "relevance": "数学 AI 中心的研究岗位与组织任职案例。当前证据可补充入职年份和中心职务。",
-      "notes": "RAP 与 Principal Scientist 两种称谓均有官方来源，暂无法确定后者是独立职位还是职能描述。2025 公告明确 RAP 入职年份，完整学历、导师与更早研究经历仍待核实。",
+      "notes": "RAP 与 Principal Scientist 两种称谓均有官方来源，暂无法确定后者是独立职位还是职能描述。2025 公告明确 RAP 入职年份，完整学历、导师与更早研究经历仍待核实。 2026-12-01 已核读院系官方简介并补齐学历与产业年表，博士导师仍待核。",
       "progress": "现职按院系名录记录。个人合约及长期聘任状态未公开核实。",
       "id": "P091",
       "zhName": "万能",
@@ -6593,14 +7727,14 @@
         "AI 与学习理论",
         "优化与运筹"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
-        "updatedAt": "2026-11-16",
+        "updatedAt": "2026-12-01",
         "basis": "履历、研究介绍与书目核读",
-        "training": "CUHK 数学 AI 中心职务已有官方记录，学历、博士导师和正式研究训练尚未核实。中心组织职务与学术岗位表述存在待核处。",
-        "competition": "两篇 2026 年大学研究库书目支持运筹与群决策方向，不能据此复原获聘时成果和资历。",
-        "lesson": "此档目前适合追踪岗位与组织结构，暂缺与你学术能力进行具体比较的材料。",
+        "training": "官方简介补证了工科本硕、管理科学与工程博士及长期产业研发、创业经历。2021 起中大博后与中心科学家路径具有产业转学术特点，博士导师与学术岗位合同仍待直接材料。",
+        "competition": "企业研发与创业经历可支持其 AI 工程和产业合作定位。两篇 2026 研究库书目属于后续成果，2025 RAP 任命时的具体成果和评议尚未复原。中心职务、研究岗位及长期聘任分别保留待核。",
+        "lesson": "这个案例可用于理解数学 AI 中心的产业与研究岗位组合。比较数值优化教职路径时，需要逐项考虑训练、代表作、教学及岗位职责的差异。",
         "mentorIds": [],
         "works": [
           {
@@ -6625,7 +7759,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+          ]
+        }
+      ]
     },
     {
       "name": "Hao Li",
@@ -6674,8 +7817,8 @@
         "计算数学",
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、书目与原始摘要核读",
@@ -6722,7 +7865,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Mingxiang Li",
@@ -6768,8 +7920,8 @@
         "分析与 PDE",
         "几何与数论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -6800,7 +7952,16 @@
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。",
           "本档导师或平台学者的个人职级、领域贡献与历史时点，尚待进一步逐位扩展核查。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Wei Liu",
@@ -6840,8 +8001,8 @@
         "优化与运筹",
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、书目与原始摘要核读",
@@ -6871,7 +8032,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Qi Wang",
@@ -6911,8 +8081,8 @@
         "优化与运筹",
         "AI 与学习理论"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -6944,7 +8114,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     },
     {
       "name": "Fangyan Yao",
@@ -6990,8 +8169,8 @@
         "计算数学",
         "分析与 PDE"
       ],
-      "reviewedAt": "2026-11-16",
-      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。",
+      "reviewedAt": "2026-12-01",
+      "evidenceNote": "岗位与履历以所附来源为准，长期聘任状态另待公开决定。 2026-12-01 复核现行院系名录中的姓名与职称，论文和履历的补证范围见个案。",
       "assessment": {
         "updatedAt": "2026-11-16",
         "basis": "履历、研究介绍与书目核读",
@@ -7024,7 +8203,16 @@
         "openQuestions": [
           "申请时完整成果及录用状态、各作者实际分工、推荐信内容和委员会评议仍需直接材料。"
         ]
-      }
+      },
+      "reviewHistory": [
+        {
+          "date": "2026-12-01",
+          "scope": "现行院系名录中的姓名与职称核对，其他字段沿用各自来源",
+          "sources": [
+            "https://www.polyu.edu.hk/ama/people/academic-staff/"
+          ]
+        }
+      ]
     }
   ],
   "roster": [
@@ -8124,10 +9312,31 @@
         "P096"
       ],
       "type": "analysis"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "十二月名录复核与证据范围",
+      "type": "review",
+      "personIds": [],
+      "summary": "完成 HKU、CUHK、HKUST、PolyU 现行名录复核。CityU 实时名录受限，使用 2026-10-23 官方招生手册快照、官方研究库和本人履历交叉核对。所核名单与既有底表比对未发现新增研究职教员入口，本轮未确认新的 RAP 转 AP、晋升或离港事件。曹仕平职称冲突继续保留。"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "补充导师历史身份与获聘前后成果",
+      "type": "research",
+      "personIds": [
+        "P016",
+        "P021",
+        "P024",
+        "P026",
+        "P028",
+        "P091"
+      ],
+      "summary": "新增六位导师或平台学者背景，覆盖档案由 28 增至 31。新增七条精选书目，彭志超补 2020 SISC、2021 SINUM 申请前作品线索，分开记录 JCP 2026 在线与 2027 卷期。四份档案增补原始摘要核读，万能补齐官方学历与产业经历。所补历史材料与本月发生的任职事件分别按证据表述。"
     }
   ],
   "analysis": {
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-01",
     "summary": "当前建议同时保留欧洲与香港的申请线。把具体岗位带来的新方法、独立题目、外部推荐人与持续产出逐项比较，再决定博后去向。",
     "basis": "公开路径判断依据所附教师履历。个人稿件与 CV 的深入评估已另行形成本地报告。各条路线的适合程度需结合具体课题、指导条件与岗位合同判断。",
     "routes": [
@@ -8244,23 +9453,31 @@
     ],
     "roadmap": [
       {
-        "stage": "现在至 2027 年 1 月",
-        "title": "完成第一篇可经外部审阅的工作",
+        "stage": "博士研究阶段",
+        "title": "建立可以持续发展的代表作与研究定位",
         "items": [
-          "用一页说明 DSLCP 的正式定义、现有方法限制、你的新增结论与适用假设。",
-          "把定理、算法与实验结论逐项对齐，记录你主导的证明和实现。",
-          "保留环境、参数、数据入口与复现命令，检查谱方法的数值稳定性和误差来源。",
-          "与导师确定投稿安排，并整理 15 分钟和 40 分钟两个报告版本。"
+          "保留定理、算法与实验之间的对应关系，说明主导贡献与适用条件。",
+          "积累申请时可追溯的预印本、修订、接收与出版记录。",
+          "整理能展示问题选择、理论能力与计算能力的代表作说明。"
         ]
       },
       {
-        "stage": "投稿后 6—12 个月",
+        "stage": "博士研究主线逐步成熟后",
         "title": "形成可以持续推进的研究主线",
         "items": [
           "从第一篇工作的真实局限中选择后续问题，先写清假设、困难和验证标准。",
           "依据问题需要，探索更弱假设、理论误差、规模化计算或新的应用。",
           "参加相关研讨会，围绕具体技术问题建立外部交流与实质合作。",
           "保留投稿、修订与接收记录，为今后申请阶段复原成果时间线。"
+        ]
+      },
+      {
+        "stage": "海外研究访问准备与访问期间",
+        "title": "以互补方法和持续合作评估访问价值",
+        "items": [
+          "比较具体接收导师能提供的方法训练、研究问题和合作条件，并逐项记录来源。",
+          "从访问形成的实际推导、算法或后续共同研究中判断增量，回溯访问前后的成果。",
+          "访问资助、接收意愿与后续岗位按当轮正式材料核实。"
         ]
       },
       {
@@ -8299,18 +9516,18 @@
       },
       {
         "title": "五校主要数学院系名录底表",
-        "status": "已有底表",
-        "detail": "保留现行名录入口，按学校查看记录数。六年历史入职完整性仍需逐年核对。"
+        "status": "四校复核完成",
+        "detail": "2026-12-01 复核四校现行名录，CityU 采用 2026-10-23 官方招生手册快照及可读官方个人资料交叉核查，实时名录仍受限。六年历史完整性继续补证。"
       },
       {
         "title": "重点职业路径与行动建议",
-        "status": "本轮补充",
-        "detail": "96 人加入训练、竞争力和借鉴分析。31 位导师或平台学者扩展背景，覆盖 28 份档案，9 人包含原始摘要核读。其余档案按书目和履历解读，待进一步深化。"
+        "status": "本月补证",
+        "detail": "96 人保留逐人解读，37 位导师或平台学者背景覆盖 31 份档案，13 人含摘要核读。优先补获聘前作品与博后增量。"
       },
       {
         "title": "全部人物的完整书目",
         "status": "继续补证",
-        "detail": "96 人均已补充代表作，当前共 258 条精选书目。完整历史书目与申请时状态仍待逐项补证。"
+        "detail": "96 人均有代表作，共 265 条精选书目。新增资料记录在线、接收及卷期的不同时间，完整申请时书目仍待逐项补证。"
       },
       {
         "title": "历史离职及跨院系名单",
@@ -8329,8 +9546,8 @@
       },
       {
         "title": "月度信息维护",
-        "status": "已安排",
-        "detail": "每月 1 日 10:00（上海时间）由本机 Codex 执行，需要电脑开机且 Codex 可运行。首次计划执行尚未验证。"
+        "status": "本月资料已核查",
+        "detail": "2026-12-01 已执行首轮资料核查。每月 1 日 10:00（上海时间）由本机 Codex 维护，需电脑开机且可运行。发布与正常入口验收结果保存在维护日志。"
       }
     ]
   },
@@ -8644,6 +9861,72 @@
         "https://www.uibk.ac.at/en/disc/team/"
       ],
       "checkedAt": "2026-11-16"
+    },
+    "kailiangwu": {
+      "name": "Kailiang Wu",
+      "standing": "南科大数学系教授，2026-06 起。陈峻峰在其组内开展博后研究时，Wu 为副教授（2021-01 至 2026-05）。",
+      "field": "高阶 PDE 数值方法、双曲守恒律、结构保持计算与科学机器学习。",
+      "contribution": "本人主页明确列为陈峻峰的南科大博后合作导师。两人合作的 Deep-OSG、PiT 和 DUE 展示数值方法经验向算子学习与方程建模的延伸。平台作用为基于履历和作品的项目判断，推荐信与招聘评议待核。",
+      "sources": [
+        "https://math.sustech.edu.cn/c/wukailiang?lang=en",
+        "https://junfeng-chen.github.io/"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    "hachem": {
+      "name": "Elie Hachem",
+      "standing": "Mines Paris–PSL / CEMEF 教授。陈峻峰本人确认其为博士导师。2022 ERC Consolidator Grant 与 2025 Proof of Concept Grant 为分时点荣誉。",
+      "field": "计算流体力学、自适应网格、流固耦合及机器学习与生物医学计算。",
+      "contribution": "早期随机二维形状流动预测论文与 Hachem、Viquerat 合作，将几何、CFD 与学习方法结合。其作用可从训练题目与共同作品观察，博士期间每一年的具体职称尚未逐年回溯。",
+      "sources": [
+        "https://www.minesparis.psl.eu/en/annuaire-de-la-recherche/chercheur/elie-hachem-2/",
+        "https://junfeng-chen.github.io/"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    "viquerat": {
+      "name": "Jonathan Viquerat",
+      "standing": "本人履历列 2018–2025 Mines Paris–CEMEF Research Engineer，2025 起 Ansys–Lumerical R&D Engineer。陈峻峰本人确认其为博士指导者之一。",
+      "field": "数值电磁学、DG、CFD 机器学习、图神经网络与强化学习。",
+      "contribution": "指导时期的研究工程岗位提供数值软件、物理仿真与机器学习的结合环境。其平台价值应结合实际研究指导和作品判断。现职已转企业，历史 CEMEF 身份和当前身份分别记录。",
+      "sources": [
+        "https://jviquerat.github.io/",
+        "https://junfeng-chen.github.io/"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    "efendiev": {
+      "name": "Yalchin Efendiev",
+      "standing": "Texas A&M 数学教授、Mobil Chair in Computational Science，依当前官方目录。",
+      "field": "多尺度有限元、数值分析、多孔介质流动。",
+      "contribution": "本档作为梁永达的长期共同作者与学术平台连接。2026 JCP 动态多连续体均匀化论文可直接核对合作。梁永达博士正式指导关系仍待学位论文或完整 CV 确认。",
+      "sources": [
+        "https://artsci.tamu.edu/mathematics/contact/profiles/yalchin-efendiev.html",
+        "https://scholars.cityu.edu.hk/en/persons/wtleung27/"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    "mahadevan": {
+      "name": "L. Mahadevan",
+      "standing": "Harvard England de Valpine Professor of Applied Mathematics，2003 起。Choi 于 2020 年博士毕业时已任该职位，2016 当选 Royal Society Fellow。",
+      "field": "形态与流动、软材料、定量生物学，以及折纸与剪纸的数学力学。",
+      "contribution": "Rycroft 组正式博士生名单确认与 Mahadevan 共同指导 Choi。2019 Nature Materials 与 2021 PNAS 的剪纸、折纸工作提供跨学科问题与数学算法结合的作品证据。",
+      "sources": [
+        "https://softmath.seas.harvard.edu/wp-content/uploads/2026/01/CV-Jan2026.pdf",
+        "https://people.math.wisc.edu/~rycroft/group.html"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    "rycroft": {
+      "name": "Chris H. Rycroft",
+      "standing": "UW–Madison 数学教授（2022 起）、Associate Chair（2025 起）。Harvard 2014–2017 助理教授、2018–2019 副教授、2019–2022 John L. Loeb Associate Professor，按本人 CV。",
+      "field": "跨学科数学建模、科学计算、复杂材料、共形方法与高阶数值计算。",
+      "contribution": "官方组内名单直接确认 Choi 于 2020 春博士毕业并由 Rycroft 和 Mahadevan 共同指导。2018 年两人的 density-equalizing maps 工作提供几何算法训练的具体线索。训练时期身份与当前 Wisconsin 职位分时点记录。",
+      "sources": [
+        "https://people.math.wisc.edu/~chr/rycroft_cv.pdf",
+        "https://people.math.wisc.edu/~rycroft/group.html"
+      ],
+      "checkedAt": "2026-12-01"
     }
   },
   "venueGuide": [

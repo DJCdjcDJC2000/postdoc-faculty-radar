@@ -373,6 +373,7 @@ function openProfile(id) {
       <h2 id="profile-title">${esc(person.name)}</h2>
       <p class="profile-subline">${esc(person.zhName)}${person.zhName ? " · " : ""}${esc(person.role)}</p>
       <p class="profile-meta">档案 ${person.id} · 最近资料核查 ${esc(person.reviewedAt)} · ${esc(stageLabel(person))}</p>
+      ${person.reviewHistory?.length ? `<p class="profile-meta">本次岗位核查范围 · ${esc(person.reviewHistory.at(-1).scope)}</p>` : ""}
       <div class="profile-actions"><button data-favorite="${person.id}" aria-pressed="${favorites.has(id)}">${favorites.has(id) ? "★ 已收藏" : "☆ 收藏档案"}</button><button data-compare="${person.id}" aria-pressed="${compare.has(id)}">${compare.has(id) ? "✓ 已加入比较" : "＋ 加入比较"}</button><button data-copy="${person.id}">复制档案链接 ↗</button></div>
       ${assessmentHtml(person)}
       <section class="profile-section"><h3>学历与任职记录</h3><p>${esc(person.education)}</p><p>${esc(person.joined)}</p><div class="career-text">${esc(person.career)}</div></section>
@@ -647,7 +648,7 @@ function bindEvents() {
   $("#method-button").addEventListener("click", () =>
     showInfo(
       "证据与覆盖范围",
-      `<p>研究以五校主要数学院系为核心，涵盖优化、运筹、计算数学、AI 及其他数学方向。初始调查窗口为 ${esc(data.meta.windowStart)} 至 ${esc(data.meta.windowEnd)}，同时保留历史与资深对照。</p><h3>公开来源</h3><p>采用大学现行名录、官方新教师公告、本人 CV、研究主页和大学研究资料库。每份档案均附原始来源。</p><h3>待核事项</h3><p>${esc(data.meta.coverageNote)} 部分现职存在网页表述冲突，详见个案。统计、工程、数据科学等院系只收录与主名单交叉的案例。</p><h3>阅读方式</h3><p>学术连接记录公开的导师、mentor、host 与共同作者。论文按原始书目保留年份和状态，申请时已有的成果仍需回溯。当前在职、晋升与个人长期聘任分别核查。</p><h3>收藏与比较</h3><p>收藏保存在当前浏览器。人物比较支持同时查看两至三份档案。研究主题标签由公开介绍与精选论文关键词整理，用于辅助检索。</p>`,
+      `<p>研究以五校主要数学院系为核心，涵盖优化、运筹、计算数学、AI 及其他数学方向。当前滚动窗口为 ${esc(data.meta.windowStart)} 至 ${esc(data.meta.windowEnd)}，同时保留历史与资深对照。</p><h3>公开来源</h3><p>采用大学现行名录、官方新教师公告、本人 CV、研究主页和大学研究资料库。每份档案均附原始来源。</p><h3>待核事项</h3><p>${esc(data.meta.coverageNote)} 部分现职存在网页表述冲突，详见个案。统计、工程、数据科学等院系只收录与主名单交叉的案例。</p><h3>阅读方式</h3><p>学术连接记录公开的导师、mentor、host 与共同作者。论文按原始书目保留年份和状态，申请时已有的成果仍需回溯。当前在职、晋升与个人长期聘任分别核查。</p><h3>收藏与比较</h3><p>收藏保存在当前浏览器。人物比较支持同时查看两至三份档案。研究主题标签由公开介绍与精选论文关键词整理，用于辅助检索。</p>`,
     ),
   );
   $("#decision-button").addEventListener("click", () =>
