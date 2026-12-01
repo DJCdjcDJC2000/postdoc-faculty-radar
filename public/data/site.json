@@ -50,12 +50,12 @@
     }
   },
   "metadata": {
-    "generatedAt": "2026-11-30T09:46:05.611Z",
+    "generatedAt": "2026-12-01T17:20:31.129Z",
     "offline": false,
-    "jobCount": 76,
-    "alertCount": 5,
+    "jobCount": 78,
+    "alertCount": 4,
     "sourceCount": 20,
-    "builtAt": "2026-11-30T09:46:51.476Z",
+    "builtAt": "2026-12-01T17:20:54.140Z",
     "mode": "public",
     "title": "博后教职职业情报门户",
     "publicBuild": true
@@ -79,12 +79,12 @@
     "careerPlanSummaryZh": "重点覆盖欧洲、香港、新加坡、内地和大厂研究岗，适用于应用数学、优化与科学计算方向的 PhD/Postdoc。"
   },
   "metrics": {
-    "totalJobs": 10,
-    "archivedJobs": 66,
-    "newJobs": 1,
+    "totalJobs": 11,
+    "archivedJobs": 67,
+    "newJobs": 2,
     "updatedJobs": 0,
-    "expiredJobs": 8,
-    "highMatchJobs": 5,
+    "expiredJobs": 7,
+    "highMatchJobs": 4,
     "dueSoonJobs": 2,
     "activeSources": 4,
     "totalSources": 20,
@@ -126,7 +126,7 @@
       "trust": "lead",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-11-30T09:46:05.611Z",
+      "createdAt": "2026-12-01T17:20:31.129Z",
       "id": "c4f0adb87a8dfd89",
       "matchScore": 100,
       "priority": "A",
@@ -147,11 +147,11 @@
       "roleLabelZh": "博后",
       "sourceTrustLabelZh": "线索待核验",
       "simpleReason": "Global · 博后 · complementarity / stochastic complementarity",
-      "updatedAt": "2026-11-30T09:46:05.611Z",
+      "updatedAt": "2026-12-01T17:20:31.129Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-11-30T09:46:05.611Z",
+      "lastSeenAt": "2026-12-01T17:20:31.129Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -200,7 +200,7 @@
       "trust": "official",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-11-30T09:46:05.611Z",
+      "createdAt": "2026-12-01T17:20:31.129Z",
       "id": "1411a9a5c5c5768d",
       "matchScore": 74,
       "priority": "B",
@@ -213,11 +213,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Europe · Fellowship · scientific computing / applied mathematics",
-      "updatedAt": "2026-11-30T09:46:05.611Z",
+      "updatedAt": "2026-12-01T17:20:31.129Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-11-30T09:46:05.611Z",
+      "lastSeenAt": "2026-12-01T17:20:31.129Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -644,7 +644,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "official",
-      "fetchedAt": "2026-11-30T09:46:05.611Z",
+      "fetchedAt": "2026-12-01T17:20:31.129Z",
       "id": "e8c1c3510e8bd648",
       "matchScore": 65,
       "priority": "B",
@@ -656,11 +656,11 @@
       "roleLabelZh": "博后",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · 博后 · PDE",
-      "updatedAt": "2026-11-30T09:46:05.611Z",
+      "updatedAt": "2026-12-01T17:20:31.129Z",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-11-17T09:10:02.476Z",
-      "lastSeenAt": "2026-11-30T09:46:05.611Z",
+      "lastSeenAt": "2026-12-01T17:20:31.129Z",
       "lastChangedAt": "2026-11-17T09:10:02.476Z",
       "changeType": null,
       "archivedAt": null,
@@ -793,7 +793,7 @@
       ],
       "deadline": "2026-11-30",
       "fieldRelevantSource": true,
-      "status": "active",
+      "status": "expired",
       "trust": "academic_board",
       "fetchedAt": "2026-11-30T09:46:05.611Z",
       "id": "9e44649b29037bbd",
@@ -809,13 +809,13 @@
       "sourceTrustLabelZh": "权威平台",
       "simpleReason": "Global · 博后 · computational mathematics / statistics",
       "updatedAt": "2026-11-30T09:46:05.611Z",
-      "lifecycleStatus": "active",
-      "lifecycleLabelZh": "当前有效",
+      "lifecycleStatus": "expired",
+      "lifecycleLabelZh": "已失效/已截止",
       "firstSeenAt": "2026-11-30T09:46:05.611Z",
       "lastSeenAt": "2026-11-30T09:46:05.611Z",
-      "lastChangedAt": "2026-11-30T09:46:05.611Z",
-      "changeType": "new",
-      "archivedAt": null,
+      "lastChangedAt": "2026-12-01T17:20:31.129Z",
+      "changeType": "expired",
+      "archivedAt": "2026-12-01T17:20:31.129Z",
       "stale": false,
       "ai": {
         "status": "deepseek",
@@ -846,8 +846,8 @@
         "depth": "basic"
       },
       "freshness": {
-        "type": "new",
-        "labelZh": "本周新增",
+        "type": "expired",
+        "labelZh": "已失效/已截止",
         "highlighted": true
       }
     },
@@ -871,7 +871,7 @@
       "trust": "official",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-11-30T09:46:05.611Z",
+      "createdAt": "2026-12-01T17:20:31.129Z",
       "id": "576a05e8b695f331",
       "matchScore": 64,
       "priority": "B",
@@ -881,11 +881,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · Fellowship",
-      "updatedAt": "2026-11-30T09:46:05.611Z",
+      "updatedAt": "2026-12-01T17:20:31.129Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-11-30T09:46:05.611Z",
+      "lastSeenAt": "2026-12-01T17:20:31.129Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -933,7 +933,7 @@
       "trust": "official",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-11-30T09:46:05.611Z",
+      "createdAt": "2026-12-01T17:20:31.129Z",
       "id": "bbac44b5da0bc36a",
       "matchScore": 64,
       "priority": "B",
@@ -943,11 +943,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Singapore · Fellowship",
-      "updatedAt": "2026-11-30T09:46:05.611Z",
+      "updatedAt": "2026-12-01T17:20:31.129Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-11-30T09:46:05.611Z",
+      "lastSeenAt": "2026-12-01T17:20:31.129Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -1216,7 +1216,7 @@
       "trust": "official",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-11-30T09:46:05.611Z",
+      "createdAt": "2026-12-01T17:20:31.129Z",
       "id": "e1e5047f5f87635e",
       "matchScore": 59,
       "priority": "C",
@@ -1226,11 +1226,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Europe · Fellowship",
-      "updatedAt": "2026-11-30T09:46:05.611Z",
+      "updatedAt": "2026-12-01T17:20:31.129Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-11-30T09:46:05.611Z",
+      "lastSeenAt": "2026-12-01T17:20:31.129Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -1431,7 +1431,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "official",
-      "fetchedAt": "2026-11-30T09:46:05.611Z",
+      "fetchedAt": "2026-12-01T17:20:31.129Z",
       "id": "590db377b3a38b8f",
       "matchScore": 55,
       "priority": "C",
@@ -1441,11 +1441,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · Fellowship",
-      "updatedAt": "2026-11-30T09:46:05.611Z",
+      "updatedAt": "2026-12-01T17:20:31.129Z",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-11-17T09:10:02.476Z",
-      "lastSeenAt": "2026-11-30T09:46:05.611Z",
+      "lastSeenAt": "2026-12-01T17:20:31.129Z",
       "lastChangedAt": "2026-11-17T09:10:02.476Z",
       "changeType": null,
       "archivedAt": null,
@@ -1498,7 +1498,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "official",
-      "fetchedAt": "2026-11-30T09:46:05.611Z",
+      "fetchedAt": "2026-12-01T17:20:31.129Z",
       "id": "90495fdf51b8a39a",
       "matchScore": 55,
       "priority": "C",
@@ -1508,11 +1508,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · Fellowship",
-      "updatedAt": "2026-11-30T09:46:05.611Z",
+      "updatedAt": "2026-12-01T17:20:31.129Z",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-11-17T09:10:02.476Z",
-      "lastSeenAt": "2026-11-30T09:46:05.611Z",
+      "lastSeenAt": "2026-12-01T17:20:31.129Z",
       "lastChangedAt": "2026-11-17T09:10:02.476Z",
       "changeType": null,
       "archivedAt": null,
@@ -2514,6 +2514,67 @@
       }
     },
     {
+      "title": "Research Fellow",
+      "institution": "jobs.ac.uk Mathematics",
+      "department": "",
+      "region": "United Kingdom",
+      "country": "United Kingdom",
+      "roleType": "research_fellow",
+      "track": "academia",
+      "sourceName": "jobs.ac.uk Mathematics",
+      "sourceId": "jobs-ac-uk",
+      "sourceUrl": "https://www.jobs.ac.uk/job/DTU471/research-fellow",
+      "originalSourceUrl": "https://www.jobs.ac.uk/search/mathematics-and-statistics",
+      "description": "Research Fellow Research Fellow Applied Mathematics & Theoretical Physics University of Southampton Location: Southampton Salary: £37,369 to £41,885 per annum Date Placed: 01 Dec https://www.jobs.ac.uk/job/DTU471/research-fellow",
+      "keywords": [
+        "applied mathematics"
+      ],
+      "deadline": null,
+      "fieldRelevantSource": true,
+      "status": "active",
+      "trust": "academic_board",
+      "fetchedAt": "2026-12-01T17:20:31.129Z",
+      "id": "82a3a6d9e30a674a",
+      "matchScore": 50,
+      "priority": "C",
+      "matchedKeywords": [
+        "applied mathematics"
+      ],
+      "negativeKeywords": [],
+      "relevance": "core",
+      "roleLabelZh": "Research Fellow",
+      "sourceTrustLabelZh": "权威平台",
+      "simpleReason": "United Kingdom · Research Fellow · applied mathematics",
+      "updatedAt": "2026-12-01T17:20:31.129Z",
+      "lifecycleStatus": "active",
+      "lifecycleLabelZh": "当前有效",
+      "firstSeenAt": "2026-12-01T17:20:31.129Z",
+      "lastSeenAt": "2026-12-01T17:20:31.129Z",
+      "lastChangedAt": "2026-12-01T17:20:31.129Z",
+      "changeType": "new",
+      "archivedAt": null,
+      "stale": false,
+      "ai": {
+        "status": "rule_fallback",
+        "notice": "AI 辅助生成，需核验",
+        "summaryZh": "United Kingdom · Research Fellow · applied mathematics",
+        "tagsZh": [
+          "applied mathematics"
+        ],
+        "positiveZh": [
+          "United Kingdom · Research Fellow · applied mathematics"
+        ],
+        "negativeZh": [],
+        "riskZh": "需打开官方原始链接核验岗位细节。",
+        "nextStepZh": "收藏后检查截止日期、host 要求和申请材料。"
+      },
+      "freshness": {
+        "type": "new",
+        "labelZh": "本周新增",
+        "highlighted": true
+      }
+    },
+    {
       "title": "博士后-供应链ESG与低碳智慧物流体系 33万/年 博士研究生 若干人 深圳大学经济学院 深圳",
       "institution": "高校人才网",
       "department": "",
@@ -2629,7 +2690,7 @@
       "firstSeenAt": "2026-11-21T08:14:52.324Z",
       "lastSeenAt": "2026-11-23T08:54:42.016Z",
       "lastChangedAt": "2026-11-24T10:53:00.863Z",
-      "changeType": "expired",
+      "changeType": null,
       "archivedAt": "2026-11-24T10:53:00.863Z",
       "stale": true,
       "ai": {
@@ -2665,7 +2726,7 @@
       "freshness": {
         "type": "expired",
         "labelZh": "已失效/已截止",
-        "highlighted": true
+        "highlighted": false
       }
     },
     {
@@ -2706,7 +2767,7 @@
       "firstSeenAt": "2026-11-21T08:14:52.324Z",
       "lastSeenAt": "2026-11-23T08:54:42.016Z",
       "lastChangedAt": "2026-11-24T10:53:00.863Z",
-      "changeType": "expired",
+      "changeType": null,
       "archivedAt": "2026-11-24T10:53:00.863Z",
       "stale": true,
       "ai": {
@@ -2741,7 +2802,7 @@
       "freshness": {
         "type": "expired",
         "labelZh": "已失效/已截止",
-        "highlighted": true
+        "highlighted": false
       }
     },
     {
@@ -4447,7 +4508,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "official",
-      "fetchedAt": "2026-11-30T09:46:05.611Z",
+      "fetchedAt": "2026-12-01T17:20:31.129Z",
       "id": "8f0378d469afbb63",
       "matchScore": 45,
       "priority": "C",
@@ -4459,14 +4520,14 @@
       "roleLabelZh": "Research Fellow",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · Research Fellow",
-      "updatedAt": "2026-11-30T09:46:05.611Z",
+      "updatedAt": "2026-12-01T17:20:31.129Z",
       "stale": false,
       "changeType": null,
       "sourceId": "hkust-math",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-11-30T09:46:05.611Z",
+      "lastSeenAt": "2026-12-01T17:20:31.129Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "ai": {
@@ -4934,6 +4995,61 @@
         "type": "expired",
         "labelZh": "已失效/已截止",
         "highlighted": false
+      }
+    },
+    {
+      "title": "Future Leaders Fellowship - UKRI (Round 12)",
+      "institution": "jobs.ac.uk Mathematics",
+      "department": "",
+      "region": "United Kingdom",
+      "country": "United Kingdom",
+      "roleType": "fellowship",
+      "track": "academia",
+      "sourceName": "jobs.ac.uk Mathematics",
+      "sourceId": "jobs-ac-uk",
+      "sourceUrl": "https://www.jobs.ac.uk/job/DTU786/future-leaders-fellowship-ukri-round-12",
+      "originalSourceUrl": "https://www.jobs.ac.uk/search/mathematics-and-statistics",
+      "description": "Future Leaders Fellowship - UKRI (Round 12) Future Leaders Fellowship - UKRI (Round 12) Swansea University Location: Swansea Salary: Not Specified Date Placed: 01 Dec https://www.jobs.ac.uk/job/DTU786/future-leaders-fellowship-ukri-round-12",
+      "keywords": [],
+      "deadline": null,
+      "fieldRelevantSource": true,
+      "status": "active",
+      "trust": "academic_board",
+      "fetchedAt": "2026-12-01T17:20:31.129Z",
+      "id": "de5e9e08f4f59a7c",
+      "matchScore": 43,
+      "priority": "C",
+      "matchedKeywords": [],
+      "negativeKeywords": [],
+      "relevance": "field_source",
+      "roleLabelZh": "Fellowship",
+      "sourceTrustLabelZh": "权威平台",
+      "simpleReason": "United Kingdom · Fellowship",
+      "updatedAt": "2026-12-01T17:20:31.129Z",
+      "lifecycleStatus": "active",
+      "lifecycleLabelZh": "当前有效",
+      "firstSeenAt": "2026-12-01T17:20:31.129Z",
+      "lastSeenAt": "2026-12-01T17:20:31.129Z",
+      "lastChangedAt": "2026-12-01T17:20:31.129Z",
+      "changeType": "new",
+      "archivedAt": null,
+      "stale": false,
+      "ai": {
+        "status": "rule_fallback",
+        "notice": "AI 辅助生成，需核验",
+        "summaryZh": "United Kingdom · Fellowship",
+        "tagsZh": [],
+        "positiveZh": [
+          "United Kingdom · Fellowship"
+        ],
+        "negativeZh": [],
+        "riskZh": "需打开官方原始链接核验岗位细节。",
+        "nextStepZh": "收藏后检查截止日期、host 要求和申请材料。"
+      },
+      "freshness": {
+        "type": "new",
+        "labelZh": "本周新增",
+        "highlighted": true
       }
     },
     {
@@ -5695,20 +5811,6 @@
       "sourceUrl": "https://www.math.cuhk.edu.hk/research/analysis-and-pde-seminar",
       "reason": "Hong Kong · 博后 · PDE",
       "aiSummaryZh": "该岗位信息实为香港中文大学数学系“分析偏微分方程研讨会”的页面链接，并非独立的博士后招聘公告；仅凭给定信息无法确认具体职位、职责、薪酬或申请截止日期。"
-    },
-    {
-      "id": "9e44649b29037bbd",
-      "title": "SSFPOSTDOC26",
-      "institution": "MathJobs.org",
-      "region": "Global",
-      "roleType": "postdoc",
-      "roleLabelZh": "博后",
-      "priority": "B",
-      "matchScore": 64,
-      "sourceName": "MathJobs.org",
-      "sourceUrl": "https://www.mathjobs.org/jobs?joblst-481-28871=",
-      "reason": "Global · 博后 · computational mathematics / statistics",
-      "aiSummaryZh": "圣母大学应用与计算数学及统计系通过 MathJobs.org 发布的 Society of Science Fellows 博士后岗位（编号 SSFPOSTDOC26），截止日期为 2026-11-30。公开信息仅包含岗位名称、所属机构、学科方向与截止日期，未提供薪酬、任期、教学负担、申请材料清单等细节。"
     },
     {
       "id": "576a05e8b695f331",
@@ -82230,7 +82332,7 @@
           "Global PF 只面向欧盟/关联国国民或长期居民；当前应关注 European PF",
           "2026 起低于 80 分的重投受到限制"
         ],
-        "deadlineDays": -81,
+        "deadlineDays": -82,
         "lifecycle": "future"
       },
       {
@@ -82425,7 +82527,7 @@
           "host 每轮只能支持一名候选人",
           "候选人与 host 不应已有过度紧密合作"
         ],
-        "deadlineDays": -89,
+        "deadlineDays": -90,
         "lifecycle": "future"
       },
       {
@@ -82510,7 +82612,7 @@
           "必须先找到研究方向匹配的 KAUST host",
           "截止日期按官网年度节奏记录，申请前需重新核验当年 call"
         ],
-        "deadlineDays": -59,
+        "deadlineDays": -60,
         "lifecycle": "future"
       },
       {
@@ -82552,7 +82654,7 @@
           "需要两页 AI-integrated 研究计划和 NTU mentor 支持",
           "当前主论文仍需先建立核心数学贡献"
         ],
-        "deadlineDays": -30,
+        "deadlineDays": -31,
         "lifecycle": "future"
       },
       {
@@ -82632,7 +82734,7 @@
           "当前周期博士完成窗口不匹配，目标应是 2029 对应轮次",
           "无正式 host 要求不等于无需展示 Berkeley 研究连接"
         ],
-        "deadlineDays": -80,
+        "deadlineDays": -81,
         "lifecycle": "watch"
       },
       {
@@ -83236,7 +83338,7 @@
           "不是常规延续博士论文的项目",
           "需要强跨学科叙事和独立愿景"
         ],
-        "deadlineDays": 47,
+        "deadlineDays": 46,
         "lifecycle": "upcoming"
       },
       {
@@ -83315,7 +83417,7 @@
           "申请前需单独核验签证、旅行与安全条件",
           "当前轮次不适用于 2029 毕业时间，仅用于周期建模"
         ],
-        "deadlineDays": -18,
+        "deadlineDays": -19,
         "lifecycle": "watch"
       },
       {
@@ -83756,7 +83858,7 @@
           "当前并非直接可申请",
           "Ambizione 将结束，2028 新计划规则尚未公布"
         ],
-        "deadlineDays": -26,
+        "deadlineDays": -27,
         "lifecycle": "ineligible"
       },
       {
@@ -84554,8 +84656,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 258
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 464
     },
     {
       "id": "academic-positions",
@@ -84567,8 +84669,8 @@
       "status": "error",
       "message": "HTTP 403",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 93
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 198
     },
     {
       "id": "academic-transfer",
@@ -84580,8 +84682,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 1449
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 1096
     },
     {
       "id": "mathjobs",
@@ -84591,10 +84693,10 @@
       "trust": "academic_board",
       "sourceType": "academic_board",
       "status": "ok",
-      "message": "10 candidates",
-      "count": 10,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 710
+      "message": "4 candidates",
+      "count": 4,
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 586
     },
     {
       "id": "academic-jobs-online",
@@ -84606,8 +84708,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 378
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 387
     },
     {
       "id": "jobs-ac-uk",
@@ -84617,10 +84719,10 @@
       "trust": "academic_board",
       "sourceType": "academic_board",
       "status": "ok",
-      "message": "3 candidates",
-      "count": 3,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 386
+      "message": "17 candidates",
+      "count": 17,
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 1322
     },
     {
       "id": "polyu",
@@ -84632,8 +84734,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 2174
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 2864
     },
     {
       "id": "hku",
@@ -84645,8 +84747,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 899
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 2076
     },
     {
       "id": "hkust-math",
@@ -84658,8 +84760,8 @@
       "status": "ok",
       "message": "3 candidates",
       "count": 3,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 724
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 884
     },
     {
       "id": "cuhk-math",
@@ -84671,8 +84773,8 @@
       "status": "ok",
       "message": "6 candidates",
       "count": 6,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 904
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 1746
     },
     {
       "id": "nus",
@@ -84684,8 +84786,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 1184
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 1653
     },
     {
       "id": "ntu",
@@ -84697,8 +84799,8 @@
       "status": "error",
       "message": "HTTP 429",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 569
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 540
     },
     {
       "id": "astar",
@@ -84710,8 +84812,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 1198
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 1381
     },
     {
       "id": "chinapostdoctor",
@@ -84723,8 +84825,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 1204
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 1170
     },
     {
       "id": "gaoxiaojob",
@@ -84736,8 +84838,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 1365
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 1551
     },
     {
       "id": "microsoft-research",
@@ -84749,8 +84851,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 789
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 793
     },
     {
       "id": "google-research",
@@ -84762,8 +84864,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 163
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 145
     },
     {
       "id": "deepmind",
@@ -84775,8 +84877,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 500
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 426
     },
     {
       "id": "huawei-noah",
@@ -84788,8 +84890,8 @@
       "status": "error",
       "message": "fetch failed",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 1180
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 1087
     },
     {
       "id": "bytedance-seed",
@@ -84801,8 +84903,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-11-30T09:46:05.611Z",
-      "latencyMs": 1590
+      "checkedAt": "2026-12-01T17:20:31.129Z",
+      "latencyMs": 1733
     }
   ],
   "reports": [
@@ -84815,8 +84917,8 @@
     {
       "kind": "monthly",
       "labelZh": "月报",
-      "date": "2026-11-01",
-      "content": "# 职业雷达月报 · 2026-11-01\n\n## 核心变化\n\n- 当前机会：14（+5）\n- A/B 高匹配机会：4（+1）\n- 学术人物档案：132（0）\n- 完整公开档案：125（-4）\n- 官方招聘信号：14（-2）\n- 活跃产业岗位：14（0）\n\n对比基线：2026-10-01\n\n## 学术人物群体\n\n- 导师课题组：48\n- 青年学者：77\n- 长期接受申请：7\n- Fellowship host：4\n- 高频方法：mathematical optimization 96；stochastic optimization and uncertainty methods 40；nonsmooth and variational analysis 19；numerical analysis and scientific computing 19；discrete and mixed-integer optimization 17；optimal-control methods 15；distributed and federated optimization 14；numerical linear algebra 14\n- 高频应用：machine learning and data science 34；physical simulation and scientific computing 22；control and dynamical systems 20；decision-making and operations 19；signal processing, imaging, and inverse problems 10；markets and strategic decision-making 9；networked and distributed systems 8；logistics, transportation, and operations 6\n\n## 有公开招聘证据的人物\n\n- [何鸟 / Niao He](https://postdoc-faculty-radar-public.vercel.app/#people/person-niao-he) · ETH Zurich\n- [杜锦泉 / Kim-Chuan Toh](https://postdoc-faculty-radar-public.vercel.app/#people/nus-math-kim-chuan-toh) · National University of Singapore\n- [Panagiotis Patrinos](https://postdoc-faculty-radar-public.vercel.app/#people/be-ku-leuven-patrinos-lab) · KU Leuven\n- [Defeng Sun](https://postdoc-faculty-radar-public.vercel.app/#people/polyu-defeng-sun) · Hong Kong Polytechnic University\n- [Zaiwen Wen](https://postdoc-faculty-radar-public.vercel.app/#people/pku-zaiwen-wen) · Peking University\n- [刘洋 / Liu Yang](https://postdoc-faculty-radar-public.vercel.app/#people/liu-yang-nus) · National University of Singapore\n- [Jan Kronqvist](https://postdoc-faculty-radar-public.vercel.app/#people/se-kth-jan-kronqvist) · KTH Royal Institute of Technology\n- [Anastasiia Koloskova](https://postdoc-faculty-radar-public.vercel.app/#people/ch-uzh-anastasiia-koloskova) · University of Zurich\n- [Tatjana Chavdarova](https://postdoc-faculty-radar-public.vercel.app/#people/at-tuwien-tatjana-chavdarova) · TU Wien\n- [Théo Mary](https://postdoc-faculty-radar-public.vercel.app/#people/fr-sorbonne-theo-mary) · CNRS / Sorbonne Université, LIP6\n- [Massimiliano Fasi](https://postdoc-faculty-radar-public.vercel.app/#people/uk-leeds-massimiliano-fasi) · University of Leeds\n- [Elisa Riccietti](https://postdoc-faculty-radar-public.vercel.app/#people/fr-ens-lyon-elisa-riccietti) · École Normale Supérieure de Lyon / Inria OCKHAM\n- [Raphaël Berthier](https://postdoc-faculty-radar-public.vercel.app/#people/fr-inria-sorbonne-raphael-berthier) · Inria Sorbonne Université\n- [Man-Chung Yue](https://postdoc-faculty-radar-public.vercel.app/#people/polyu-man-chung-yue) · Hong Kong Polytechnic University\n- [Jiaman Wu](https://postdoc-faculty-radar-public.vercel.app/#people/cityu-jiaman-wu) · City University of Hong Kong\n\n## 产业观察\n\n- 重点公司：32\n- 产业人物：50\n- [物流与库存优化岗位入口](https://zhaopin.jd.com/) · 京东 · ?/100\n- [华为 2027 届实习生招聘](https://career.huawei.com/reccampportal/) · 华为 · ?/100\n- [决策 Agent 算法实习生](https://talent.baidu.com/jobs/detail/INTERN/cd423c1c-7a35-4672-b0a7-2857308efe43) · 百度 · ?/100\n- [研究科学家与 Research Fellow](https://careers.a-star.edu.sg/) · A*STAR · ?/100\n- [SCOT 应用科学家 / 数据科学家](https://www.amazon.science/scot) · Amazon SCOT · ?/100\n- [供应链算法与 AI 应用专家](https://career.huawei.com/reccampportal/portal5/social-recruitment-ai.html) · 华为 · ?/100\n- [Seed 研究员与研究工程师](https://seed.bytedance.com/en/career) · 字节跳动 · ?/100\n- [量化研究员博士实习生（亚洲）](https://www.citadel.com/careers/details/quantitative-researcher-phd-intern-asia/) · Citadel · ?/100\n- [AI 编译器研发工程师](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) · 百度 · ?/100\n- [量化研究与交易实习入口](https://optiver.com/working-at-optiver/career-opportunities/) · Optiver · ?/100\n\n## 数据源健康\n\n- 正常来源：5/20\n- 待恢复：Academic Positions · HTTP 403\n- 待恢复：CUHK Mathematics Career Opportunities · fetch failed\n- 待恢复：Huawei Noah's Ark Lab · fetch failed\n\n> 本报告由公开来源自动汇总。岗位、论文、基金和人员状态应回到原始链接复核；软信号不等于公开招聘。\n\n"
+      "date": "2026-12-01",
+      "content": "# 职业雷达月报 · 2026-12-01\n\n## 核心变化\n\n- 当前机会：11（+2）\n- A/B 高匹配机会：4（+1）\n- 学术人物档案：132（0）\n- 完整公开档案：125（-4）\n- 官方招聘信号：14（-2）\n- 活跃产业岗位：14（0）\n\n对比基线：2026-10-01\n\n## 学术人物群体\n\n- 导师课题组：48\n- 青年学者：77\n- 长期接受申请：7\n- Fellowship host：4\n- 高频方法：mathematical optimization 96；stochastic optimization and uncertainty methods 40；nonsmooth and variational analysis 19；numerical analysis and scientific computing 19；discrete and mixed-integer optimization 17；optimal-control methods 15；distributed and federated optimization 14；numerical linear algebra 14\n- 高频应用：machine learning and data science 34；physical simulation and scientific computing 22；control and dynamical systems 20；decision-making and operations 19；signal processing, imaging, and inverse problems 10；markets and strategic decision-making 9；networked and distributed systems 8；logistics, transportation, and operations 6\n\n## 有公开招聘证据的人物\n\n- [何鸟 / Niao He](https://postdoc-faculty-radar-public.vercel.app/#people/person-niao-he) · ETH Zurich\n- [杜锦泉 / Kim-Chuan Toh](https://postdoc-faculty-radar-public.vercel.app/#people/nus-math-kim-chuan-toh) · National University of Singapore\n- [Panagiotis Patrinos](https://postdoc-faculty-radar-public.vercel.app/#people/be-ku-leuven-patrinos-lab) · KU Leuven\n- [Defeng Sun](https://postdoc-faculty-radar-public.vercel.app/#people/polyu-defeng-sun) · Hong Kong Polytechnic University\n- [Zaiwen Wen](https://postdoc-faculty-radar-public.vercel.app/#people/pku-zaiwen-wen) · Peking University\n- [刘洋 / Liu Yang](https://postdoc-faculty-radar-public.vercel.app/#people/liu-yang-nus) · National University of Singapore\n- [Jan Kronqvist](https://postdoc-faculty-radar-public.vercel.app/#people/se-kth-jan-kronqvist) · KTH Royal Institute of Technology\n- [Anastasiia Koloskova](https://postdoc-faculty-radar-public.vercel.app/#people/ch-uzh-anastasiia-koloskova) · University of Zurich\n- [Tatjana Chavdarova](https://postdoc-faculty-radar-public.vercel.app/#people/at-tuwien-tatjana-chavdarova) · TU Wien\n- [Théo Mary](https://postdoc-faculty-radar-public.vercel.app/#people/fr-sorbonne-theo-mary) · CNRS / Sorbonne Université, LIP6\n- [Massimiliano Fasi](https://postdoc-faculty-radar-public.vercel.app/#people/uk-leeds-massimiliano-fasi) · University of Leeds\n- [Elisa Riccietti](https://postdoc-faculty-radar-public.vercel.app/#people/fr-ens-lyon-elisa-riccietti) · École Normale Supérieure de Lyon / Inria OCKHAM\n- [Raphaël Berthier](https://postdoc-faculty-radar-public.vercel.app/#people/fr-inria-sorbonne-raphael-berthier) · Inria Sorbonne Université\n- [Man-Chung Yue](https://postdoc-faculty-radar-public.vercel.app/#people/polyu-man-chung-yue) · Hong Kong Polytechnic University\n- [Jiaman Wu](https://postdoc-faculty-radar-public.vercel.app/#people/cityu-jiaman-wu) · City University of Hong Kong\n\n## 产业观察\n\n- 重点公司：32\n- 产业人物：50\n- [物流与库存优化岗位入口](https://zhaopin.jd.com/) · 京东 · ?/100\n- [华为 2027 届实习生招聘](https://career.huawei.com/reccampportal/) · 华为 · ?/100\n- [决策 Agent 算法实习生](https://talent.baidu.com/jobs/detail/INTERN/cd423c1c-7a35-4672-b0a7-2857308efe43) · 百度 · ?/100\n- [研究科学家与 Research Fellow](https://careers.a-star.edu.sg/) · A*STAR · ?/100\n- [SCOT 应用科学家 / 数据科学家](https://www.amazon.science/scot) · Amazon SCOT · ?/100\n- [供应链算法与 AI 应用专家](https://career.huawei.com/reccampportal/portal5/social-recruitment-ai.html) · 华为 · ?/100\n- [Seed 研究员与研究工程师](https://seed.bytedance.com/en/career) · 字节跳动 · ?/100\n- [量化研究员博士实习生（亚洲）](https://www.citadel.com/careers/details/quantitative-researcher-phd-intern-asia/) · Citadel · ?/100\n- [AI 编译器研发工程师](https://talent.baidu.com/jobs/list?recruitType=GRADUATE) · 百度 · ?/100\n- [量化研究与交易实习入口](https://optiver.com/working-at-optiver/career-opportunities/) · Optiver · ?/100\n\n## 数据源健康\n\n- 正常来源：4/20\n- 待恢复：Academic Positions · HTTP 403\n- 待恢复：NTU Careers · HTTP 429\n- 待恢复：Huawei Noah's Ark Lab · fetch failed\n\n> 本报告由公开来源自动汇总。岗位、论文、基金和人员状态应回到原始链接复核；软信号不等于公开招聘。\n\n"
     },
     {
       "kind": "quarterly",
@@ -84833,23 +84935,49 @@
   ],
   "updates": {
     "windowDays": 7,
-    "generatedAt": "2026-11-30T09:46:51.476Z",
-    "newCount": 1,
+    "generatedAt": "2026-12-01T17:20:54.140Z",
+    "newCount": 2,
     "updatedCount": 0,
-    "expiredCount": 8,
+    "expiredCount": 7,
     "items": [
       {
         "id": "9e44649b29037bbd",
         "kind": "job",
-        "type": "new",
-        "labelZh": "本周新增",
+        "type": "expired",
+        "labelZh": "已失效/已截止",
         "title": "SSFPOSTDOC26",
         "organization": "MathJobs.org",
         "region": "Global",
         "priority": "B",
         "score": 64,
         "sourceUrl": "https://www.mathjobs.org/jobs?joblst-481-28871=",
-        "changedAt": "2026-11-30T09:46:05.611Z"
+        "changedAt": "2026-12-01T17:20:31.129Z"
+      },
+      {
+        "id": "82a3a6d9e30a674a",
+        "kind": "job",
+        "type": "new",
+        "labelZh": "本周新增",
+        "title": "Research Fellow",
+        "organization": "jobs.ac.uk Mathematics",
+        "region": "United Kingdom",
+        "priority": "C",
+        "score": 50,
+        "sourceUrl": "https://www.jobs.ac.uk/job/DTU471/research-fellow",
+        "changedAt": "2026-12-01T17:20:31.129Z"
+      },
+      {
+        "id": "de5e9e08f4f59a7c",
+        "kind": "job",
+        "type": "new",
+        "labelZh": "本周新增",
+        "title": "Future Leaders Fellowship - UKRI (Round 12)",
+        "organization": "jobs.ac.uk Mathematics",
+        "region": "United Kingdom",
+        "priority": "C",
+        "score": 43,
+        "sourceUrl": "https://www.jobs.ac.uk/job/DTU786/future-leaders-fellowship-ukri-round-12",
+        "changedAt": "2026-12-01T17:20:31.129Z"
       },
       {
         "id": "5df2d0084c158fec",
@@ -84928,32 +85056,6 @@
         "score": 45,
         "sourceUrl": "https://www.gaoxiaojob.com/job/detail/2351662.html",
         "changedAt": "2026-11-25T09:48:15.181Z"
-      },
-      {
-        "id": "cdd39d78c6b49040",
-        "kind": "job",
-        "type": "expired",
-        "labelZh": "已失效/已截止",
-        "title": "博士后-分布式统计学习、联邦学习与分布式优化方向 25-40万/年 博士研究生 若干人 中国科学院数学与系统科学研究院李韬课题组 北京",
-        "organization": "高校人才网",
-        "region": "Mainland China",
-        "priority": "C",
-        "score": 50,
-        "sourceUrl": "https://www.gaoxiaojob.com/job/detail/2345728.html",
-        "changedAt": "2026-11-24T10:53:00.863Z"
-      },
-      {
-        "id": "4d34c1909ba328f0",
-        "kind": "job",
-        "type": "expired",
-        "labelZh": "已失效/已截止",
-        "title": "博士后-智慧能源系统能量管理、能源市场预测与优化调度等 25-40万/年 博士研究生 若干人 中国科学院数学与系统科学研究院李韬课题组 北京",
-        "organization": "高校人才网",
-        "region": "Mainland China",
-        "priority": "C",
-        "score": 50,
-        "sourceUrl": "https://www.gaoxiaojob.com/job/detail/2345729.html",
-        "changedAt": "2026-11-24T10:53:00.863Z"
       }
     ]
   },
@@ -84979,7 +85081,7 @@
         "trust": "official",
         "evergreen": true,
         "fieldRelevantSource": false,
-        "createdAt": "2026-11-30T09:46:05.611Z",
+        "createdAt": "2026-12-01T17:20:31.129Z",
         "id": "1411a9a5c5c5768d",
         "matchScore": 74,
         "priority": "B",
@@ -84992,11 +85094,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Europe · Fellowship · scientific computing / applied mathematics",
-        "updatedAt": "2026-11-30T09:46:05.611Z",
+        "updatedAt": "2026-12-01T17:20:31.129Z",
         "lifecycleStatus": "watchlist",
         "lifecycleLabelZh": "长期关注",
         "firstSeenAt": "2026-07-09T16:37:03.501Z",
-        "lastSeenAt": "2026-11-30T09:46:05.611Z",
+        "lastSeenAt": "2026-12-01T17:20:31.129Z",
         "lastChangedAt": "2026-07-09T16:37:03.501Z",
         "archivedAt": null,
         "stale": false,
@@ -85044,7 +85146,7 @@
         "trust": "official",
         "evergreen": true,
         "fieldRelevantSource": false,
-        "createdAt": "2026-11-30T09:46:05.611Z",
+        "createdAt": "2026-12-01T17:20:31.129Z",
         "id": "576a05e8b695f331",
         "matchScore": 64,
         "priority": "B",
@@ -85054,11 +85156,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Hong Kong · Fellowship",
-        "updatedAt": "2026-11-30T09:46:05.611Z",
+        "updatedAt": "2026-12-01T17:20:31.129Z",
         "lifecycleStatus": "watchlist",
         "lifecycleLabelZh": "长期关注",
         "firstSeenAt": "2026-07-09T16:37:03.501Z",
-        "lastSeenAt": "2026-11-30T09:46:05.611Z",
+        "lastSeenAt": "2026-12-01T17:20:31.129Z",
         "lastChangedAt": "2026-07-09T16:37:03.501Z",
         "archivedAt": null,
         "stale": false,
@@ -85106,7 +85208,7 @@
         "trust": "official",
         "evergreen": true,
         "fieldRelevantSource": false,
-        "createdAt": "2026-11-30T09:46:05.611Z",
+        "createdAt": "2026-12-01T17:20:31.129Z",
         "id": "bbac44b5da0bc36a",
         "matchScore": 64,
         "priority": "B",
@@ -85116,11 +85218,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Singapore · Fellowship",
-        "updatedAt": "2026-11-30T09:46:05.611Z",
+        "updatedAt": "2026-12-01T17:20:31.129Z",
         "lifecycleStatus": "watchlist",
         "lifecycleLabelZh": "长期关注",
         "firstSeenAt": "2026-07-09T16:37:03.501Z",
-        "lastSeenAt": "2026-11-30T09:46:05.611Z",
+        "lastSeenAt": "2026-12-01T17:20:31.129Z",
         "lastChangedAt": "2026-07-09T16:37:03.501Z",
         "archivedAt": null,
         "stale": false,
@@ -85167,7 +85269,7 @@
         "trust": "official",
         "evergreen": true,
         "fieldRelevantSource": false,
-        "createdAt": "2026-11-30T09:46:05.611Z",
+        "createdAt": "2026-12-01T17:20:31.129Z",
         "id": "e1e5047f5f87635e",
         "matchScore": 59,
         "priority": "C",
@@ -85177,11 +85279,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Europe · Fellowship",
-        "updatedAt": "2026-11-30T09:46:05.611Z",
+        "updatedAt": "2026-12-01T17:20:31.129Z",
         "lifecycleStatus": "watchlist",
         "lifecycleLabelZh": "长期关注",
         "firstSeenAt": "2026-07-09T16:37:03.501Z",
-        "lastSeenAt": "2026-11-30T09:46:05.611Z",
+        "lastSeenAt": "2026-12-01T17:20:31.129Z",
         "lastChangedAt": "2026-07-09T16:37:03.501Z",
         "archivedAt": null,
         "stale": false,
@@ -85236,7 +85338,7 @@
         "fieldRelevantSource": true,
         "status": "active",
         "trust": "official",
-        "fetchedAt": "2026-11-30T09:46:05.611Z",
+        "fetchedAt": "2026-12-01T17:20:31.129Z",
         "id": "590db377b3a38b8f",
         "matchScore": 55,
         "priority": "C",
@@ -85246,11 +85348,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Hong Kong · Fellowship",
-        "updatedAt": "2026-11-30T09:46:05.611Z",
+        "updatedAt": "2026-12-01T17:20:31.129Z",
         "lifecycleStatus": "active",
         "lifecycleLabelZh": "当前有效",
         "firstSeenAt": "2026-11-17T09:10:02.476Z",
-        "lastSeenAt": "2026-11-30T09:46:05.611Z",
+        "lastSeenAt": "2026-12-01T17:20:31.129Z",
         "lastChangedAt": "2026-11-17T09:10:02.476Z",
         "changeType": null,
         "archivedAt": null,
@@ -85303,7 +85405,7 @@
         "fieldRelevantSource": true,
         "status": "active",
         "trust": "official",
-        "fetchedAt": "2026-11-30T09:46:05.611Z",
+        "fetchedAt": "2026-12-01T17:20:31.129Z",
         "id": "90495fdf51b8a39a",
         "matchScore": 55,
         "priority": "C",
@@ -85313,11 +85415,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Hong Kong · Fellowship",
-        "updatedAt": "2026-11-30T09:46:05.611Z",
+        "updatedAt": "2026-12-01T17:20:31.129Z",
         "lifecycleStatus": "active",
         "lifecycleLabelZh": "当前有效",
         "firstSeenAt": "2026-11-17T09:10:02.476Z",
-        "lastSeenAt": "2026-11-30T09:46:05.611Z",
+        "lastSeenAt": "2026-12-01T17:20:31.129Z",
         "lastChangedAt": "2026-11-17T09:10:02.476Z",
         "changeType": null,
         "archivedAt": null,
@@ -85350,78 +85452,55 @@
           "depth": "basic"
         },
         "freshness": null
-      }
-    ],
-    "deadlines": [
+      },
       {
-        "title": "SSFPOSTDOC26",
-        "institution": "MathJobs.org",
+        "title": "Future Leaders Fellowship - UKRI (Round 12)",
+        "institution": "jobs.ac.uk Mathematics",
         "department": "",
-        "region": "Global",
-        "country": "Global",
-        "roleType": "postdoc",
+        "region": "United Kingdom",
+        "country": "United Kingdom",
+        "roleType": "fellowship",
         "track": "academia",
-        "sourceName": "MathJobs.org",
-        "sourceId": "mathjobs",
-        "sourceUrl": "https://www.mathjobs.org/jobs?joblst-481-28871=",
-        "originalSourceUrl": "https://www.mathjobs.org/jobs",
-        "description": "SSFPOSTDOC26 University of Notre Dame, Applied and Computational Math and Statistics [SSFPOSTDOC26] SOCIETY OF SCIENCE FELLOWS (deadline 2026/11/30 11:59PM) [TTT26] Instructor/Assistant/Associate/Full Professor in Applied and Computational Mathematics and Statistics - Multiple Positions (deadline 2026/11/30 11:59PM) https://www.mathjobs.org/jobs?joblst-481-28871=",
-        "keywords": [
-          "computational mathematics"
-        ],
-        "deadline": "2026-11-30",
+        "sourceName": "jobs.ac.uk Mathematics",
+        "sourceId": "jobs-ac-uk",
+        "sourceUrl": "https://www.jobs.ac.uk/job/DTU786/future-leaders-fellowship-ukri-round-12",
+        "originalSourceUrl": "https://www.jobs.ac.uk/search/mathematics-and-statistics",
+        "description": "Future Leaders Fellowship - UKRI (Round 12) Future Leaders Fellowship - UKRI (Round 12) Swansea University Location: Swansea Salary: Not Specified Date Placed: 01 Dec https://www.jobs.ac.uk/job/DTU786/future-leaders-fellowship-ukri-round-12",
+        "keywords": [],
+        "deadline": null,
         "fieldRelevantSource": true,
         "status": "active",
         "trust": "academic_board",
-        "fetchedAt": "2026-11-30T09:46:05.611Z",
-        "id": "9e44649b29037bbd",
-        "matchScore": 64,
-        "priority": "B",
-        "matchedKeywords": [
-          "computational mathematics",
-          "statistics"
-        ],
+        "fetchedAt": "2026-12-01T17:20:31.129Z",
+        "id": "de5e9e08f4f59a7c",
+        "matchScore": 43,
+        "priority": "C",
+        "matchedKeywords": [],
         "negativeKeywords": [],
-        "relevance": "core",
-        "roleLabelZh": "博后",
+        "relevance": "field_source",
+        "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "权威平台",
-        "simpleReason": "Global · 博后 · computational mathematics / statistics",
-        "updatedAt": "2026-11-30T09:46:05.611Z",
+        "simpleReason": "United Kingdom · Fellowship",
+        "updatedAt": "2026-12-01T17:20:31.129Z",
         "lifecycleStatus": "active",
         "lifecycleLabelZh": "当前有效",
-        "firstSeenAt": "2026-11-30T09:46:05.611Z",
-        "lastSeenAt": "2026-11-30T09:46:05.611Z",
-        "lastChangedAt": "2026-11-30T09:46:05.611Z",
+        "firstSeenAt": "2026-12-01T17:20:31.129Z",
+        "lastSeenAt": "2026-12-01T17:20:31.129Z",
+        "lastChangedAt": "2026-12-01T17:20:31.129Z",
         "changeType": "new",
         "archivedAt": null,
         "stale": false,
         "ai": {
-          "status": "deepseek",
-          "generatedAt": "2026-11-30T09:46:23.489Z",
-          "jobFingerprint": "B|64|Global · 博后 · computational mathematics / statistics|core|computational mathematics|statistics",
+          "status": "rule_fallback",
           "notice": "AI 辅助生成，需核验",
-          "summaryZh": "圣母大学应用与计算数学及统计系通过 MathJobs.org 发布的 Society of Science Fellows 博士后岗位（编号 SSFPOSTDOC26），截止日期为 2026-11-30。公开信息仅包含岗位名称、所属机构、学科方向与截止日期，未提供薪酬、任期、教学负担、申请材料清单等细节。",
-          "tagsZh": [
-            "博士后",
-            "应用与计算数学",
-            "统计学",
-            "圣母大学",
-            "MathJobs.org",
-            "Society of Science Fellows"
-          ],
+          "summaryZh": "United Kingdom · Fellowship",
+          "tagsZh": [],
           "positiveZh": [
-            "依托圣母大学应用与计算数学及统计系，学科方向与计算数学、统计学关键词匹配",
-            "Society of Science Fellows 属于有明确命名的博士后项目，通常具备一定的机构资源支持",
-            "截止日期较晚（2026-11-30），准备时间相对充裕"
+            "United Kingdom · Fellowship"
           ],
-          "negativeZh": [
-            "公开信息缺少薪酬、任期长度、教学与科研职责比例等关键条款",
-            "未列出申请材料清单、推荐信要求与遴选流程",
-            "岗位描述中同时混入其他教职招聘条目，信息颗粒度较低"
-          ],
-          "riskZh": "尚未完成 DeepSeek 深度分析；申请前需要核验官方原文、截止日期和材料要求。",
-          "nextStepZh": "优先打开官方链接，确认 host、申请材料和时间线。",
-          "depth": "basic"
+          "negativeZh": [],
+          "riskZh": "需打开官方原始链接核验岗位细节。",
+          "nextStepZh": "收藏后检查截止日期、host 要求和申请材料。"
         },
         "freshness": {
           "type": "new",
@@ -85430,6 +85509,7 @@
         }
       }
     ],
+    "deadlines": [],
     "privateActions": []
   }
 }

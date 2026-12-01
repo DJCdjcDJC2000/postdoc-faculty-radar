@@ -1,8 +1,8 @@
-# 职业雷达月报 · 2026-11-01
+# 职业雷达月报 · 2026-12-01
 
 ## 核心变化
 
-- 当前机会：14（+5）
+- 当前机会：11（+2）
 - A/B 高匹配机会：4（+1）
 - 学术人物档案：132（0）
 - 完整公开档案：125（-4）
@@ -55,9 +55,9 @@
 
 ## 数据源健康
 
-- 正常来源：5/20
+- 正常来源：4/20
 - 待恢复：Academic Positions · HTTP 403
-- 待恢复：CUHK Mathematics Career Opportunities · fetch failed
+- 待恢复：NTU Careers · HTTP 429
 - 待恢复：Huawei Noah's Ark Lab · fetch failed
 
 > 本报告由公开来源自动汇总。岗位、论文、基金和人员状态应回到原始链接复核；软信号不等于公开招聘。
