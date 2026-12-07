@@ -22885,7 +22885,7 @@
         "crossSourceCounts": {
           "orcidRecordCount": 98,
           "crossrefOrcidWorksCount": 26,
-          "checkedAt": "2026-11-30T09:46:03.540Z"
+          "checkedAt": "2026-12-07T09:43:42.612Z"
         },
         "updatedAt": "2026-07-10T08:29:24.830Z",
         "topVenueCountsLowerBound": [
@@ -23337,7 +23337,7 @@
         {
           "type": "orcid_record",
           "url": "https://orcid.org/0000-0003-0481-272X",
-          "checkedAt": "2026-11-30T09:46:03.540Z",
+          "checkedAt": "2026-12-07T09:43:42.612Z",
           "confidence": "A",
           "supportsClaims": [
             "bibliographic_identity",
@@ -24727,7 +24727,7 @@
         "crossSourceCounts": {
           "orcidRecordCount": 496,
           "crossrefOrcidWorksCount": 163,
-          "checkedAt": "2026-11-30T09:46:04.348Z"
+          "checkedAt": "2026-12-07T09:43:45.411Z"
         },
         "updatedAt": "2026-07-10T08:29:30.945Z",
         "topVenueCountsLowerBound": [
@@ -25144,7 +25144,7 @@
         {
           "type": "orcid_record",
           "url": "https://orcid.org/0000-0001-6833-5227",
-          "checkedAt": "2026-11-30T09:46:04.348Z",
+          "checkedAt": "2026-12-07T09:43:45.411Z",
           "confidence": "A",
           "supportsClaims": [
             "bibliographic_identity",
@@ -26458,7 +26458,7 @@
         "crossSourceCounts": {
           "orcidRecordCount": 78,
           "crossrefOrcidWorksCount": 33,
-          "checkedAt": "2026-11-30T09:46:05.376Z"
+          "checkedAt": "2026-12-07T09:43:47.265Z"
         },
         "updatedAt": "2026-07-10T08:29:33.059Z",
         "topVenueCountsLowerBound": [
@@ -26900,7 +26900,7 @@
         {
           "type": "orcid_record",
           "url": "https://orcid.org/0000-0001-9798-2482",
-          "checkedAt": "2026-11-30T09:46:05.376Z",
+          "checkedAt": "2026-12-07T09:43:47.265Z",
           "confidence": "A",
           "supportsClaims": [
             "bibliographic_identity",
@@ -30405,21 +30405,30 @@
           "scientific computing",
           "computational mathematics"
         ],
-        "summaryZh": "SIAM Fellow、Feng Kang Prize、国家杰青、国家自然科学二等奖",
+        "summaryZh": "围绕数值偏微分方程与科学计算建立研究主线，涵盖谱方法、奇异摄动、守恒律高精度离散、自适应与移动网格、积分方程谱配置方法，并延伸至相场模型、参数不确定性量化与长时间稳定计算。",
         "recentEvolution": [
           "早期围绕谱方法、奇异摄动和守恒律高精度离散建立数值分析主线；随后发展自适应网格、移动网格和积分方程谱配置方法；近年进一步面向相场模型、参数不确定性量化和长时间稳定计算。"
         ],
         "methods": [
           "spectral methods",
-          "numerical analysis and scientific computing"
+          "adaptive mesh methods",
+          "moving mesh methods",
+          "spectral collocation for integral equations",
+          "adaptive time-stepping",
+          "numerical analysis"
         ],
         "applications": [
-          "physical simulation and scientific computing"
+          "physical simulation and scientific computing",
+          "phase-field long-time simulation",
+          "parametric uncertainty quantification",
+          "hyperbolic conservation laws",
+          "epitaxial growth models",
+          "elliptic optimal control problems"
         ],
         "featureProvenance": {
           "summary": "public_source_or_verified_summary",
-          "methods": "derived_from_public_research_fields",
-          "applications": "derived_from_public_research_fields"
+          "methods": "public_source_or_verified_supplement",
+          "applications": "public_source_or_verified_supplement"
         }
       },
       "publicationMetrics": {
@@ -30667,13 +30676,17 @@
         "people": []
       },
       "publicAnalysis": {
-        "careerPatternZh": "公开经历尚不足以形成可靠的职业路径归纳。",
+        "careerPatternZh": "公开信息显示其现任南方科技大学讲席教授；输入未提供具体教育经历、博士后经历及任职变动时间线。",
         "caveatsZh": [
-          "公开经历尚不足以形成可靠的职业路径归纳。",
-          "研究方法由公开研究标签与摘要归纳，不等同于作者自述的方法清单。"
+          "publicationMetrics 中 worksCount=13 仅为南科大院系页列出的代表性正式论文，非完整生涯目录，最近一篇为 2015 年，总论文数应显著高于此下界。",
+          "topVenueCountsLowerBound 仅按已核验代表作中可识别的核心 venue 统计，为保守下限，不等同于完整履历总数。",
+          "timeline 为空，输入未提供教育、博后与任职变化的具体时间与机构信息。",
+          "recruitmentSignals 为 no_public_signal，输入无公开招聘证据，不能据此推断招聘状态。",
+          "研究标签、方法与应用的归类来自公开研究领域与代表作，未逐篇核验全部论文。"
         ],
-        "notice": "公开事实归纳，需回到证据台账核验",
-        "source": "deterministic_public_fact_summary"
+        "notice": "AI 辅助归纳，需回到公开证据核验",
+        "source": "deepseek_public_fact_summary",
+        "generatedAt": "2026-12-07T09:44:43.204Z"
       },
       "uncertainties": [],
       "quality": {
@@ -31116,7 +31129,7 @@
           "numerical analysis",
           "applied mathematics"
         ],
-        "summaryZh": "NUS 数学系 Presidential Young Professor，研究 Scientific Machine Learning、PDE、optimal transport 和生成模型。",
+        "summaryZh": "刘洋现任新加坡国立大学数学系助理教授、校长青年教授，研究主线为科学机器学习，涵盖偏微分方程、最优传输与生成模型；近期形成 In-Context Operator Networks 主线，并扩展到多物理预测、科学基础模型、具身 AI 与自动算法发现。",
         "recentEvolution": [
           "Brown 博士阶段从物理信息生成模型、随机微分方程和函数先验学习起步；UCLA 阶段转向粒子输运和生成建模；加入 NUS 后形成 In-Context Operator Networks 主线，并进一步扩展到多物理预测、科学基础模型、具身 AI 和自动算法发现。"
         ],
@@ -31418,10 +31431,13 @@
         ]
       },
       "publicAnalysis": {
-        "careerPatternZh": "公开教育与任职路径包括：2021 · Brown University；2022-2024 · Assistant Adjunct Professor · University of California, Los Angeles；Assistant Professor / Presidential Young Professor, Department of Mathematics · National University of Singapore；2021 · Ph.D. in Applied Mathematics · Brown University；2021-2022 · Autonomous Driving Engineer · WeRide.ai；2024 · Assistant Professor / NUS Presidential Young Professor · National University of Singapore。",
-        "caveatsZh": [],
-        "notice": "公开事实归纳，需回到证据台账核验",
-        "source": "deterministic_public_fact_summary"
+        "careerPatternZh": "2021 年获布朗大学应用数学博士学位，导师 George Em Karniadakis；2021-2022 年在 WeRide.ai 任自动驾驶工程师；2022-2024 年在加州大学洛杉矶分校任 Assistant Adjunct Professor，合作导师 Stanley Osher；2024 年起任新加坡国立大学数学系助理教授、NUS Presidential Young Professor。",
+        "caveatsZh": [
+          "论文计数与招聘状态需以原始来源为准。"
+        ],
+        "notice": "AI 辅助归纳，需回到公开证据核验",
+        "source": "deepseek_public_fact_summary",
+        "generatedAt": "2026-12-07T09:44:43.204Z"
       },
       "uncertainties": [],
       "quality": {
@@ -31452,20 +31468,27 @@
           "semidefinite programming",
           "data-driven optimization"
         ],
-        "summaryZh": "MIT Sloan 青年教授，研究大规模优化、一阶方法、数学规划软件和数据驱动资源分配。",
+        "summaryZh": "研究主线为大规模优化与一阶方法，涵盖线性规划、半定规划、相对光滑优化、数据驱动优化与数学规划软件；近期从理论复杂度扩展到 GPU 求解器、最小最大优化和数据驱动资源配置。",
         "recentEvolution": [
           "MIT 博士阶段研究相对光滑优化、Frank-Wolfe 和一阶复杂度；Chicago Booth 与 Google Research 阶段把 PDHG、在线资源分配和广告竞价用于大规模工业问题；回到 MIT 后发展 GPU 线性与二次规划求解器、最小最大优化和数据驱动资源配置。"
         ],
         "methods": [
           "first-order methods",
           "conic and semidefinite optimization",
-          "mathematical optimization"
+          "mathematical optimization",
+          "primal-dual hybrid gradient",
+          "restarted first-order methods"
         ],
-        "applications": [],
+        "applications": [
+          "large-scale linear programming",
+          "convex quadratic programming",
+          "GPU optimization solvers",
+          "data-driven resource allocation"
+        ],
         "featureProvenance": {
           "summary": "public_source_or_verified_summary",
-          "methods": "derived_from_public_research_fields",
-          "applications": "not_publicly_specified"
+          "methods": "public_source_or_verified_supplement",
+          "applications": "public_source_or_verified_supplement"
         }
       },
       "publicationMetrics": {
@@ -31700,12 +31723,18 @@
         ]
       },
       "publicAnalysis": {
-        "careerPatternZh": "公开教育与任职路径包括：2019 · Massachusetts Institute of Technology；before MIT · Assistant Professor · University of Chicago Booth School of Business；Faculty Researcher, large-scale optimization · Google Research；Cecil and Ida Green Career Development Assistant Professor / Assistant Professor of Operations Research and Statistics · MIT Sloan School of Management。",
+        "careerPatternZh": "MIT 博士（2019）；此后在 University of Chicago Booth School of Business 任 Assistant Professor，并在 Google Research 任 Faculty Researcher；现为 MIT Sloan School of Management 的 Cecil and Ida Green Career Development Assistant Professor / Assistant Professor of Operations Research and Statistics。",
         "caveatsZh": [
-          "研究方法由公开研究标签与摘要归纳，不等同于作者自述的方法清单。"
+          "论文计数 33 篇来自 MIT 官方个人论文页 Articles 栏目逐条统计，Working Papers 未混入。",
+          "topVenueCountsLowerBound 仅基于已核验代表作中可识别的核心 venue，是保守下限，不等同于完整履历总数。",
+          "applications 字段在来源中标注为 not_publicly_specified，本输出中的应用方向仅取自公开研究标签与代表作标题。",
+          "timeline 中 University of Chicago Booth School of Business 条目标注为 postdoc 类型但角色为 Assistant Professor，类型与角色存在不一致。",
+          "Google Research 任职年份未公开。",
+          "recruitmentSignals 为 no_public_signal，无公开招聘证据。"
         ],
-        "notice": "公开事实归纳，需回到证据台账核验",
-        "source": "deterministic_public_fact_summary"
+        "notice": "AI 辅助归纳，需回到公开证据核验",
+        "source": "deepseek_public_fact_summary",
+        "generatedAt": "2026-12-07T09:44:43.204Z"
       },
       "uncertainties": [],
       "quality": {
@@ -32275,8 +32304,8 @@
         ],
         "featureProvenance": {
           "summary": "public_source_or_verified_summary",
-          "methods": "derived_from_public_research_fields",
-          "applications": "derived_from_public_research_fields"
+          "methods": "public_source_or_verified_supplement",
+          "applications": "public_source_or_verified_supplement"
         }
       },
       "publicationMetrics": {
@@ -32518,12 +32547,13 @@
         ]
       },
       "publicAnalysis": {
-        "careerPatternZh": "公开教育与任职路径包括：2012 · Stanford University；2012-2013 · Postdoctoral Associate · Massachusetts Institute of Technology；2013-2015 · Assistant Professor · Columbia University；Professor of Operations Research and Statistics · MIT Sloan School of Management。",
+        "careerPatternZh": "Stanford 博士（2012）；2012-2013 在 MIT 任博士后；2013-2015 在 Columbia 任助理教授；现任 MIT Sloan 运筹学与统计学教授。",
         "caveatsZh": [
-          "研究方法由公开研究标签与摘要归纳，不等同于作者自述的方法清单。"
+          "论文计数与招聘状态需以原始来源为准。"
         ],
-        "notice": "公开事实归纳，需回到证据台账核验",
-        "source": "deterministic_public_fact_summary"
+        "notice": "AI 辅助归纳，需回到公开证据核验",
+        "source": "deepseek_public_fact_summary",
+        "generatedAt": "2026-12-07T09:44:43.204Z"
       },
       "uncertainties": [],
       "quality": {
@@ -33632,7 +33662,7 @@
           "machine learning optimization",
           "convex analysis"
         ],
-        "summaryZh": "Wharton 统计与数据科学副教授，研究非光滑优化、随机方法、机器学习和 AI for math。",
+        "summaryZh": "Damek Davis 的研究主线为非光滑优化、随机优化、弱凸优化、机器学习优化与凸分析，近期涉及自适应谱梯度、过参数化 SGD、核方法及 AI for Mathematics。",
         "recentEvolution": [
           "博士阶段从算子分裂、ADMM 与一阶凸优化起步；独立研究后建立弱凸和 tame 非光滑随机优化、严格鞍点与活跃流形主线；近期转向自适应谱梯度、过参数化 SGD、核方法及 AI for Mathematics。"
         ],
@@ -33646,8 +33676,8 @@
         ],
         "featureProvenance": {
           "summary": "public_source_or_verified_summary",
-          "methods": "derived_from_public_research_fields",
-          "applications": "derived_from_public_research_fields"
+          "methods": "public_source_or_verified_supplement",
+          "applications": "public_source_or_verified_supplement"
         }
       },
       "publicationMetrics": {
@@ -33879,12 +33909,16 @@
         ]
       },
       "publicAnalysis": {
-        "careerPatternZh": "公开教育与任职路径包括：University of California, Los Angeles；Postdoctoral Fellow · NSF Postdoctoral Fellow；previous · Associate Professor · Cornell University ORIE；Associate Professor, Department of Statistics and Data Science · University of Pennsylvania, Wharton。",
+        "careerPatternZh": "博士就读于 University of California, Los Angeles，导师为 Wotao Yin / Stefano Soatto；曾任 NSF Postdoctoral Fellow；曾在 Cornell University ORIE 任职；现任 University of Pennsylvania, Wharton 统计与数据科学系副教授。",
         "caveatsZh": [
-          "研究方法由公开研究标签与摘要归纳，不等同于作者自述的方法清单。"
+          "publicationMetrics 的 worksCount=5 为本次逐条核验的正式论文下界，作者主页 Journal papers 栏目远多于 5 篇，不代表生涯总数。",
+          "topVenueCountsLowerBound 仅按已核验代表作中可识别的核心 venue 统计，是保守下限。",
+          "timeline 中部分条目年份为空，Cornell University ORIE 条目的 role 字段为 Associate Professor，与 postdoc 类型不一致，身份信息存在不确定性。",
+          "recruitmentSignals 为 no_public_signal，confidence 为 C，无公开招聘证据。"
         ],
-        "notice": "公开事实归纳，需回到证据台账核验",
-        "source": "deterministic_public_fact_summary"
+        "notice": "AI 辅助归纳，需回到公开证据核验",
+        "source": "deepseek_public_fact_summary",
+        "generatedAt": "2026-12-07T09:44:43.204Z"
       },
       "uncertainties": [],
       "quality": {
@@ -34563,21 +34597,23 @@
           "statistics",
           "nonconvex optimization"
         ],
-        "summaryZh": "ENS博士、Berkeley博后、NeurIPS Outstanding Paper；已形成独立ML优化研究主线。",
+        "summaryZh": "围绕机器学习优化与统计学习理论展开，主线包括随机优化、非凸优化、鲁棒学习与学习理论；近期从经典随机梯度与最小二乘理论延伸到长上下文、下一词预测和上下文学习的理论基础。",
         "recentEvolution": [
           "博士阶段研究最小二乘、平均与加速随机梯度方法；Berkeley 博后阶段延伸到采样复杂度和统计学习；在 EPFL 建组后发展鲁棒深度学习、权重衰减与训练动力学，近期重点转向长上下文、下一词预测和上下文学习的理论基础。"
         ],
         "methods": [
           "stochastic optimization and uncertainty methods",
-          "mathematical optimization"
+          "mathematical optimization",
+          "learning-theoretic analysis"
         ],
         "applications": [
-          "machine learning and data science"
+          "machine learning and data science",
+          "theoretical foundations of large language models"
         ],
         "featureProvenance": {
           "summary": "public_source_or_verified_summary",
-          "methods": "derived_from_public_research_fields",
-          "applications": "derived_from_public_research_fields"
+          "methods": "public_source_or_verified_supplement",
+          "applications": "public_source_or_verified_supplement"
         }
       },
       "publicationMetrics": {
@@ -34830,12 +34866,13 @@
         ]
       },
       "publicAnalysis": {
-        "careerPatternZh": "公开教育与任职路径包括：Tenure-track Assistant Professor · EPFL。",
+        "careerPatternZh": "公开信息显示其教育经历为 ENS 博士，随后在 Berkeley 从事博士后研究，目前在 EPFL 任 Tenure-track Assistant Professor；时间线仅列出当前 EPFL 任职。",
         "caveatsZh": [
-          "研究方法由公开研究标签与摘要归纳，不等同于作者自述的方法清单。"
+          "论文计数与招聘状态需以原始来源为准。"
         ],
-        "notice": "公开事实归纳，需回到证据台账核验",
-        "source": "deterministic_public_fact_summary"
+        "notice": "AI 辅助归纳，需回到公开证据核验",
+        "source": "deepseek_public_fact_summary",
+        "generatedAt": "2026-12-07T09:44:43.204Z"
       },
       "uncertainties": [],
       "quality": {

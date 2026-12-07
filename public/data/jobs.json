@@ -23,7 +23,7 @@
     "trust": "lead",
     "evergreen": true,
     "fieldRelevantSource": false,
-    "createdAt": "2026-12-06T08:49:51.466Z",
+    "createdAt": "2026-12-07T09:43:47.562Z",
     "id": "c4f0adb87a8dfd89",
     "matchScore": 100,
     "priority": "A",
@@ -44,11 +44,11 @@
     "roleLabelZh": "博后",
     "sourceTrustLabelZh": "线索待核验",
     "simpleReason": "Global · 博后 · complementarity / stochastic complementarity",
-    "updatedAt": "2026-12-06T08:49:51.466Z",
+    "updatedAt": "2026-12-07T09:43:47.562Z",
     "lifecycleStatus": "watchlist",
     "lifecycleLabelZh": "长期关注",
     "firstSeenAt": "2026-07-09T16:37:03.501Z",
-    "lastSeenAt": "2026-12-06T08:49:51.466Z",
+    "lastSeenAt": "2026-12-07T09:43:47.562Z",
     "lastChangedAt": "2026-07-09T16:37:03.501Z",
     "archivedAt": null,
     "stale": false,
@@ -125,20 +125,32 @@
     "archivedAt": "2026-12-06T08:49:51.466Z",
     "stale": false,
     "ai": {
-      "status": "rule_fallback",
+      "status": "deepseek",
+      "generatedAt": "2026-12-07T09:44:26.066Z",
+      "jobFingerprint": "A|88|Global · 博后 · scientific computing / numerical analysis|core|scientific computing|numerical analysis|mathematical optimization|PDE",
       "notice": "AI 辅助生成，需核验",
-      "summaryZh": "Global · 博后 · scientific computing / numerical analysis",
+      "summaryZh": "MathJobs.org 发布的数学博士后岗位（MATHPOSTDOC），招聘单位为 Universidad de Los Andes 数学系，工作地点标注为 Global，截止日期 2026-12-05。同一招聘页面还列出微分几何/分析/PDE 方向助理教授岗和数学优化/数值分析/科学计算方向助理教授岗，但博士后岗位本身的具体研究方向、薪酬和任期在给定信息中未说明。",
       "tagsZh": [
-        "scientific computing",
-        "numerical analysis",
-        "mathematical optimization"
+        "数学博士后",
+        "数值分析",
+        "科学计算",
+        "数学优化",
+        "PDE",
+        "高校科研岗"
       ],
       "positiveZh": [
-        "Global · 博后 · scientific computing / numerical analysis"
+        "岗位来自 MathJobs.org 这一数学领域常用招聘平台，信息可追溯",
+        "同页面同时发布多个相关方向岗位，说明该系在分析、PDE、优化与科学计算方向有招聘需求",
+        "截止日期明确（2026-12-05），便于规划申请时间"
       ],
-      "negativeZh": [],
-      "riskZh": "需打开官方原始链接核验岗位细节。",
-      "nextStepZh": "收藏后检查截止日期、host 要求和申请材料。"
+      "negativeZh": [
+        "岗位描述仅含标题和链接，缺少研究方向、薪酬、任期、教学负担等关键细节",
+        "工作地点仅标注 Global，未明确具体国家或城市",
+        "未说明申请材料清单和推荐信要求"
+      ],
+      "riskZh": "尚未完成 DeepSeek 深度分析；申请前需要核验官方原文、截止日期和材料要求。",
+      "nextStepZh": "优先打开官方链接，确认 host、申请材料和时间线。",
+      "depth": "basic"
     },
     "freshness": {
       "type": "expired",
@@ -166,7 +178,7 @@
     "trust": "official",
     "evergreen": true,
     "fieldRelevantSource": false,
-    "createdAt": "2026-12-06T08:49:51.466Z",
+    "createdAt": "2026-12-07T09:43:47.562Z",
     "id": "1411a9a5c5c5768d",
     "matchScore": 74,
     "priority": "B",
@@ -179,11 +191,11 @@
     "roleLabelZh": "Fellowship",
     "sourceTrustLabelZh": "官方源",
     "simpleReason": "Europe · Fellowship · scientific computing / applied mathematics",
-    "updatedAt": "2026-12-06T08:49:51.466Z",
+    "updatedAt": "2026-12-07T09:43:47.562Z",
     "lifecycleStatus": "watchlist",
     "lifecycleLabelZh": "长期关注",
     "firstSeenAt": "2026-07-09T16:37:03.501Z",
-    "lastSeenAt": "2026-12-06T08:49:51.466Z",
+    "lastSeenAt": "2026-12-07T09:43:47.562Z",
     "lastChangedAt": "2026-07-09T16:37:03.501Z",
     "archivedAt": null,
     "stale": false,
@@ -405,7 +417,7 @@
     "lastChangedAt": "2026-11-02T07:36:02.970Z",
     "changeType": null,
     "archivedAt": "2026-11-02T07:36:02.970Z",
-    "stale": false,
+    "stale": true,
     "ai": {
       "status": "deepseek",
       "generatedAt": "2026-11-02T07:36:25.608Z",
@@ -610,7 +622,7 @@
     "fieldRelevantSource": true,
     "status": "active",
     "trust": "official",
-    "fetchedAt": "2026-12-06T08:49:51.466Z",
+    "fetchedAt": "2026-12-07T09:43:47.562Z",
     "id": "e8c1c3510e8bd648",
     "matchScore": 65,
     "priority": "B",
@@ -622,11 +634,11 @@
     "roleLabelZh": "博后",
     "sourceTrustLabelZh": "官方源",
     "simpleReason": "Hong Kong · 博后 · PDE",
-    "updatedAt": "2026-12-06T08:49:51.466Z",
+    "updatedAt": "2026-12-07T09:43:47.562Z",
     "lifecycleStatus": "active",
     "lifecycleLabelZh": "当前有效",
     "firstSeenAt": "2026-11-17T09:10:02.476Z",
-    "lastSeenAt": "2026-12-06T08:49:51.466Z",
+    "lastSeenAt": "2026-12-07T09:43:47.562Z",
     "lastChangedAt": "2026-11-17T09:10:02.476Z",
     "changeType": null,
     "archivedAt": null,
@@ -837,7 +849,7 @@
     "trust": "official",
     "evergreen": true,
     "fieldRelevantSource": false,
-    "createdAt": "2026-12-06T08:49:51.466Z",
+    "createdAt": "2026-12-07T09:43:47.562Z",
     "id": "576a05e8b695f331",
     "matchScore": 64,
     "priority": "B",
@@ -847,11 +859,11 @@
     "roleLabelZh": "Fellowship",
     "sourceTrustLabelZh": "官方源",
     "simpleReason": "Hong Kong · Fellowship",
-    "updatedAt": "2026-12-06T08:49:51.466Z",
+    "updatedAt": "2026-12-07T09:43:47.562Z",
     "lifecycleStatus": "watchlist",
     "lifecycleLabelZh": "长期关注",
     "firstSeenAt": "2026-07-09T16:37:03.501Z",
-    "lastSeenAt": "2026-12-06T08:49:51.466Z",
+    "lastSeenAt": "2026-12-07T09:43:47.562Z",
     "lastChangedAt": "2026-07-09T16:37:03.501Z",
     "archivedAt": null,
     "stale": false,
@@ -899,7 +911,7 @@
     "trust": "official",
     "evergreen": true,
     "fieldRelevantSource": false,
-    "createdAt": "2026-12-06T08:49:51.466Z",
+    "createdAt": "2026-12-07T09:43:47.562Z",
     "id": "bbac44b5da0bc36a",
     "matchScore": 64,
     "priority": "B",
@@ -909,11 +921,11 @@
     "roleLabelZh": "Fellowship",
     "sourceTrustLabelZh": "官方源",
     "simpleReason": "Singapore · Fellowship",
-    "updatedAt": "2026-12-06T08:49:51.466Z",
+    "updatedAt": "2026-12-07T09:43:47.562Z",
     "lifecycleStatus": "watchlist",
     "lifecycleLabelZh": "长期关注",
     "firstSeenAt": "2026-07-09T16:37:03.501Z",
-    "lastSeenAt": "2026-12-06T08:49:51.466Z",
+    "lastSeenAt": "2026-12-07T09:43:47.562Z",
     "lastChangedAt": "2026-07-09T16:37:03.501Z",
     "archivedAt": null,
     "stale": false,
@@ -1182,7 +1194,7 @@
     "trust": "official",
     "evergreen": true,
     "fieldRelevantSource": false,
-    "createdAt": "2026-12-06T08:49:51.466Z",
+    "createdAt": "2026-12-07T09:43:47.562Z",
     "id": "e1e5047f5f87635e",
     "matchScore": 59,
     "priority": "C",
@@ -1192,11 +1204,11 @@
     "roleLabelZh": "Fellowship",
     "sourceTrustLabelZh": "官方源",
     "simpleReason": "Europe · Fellowship",
-    "updatedAt": "2026-12-06T08:49:51.466Z",
+    "updatedAt": "2026-12-07T09:43:47.562Z",
     "lifecycleStatus": "watchlist",
     "lifecycleLabelZh": "长期关注",
     "firstSeenAt": "2026-07-09T16:37:03.501Z",
-    "lastSeenAt": "2026-12-06T08:49:51.466Z",
+    "lastSeenAt": "2026-12-07T09:43:47.562Z",
     "lastChangedAt": "2026-07-09T16:37:03.501Z",
     "archivedAt": null,
     "stale": false,
@@ -1342,7 +1354,7 @@
     "lastChangedAt": "2026-11-27T09:38:34.858Z",
     "changeType": null,
     "archivedAt": "2026-11-27T09:38:34.858Z",
-    "stale": false,
+    "stale": true,
     "ai": {
       "status": "deepseek",
       "generatedAt": "2026-11-30T09:46:23.489Z",
@@ -1397,7 +1409,7 @@
     "fieldRelevantSource": true,
     "status": "active",
     "trust": "official",
-    "fetchedAt": "2026-12-06T08:49:51.466Z",
+    "fetchedAt": "2026-12-07T09:43:47.562Z",
     "id": "590db377b3a38b8f",
     "matchScore": 55,
     "priority": "C",
@@ -1407,11 +1419,11 @@
     "roleLabelZh": "Fellowship",
     "sourceTrustLabelZh": "官方源",
     "simpleReason": "Hong Kong · Fellowship",
-    "updatedAt": "2026-12-06T08:49:51.466Z",
+    "updatedAt": "2026-12-07T09:43:47.562Z",
     "lifecycleStatus": "active",
     "lifecycleLabelZh": "当前有效",
     "firstSeenAt": "2026-11-17T09:10:02.476Z",
-    "lastSeenAt": "2026-12-06T08:49:51.466Z",
+    "lastSeenAt": "2026-12-07T09:43:47.562Z",
     "lastChangedAt": "2026-11-17T09:10:02.476Z",
     "changeType": null,
     "archivedAt": null,
@@ -1464,7 +1476,7 @@
     "fieldRelevantSource": true,
     "status": "active",
     "trust": "official",
-    "fetchedAt": "2026-12-06T08:49:51.466Z",
+    "fetchedAt": "2026-12-07T09:43:47.562Z",
     "id": "90495fdf51b8a39a",
     "matchScore": 55,
     "priority": "C",
@@ -1474,11 +1486,11 @@
     "roleLabelZh": "Fellowship",
     "sourceTrustLabelZh": "官方源",
     "simpleReason": "Hong Kong · Fellowship",
-    "updatedAt": "2026-12-06T08:49:51.466Z",
+    "updatedAt": "2026-12-07T09:43:47.562Z",
     "lifecycleStatus": "active",
     "lifecycleLabelZh": "当前有效",
     "firstSeenAt": "2026-11-17T09:10:02.476Z",
-    "lastSeenAt": "2026-12-06T08:49:51.466Z",
+    "lastSeenAt": "2026-12-07T09:43:47.562Z",
     "lastChangedAt": "2026-11-17T09:10:02.476Z",
     "changeType": null,
     "archivedAt": null,
@@ -1846,18 +1858,34 @@
     "archivedAt": "2026-12-04T01:58:07.694Z",
     "stale": false,
     "ai": {
-      "status": "rule_fallback",
+      "status": "deepseek",
+      "generatedAt": "2026-12-07T09:44:26.066Z",
+      "jobFingerprint": "C|53|United Kingdom · 博后 · simulation|core|simulation",
       "notice": "AI 辅助生成，需核验",
-      "summaryZh": "United Kingdom · 博后 · simulation",
+      "summaryZh": "萨里大学（Guildford）招收博士研究生，课题为先进湍流建模与多物理场耦合，面向整机发动机仿真。项目由EPSRC直接资助，期限42个月，津贴为EPSRC标准加每年5000英镑，合计每年26805英镑，另含5000英镑研究培训支持经费，覆盖英国本土全额学费。岗位信息发布于jobs.ac.uk数学板块，未提供截止日期。",
       "tagsZh": [
-        "simulation"
+        "湍流建模",
+        "多物理场耦合",
+        "发动机仿真",
+        "博士项目",
+        "英国",
+        "EPSRC资助"
       ],
       "positiveZh": [
-        "United Kingdom · 博后 · simulation"
+        "资助条件明确：42个月资助期、津贴加额外5000英镑/年、研究培训经费5000英镑",
+        "覆盖英国本土全额学费",
+        "课题方向具体，聚焦湍流建模与多物理场耦合，属于计算流体力学与工程仿真交叉领域",
+        "依托萨里大学，位于Guildford"
       ],
-      "negativeZh": [],
-      "riskZh": "需打开官方原始链接核验岗位细节。",
-      "nextStepZh": "收藏后检查截止日期、host 要求和申请材料。"
+      "negativeZh": [
+        "岗位信息未提供申请截止日期",
+        "仅覆盖home fees，国际学生学费差额未说明",
+        "未列出具体入学要求、申请流程或导师信息",
+        "roleType标注为postdoc，但标题与内容均为PhD Studentship，类型存在不一致"
+      ],
+      "riskZh": "尚未完成 DeepSeek 深度分析；申请前需要核验官方原文、截止日期和材料要求。",
+      "nextStepZh": "先入库观察，除非后续出现强方向匹配信号。",
+      "depth": "basic"
     },
     "freshness": {
       "type": "expired",
@@ -2560,7 +2588,7 @@
     "fieldRelevantSource": true,
     "status": "active",
     "trust": "academic_board",
-    "fetchedAt": "2026-12-06T08:49:51.466Z",
+    "fetchedAt": "2026-12-07T09:43:47.562Z",
     "id": "5e03a68adcadad2e",
     "matchScore": 50,
     "priority": "C",
@@ -2572,28 +2600,44 @@
     "roleLabelZh": "Research Fellow",
     "sourceTrustLabelZh": "权威平台",
     "simpleReason": "United Kingdom · Research Fellow · simulation",
-    "updatedAt": "2026-12-06T08:49:51.466Z",
+    "updatedAt": "2026-12-07T09:43:47.562Z",
     "lifecycleStatus": "active",
     "lifecycleLabelZh": "当前有效",
     "firstSeenAt": "2026-12-04T01:58:07.694Z",
-    "lastSeenAt": "2026-12-06T08:49:51.466Z",
+    "lastSeenAt": "2026-12-07T09:43:47.562Z",
     "lastChangedAt": "2026-12-04T01:58:07.694Z",
     "changeType": "new",
     "archivedAt": null,
     "stale": false,
     "ai": {
-      "status": "rule_fallback",
+      "status": "deepseek",
+      "generatedAt": "2026-12-07T09:44:26.066Z",
+      "jobFingerprint": "C|50|United Kingdom · Research Fellow · simulation|core|simulation",
       "notice": "AI 辅助生成，需核验",
-      "summaryZh": "United Kingdom · Research Fellow · simulation",
+      "summaryZh": "UCL能源研究所MUSA-Lab招聘交通仿真与数字孪生方向研究员（Research Fellow），工作地点伦敦，支持混合办公，薪资£44,861–£55,099，发布于jobs.ac.uk数学板块，未提供截止日期。",
       "tagsZh": [
-        "simulation"
+        "交通仿真",
+        "数字孪生",
+        "研究员",
+        "英国高校",
+        "伦敦",
+        "混合办公"
       ],
       "positiveZh": [
-        "United Kingdom · Research Fellow · simulation"
+        "依托UCL能源研究所MUSA-Lab，机构与平台背景清晰",
+        "薪资区间明确（£44,861–£55,099），在英国研究系列岗位中具竞争力",
+        "支持混合办公，工作安排有一定灵活性",
+        "岗位方向聚焦交通仿真与数字孪生，主题明确"
       ],
-      "negativeZh": [],
-      "riskZh": "需打开官方原始链接核验岗位细节。",
-      "nextStepZh": "收藏后检查截止日期、host 要求和申请材料。"
+      "negativeZh": [
+        "岗位描述信息有限，未列出具体职责、任职资格与合同期限",
+        "未提供申请截止日期，时间安排不明确",
+        "部门信息缺失，仅知隶属能源研究所MUSA-Lab",
+        "匹配关键词仅“simulation”一项，与岗位核心方向的重合度信息不足"
+      ],
+      "riskZh": "尚未完成 DeepSeek 深度分析；申请前需要核验官方原文、截止日期和材料要求。",
+      "nextStepZh": "先入库观察，除非后续出现强方向匹配信号。",
+      "depth": "basic"
     },
     "freshness": {
       "type": "new",
@@ -2643,18 +2687,32 @@
     "archivedAt": "2026-12-02T22:40:50.976Z",
     "stale": false,
     "ai": {
-      "status": "rule_fallback",
+      "status": "deepseek",
+      "generatedAt": "2026-12-07T09:44:26.066Z",
+      "jobFingerprint": "C|50|United Kingdom · Research Fellow · applied mathematics|core|applied mathematics",
       "notice": "AI 辅助生成，需核验",
-      "summaryZh": "United Kingdom · Research Fellow · applied mathematics",
+      "summaryZh": "南安普顿大学应用数学与理论物理方向招聘 Research Fellow，年薪 £37,369–£41,885，发布于 jobs.ac.uk，未提供截止日期与具体研究主题。",
       "tagsZh": [
-        "applied mathematics"
+        "英国",
+        "南安普顿大学",
+        "研究型岗位",
+        "应用数学",
+        "理论物理",
+        "高校科研"
       ],
       "positiveZh": [
-        "United Kingdom · Research Fellow · applied mathematics"
+        "岗位来自正规高校招聘平台 jobs.ac.uk",
+        "薪资区间明确",
+        "方向与应用数学匹配"
       ],
-      "negativeZh": [],
-      "riskZh": "需打开官方原始链接核验岗位细节。",
-      "nextStepZh": "收藏后检查截止日期、host 要求和申请材料。"
+      "negativeZh": [
+        "岗位描述信息极少，未说明研究内容、团队与职责",
+        "未提供截止日期",
+        "未说明合同期限与资助来源"
+      ],
+      "riskZh": "尚未完成 DeepSeek 深度分析；申请前需要核验官方原文、截止日期和材料要求。",
+      "nextStepZh": "先入库观察，除非后续出现强方向匹配信号。",
+      "depth": "brief"
     },
     "freshness": {
       "type": "expired",
@@ -4596,7 +4654,7 @@
     "fieldRelevantSource": true,
     "status": "active",
     "trust": "official",
-    "fetchedAt": "2026-12-06T08:49:51.466Z",
+    "fetchedAt": "2026-12-07T09:43:47.562Z",
     "id": "8f0378d469afbb63",
     "matchScore": 45,
     "priority": "C",
@@ -4608,14 +4666,14 @@
     "roleLabelZh": "Research Fellow",
     "sourceTrustLabelZh": "官方源",
     "simpleReason": "Hong Kong · Research Fellow",
-    "updatedAt": "2026-12-06T08:49:51.466Z",
+    "updatedAt": "2026-12-07T09:43:47.562Z",
     "stale": false,
     "changeType": null,
     "sourceId": "hkust-math",
     "lifecycleStatus": "active",
     "lifecycleLabelZh": "当前有效",
     "firstSeenAt": "2026-07-09T16:37:03.501Z",
-    "lastSeenAt": "2026-12-06T08:49:51.466Z",
+    "lastSeenAt": "2026-12-07T09:43:47.562Z",
     "lastChangedAt": "2026-07-09T16:37:03.501Z",
     "archivedAt": null,
     "ai": {
@@ -5105,7 +5163,7 @@
     "fieldRelevantSource": true,
     "status": "active",
     "trust": "academic_board",
-    "fetchedAt": "2026-12-06T08:49:51.466Z",
+    "fetchedAt": "2026-12-07T09:43:47.562Z",
     "id": "476bdd87a3d2b50e",
     "matchScore": 43,
     "priority": "C",
@@ -5117,28 +5175,42 @@
     "roleLabelZh": "教职",
     "sourceTrustLabelZh": "权威平台",
     "simpleReason": "United Kingdom · 教职 · applied mathematics",
-    "updatedAt": "2026-12-06T08:49:51.466Z",
+    "updatedAt": "2026-12-07T09:43:47.562Z",
     "lifecycleStatus": "active",
     "lifecycleLabelZh": "当前有效",
     "firstSeenAt": "2026-12-04T01:58:07.694Z",
-    "lastSeenAt": "2026-12-06T08:49:51.466Z",
+    "lastSeenAt": "2026-12-07T09:43:47.562Z",
     "lastChangedAt": "2026-12-04T01:58:07.694Z",
     "changeType": "new",
     "archivedAt": null,
     "stale": false,
     "ai": {
-      "status": "rule_fallback",
+      "status": "deepseek",
+      "generatedAt": "2026-12-07T09:44:26.066Z",
+      "jobFingerprint": "C|43|United Kingdom · 教职 · applied mathematics|core|applied mathematics",
       "notice": "AI 辅助生成，需核验",
-      "summaryZh": "United Kingdom · 教职 · applied mathematics",
+      "summaryZh": "香港理工大学应用数学系通过 jobs.ac.uk 发布教职招聘，涵盖讲座教授、教授、副教授、助理教授多个层级，工作地点为九龙，薪资标注为具有竞争力，未提供截止日期与具体研究方向。",
       "tagsZh": [
-        "applied mathematics"
+        "应用数学",
+        "高校教职",
+        "香港",
+        "多层级招聘",
+        "讲座教授",
+        "助理教授"
       ],
       "positiveZh": [
-        "United Kingdom · 教职 · applied mathematics"
+        "一次招聘覆盖从助理教授到讲座教授的多个层级，层级跨度较大",
+        "所属机构为香港理工大学应用数学系，学科方向明确",
+        "薪资标注为 Competitive，具备一定吸引力"
       ],
-      "negativeZh": [],
-      "riskZh": "需打开官方原始链接核验岗位细节。",
-      "nextStepZh": "收藏后检查截止日期、host 要求和申请材料。"
+      "negativeZh": [
+        "岗位信息极为简略，未说明具体研究方向、教学任务与招聘人数",
+        "未提供申请截止日期，时间安排不明确",
+        "发布渠道为 jobs.ac.uk，原始公告细节需回到来源页面核实"
+      ],
+      "riskZh": "尚未完成 DeepSeek 深度分析；申请前需要核验官方原文、截止日期和材料要求。",
+      "nextStepZh": "先入库观察，除非后续出现强方向匹配信号。",
+      "depth": "brief"
     },
     "freshness": {
       "type": "new",
@@ -5184,16 +5256,32 @@
     "archivedAt": "2026-12-04T01:58:07.694Z",
     "stale": false,
     "ai": {
-      "status": "rule_fallback",
+      "status": "deepseek",
+      "generatedAt": "2026-12-07T09:44:26.066Z",
+      "jobFingerprint": "C|43|United Kingdom · Fellowship|field_source",
       "notice": "AI 辅助生成，需核验",
-      "summaryZh": "United Kingdom · Fellowship",
-      "tagsZh": [],
-      "positiveZh": [
-        "United Kingdom · Fellowship"
+      "summaryZh": "斯旺西大学（Swansea University）发布 UKRI Future Leaders Fellowship 第12轮申请机会，招聘类型为 fellowship，工作地点在英国斯旺西，薪资未说明，发布日期为12月1日，未提供截止日期。",
+      "tagsZh": [
+        "UKRI",
+        "Future Leaders Fellowship",
+        "fellowship",
+        "Swansea University",
+        "英国",
+        "数学相关平台"
       ],
-      "negativeZh": [],
-      "riskZh": "需打开官方原始链接核验岗位细节。",
-      "nextStepZh": "收藏后检查截止日期、host 要求和申请材料。"
+      "positiveZh": [
+        "属于 UKRI Future Leaders Fellowship 这类知名资助计划",
+        "依托斯旺西大学，机构信息明确",
+        "招聘信息通过 jobs.ac.uk Mathematics 渠道发布"
+      ],
+      "negativeZh": [
+        "岗位描述极简，未说明研究方向、申请资格、资助额度与期限",
+        "薪资标注为 Not Specified",
+        "未提供申请截止日期"
+      ],
+      "riskZh": "尚未完成 DeepSeek 深度分析；申请前需要核验官方原文、截止日期和材料要求。",
+      "nextStepZh": "先入库观察，除非后续出现强方向匹配信号。",
+      "depth": "basic"
     },
     "freshness": {
       "type": "expired",

@@ -2501,5 +2501,149 @@
     "caveatsZh": [
       "论文计数与招聘状态需以原始来源为准。"
     ]
+  },
+  "sustech-tao-tang": {
+    "status": "deepseek",
+    "generatedAt": "2026-12-07T09:44:43.204Z",
+    "profileFingerprint": "bf07c48decb620ff76021f6b6cea65fc94459a86b24558d7dd886865f7c0cb81",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "围绕数值偏微分方程与科学计算建立研究主线，涵盖谱方法、奇异摄动、守恒律高精度离散、自适应与移动网格、积分方程谱配置方法，并延伸至相场模型、参数不确定性量化与长时间稳定计算。",
+    "methods": [
+      "spectral methods",
+      "adaptive mesh methods",
+      "moving mesh methods",
+      "spectral collocation for integral equations",
+      "adaptive time-stepping",
+      "numerical analysis"
+    ],
+    "applications": [
+      "physical simulation and scientific computing",
+      "phase-field long-time simulation",
+      "parametric uncertainty quantification",
+      "hyperbolic conservation laws",
+      "epitaxial growth models",
+      "elliptic optimal control problems"
+    ],
+    "careerPatternZh": "公开信息显示其现任南方科技大学讲席教授；输入未提供具体教育经历、博士后经历及任职变动时间线。",
+    "caveatsZh": [
+      "publicationMetrics 中 worksCount=13 仅为南科大院系页列出的代表性正式论文，非完整生涯目录，最近一篇为 2015 年，总论文数应显著高于此下界。",
+      "topVenueCountsLowerBound 仅按已核验代表作中可识别的核心 venue 统计，为保守下限，不等同于完整履历总数。",
+      "timeline 为空，输入未提供教育、博后与任职变化的具体时间与机构信息。",
+      "recruitmentSignals 为 no_public_signal，输入无公开招聘证据，不能据此推断招聘状态。",
+      "研究标签、方法与应用的归类来自公开研究领域与代表作，未逐篇核验全部论文。"
+    ]
+  },
+  "liu-yang-nus": {
+    "status": "deepseek",
+    "generatedAt": "2026-12-07T09:44:43.204Z",
+    "profileFingerprint": "d3c3431be7b4cdb34124d502930039df16d26b9b4a91e5b76f8dd6d6f10f4f52",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "刘洋现任新加坡国立大学数学系助理教授、校长青年教授，研究主线为科学机器学习，涵盖偏微分方程、最优传输与生成模型；近期形成 In-Context Operator Networks 主线，并扩展到多物理预测、科学基础模型、具身 AI 与自动算法发现。",
+    "methods": [
+      "physics-informed learning",
+      "generative models",
+      "operator learning",
+      "particle transport",
+      "in-context learning"
+    ],
+    "applications": [
+      "differential equations",
+      "multi-physics prediction",
+      "scientific foundation models",
+      "embodied AI"
+    ],
+    "careerPatternZh": "2021 年获布朗大学应用数学博士学位，导师 George Em Karniadakis；2021-2022 年在 WeRide.ai 任自动驾驶工程师；2022-2024 年在加州大学洛杉矶分校任 Assistant Adjunct Professor，合作导师 Stanley Osher；2024 年起任新加坡国立大学数学系助理教授、NUS Presidential Young Professor。",
+    "caveatsZh": [
+      "论文计数与招聘状态需以原始来源为准。"
+    ]
+  },
+  "haihao-lu-mit": {
+    "status": "deepseek",
+    "generatedAt": "2026-12-07T09:44:43.204Z",
+    "profileFingerprint": "df106a8faf31bd8862735375bc5d6acdfd88779f8ef70a15214fee05ffd1c0a1",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "研究主线为大规模优化与一阶方法，涵盖线性规划、半定规划、相对光滑优化、数据驱动优化与数学规划软件；近期从理论复杂度扩展到 GPU 求解器、最小最大优化和数据驱动资源配置。",
+    "methods": [
+      "first-order methods",
+      "conic and semidefinite optimization",
+      "mathematical optimization",
+      "primal-dual hybrid gradient",
+      "restarted first-order methods"
+    ],
+    "applications": [
+      "large-scale linear programming",
+      "convex quadratic programming",
+      "GPU optimization solvers",
+      "data-driven resource allocation"
+    ],
+    "careerPatternZh": "MIT 博士（2019）；此后在 University of Chicago Booth School of Business 任 Assistant Professor，并在 Google Research 任 Faculty Researcher；现为 MIT Sloan School of Management 的 Cecil and Ida Green Career Development Assistant Professor / Assistant Professor of Operations Research and Statistics。",
+    "caveatsZh": [
+      "论文计数 33 篇来自 MIT 官方个人论文页 Articles 栏目逐条统计，Working Papers 未混入。",
+      "topVenueCountsLowerBound 仅基于已核验代表作中可识别的核心 venue，是保守下限，不等同于完整履历总数。",
+      "applications 字段在来源中标注为 not_publicly_specified，本输出中的应用方向仅取自公开研究标签与代表作标题。",
+      "timeline 中 University of Chicago Booth School of Business 条目标注为 postdoc 类型但角色为 Assistant Professor，类型与角色存在不一致。",
+      "Google Research 任职年份未公开。",
+      "recruitmentSignals 为 no_public_signal，无公开招聘证据。"
+    ]
+  },
+  "rahul-mazumder-mit": {
+    "status": "deepseek",
+    "generatedAt": "2026-12-07T09:44:43.204Z",
+    "profileFingerprint": "4e03133cab7be7e15d8c14a5585dd16a9b2799ae247f5659b30e8031339b52b3",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "MIT Sloan 教授，研究统计机器学习、大规模优化、数学规划和稀疏建模。",
+    "methods": [
+      "discrete and mixed-integer optimization",
+      "mathematical optimization"
+    ],
+    "applications": [
+      "machine learning and data science"
+    ],
+    "careerPatternZh": "Stanford 博士（2012）；2012-2013 在 MIT 任博士后；2013-2015 在 Columbia 任助理教授；现任 MIT Sloan 运筹学与统计学教授。",
+    "caveatsZh": [
+      "论文计数与招聘状态需以原始来源为准。"
+    ]
+  },
+  "damek-davis-upenn": {
+    "status": "deepseek",
+    "generatedAt": "2026-12-07T09:44:43.204Z",
+    "profileFingerprint": "5620fad5d73f5bc38cff13a686b23382158997c8e08fadc921f73d6b5ece6f42",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "Damek Davis 的研究主线为非光滑优化、随机优化、弱凸优化、机器学习优化与凸分析，近期涉及自适应谱梯度、过参数化 SGD、核方法及 AI for Mathematics。",
+    "methods": [
+      "stochastic optimization and uncertainty methods",
+      "nonsmooth and variational analysis",
+      "mathematical optimization"
+    ],
+    "applications": [
+      "machine learning and data science"
+    ],
+    "careerPatternZh": "博士就读于 University of California, Los Angeles，导师为 Wotao Yin / Stefano Soatto；曾任 NSF Postdoctoral Fellow；曾在 Cornell University ORIE 任职；现任 University of Pennsylvania, Wharton 统计与数据科学系副教授。",
+    "caveatsZh": [
+      "publicationMetrics 的 worksCount=5 为本次逐条核验的正式论文下界，作者主页 Journal papers 栏目远多于 5 篇，不代表生涯总数。",
+      "topVenueCountsLowerBound 仅按已核验代表作中可识别的核心 venue 统计，是保守下限。",
+      "timeline 中部分条目年份为空，Cornell University ORIE 条目的 role 字段为 Associate Professor，与 postdoc 类型不一致，身份信息存在不确定性。",
+      "recruitmentSignals 为 no_public_signal，confidence 为 C，无公开招聘证据。"
+    ]
+  },
+  "ch-epfl-nicolas-flammarion": {
+    "status": "deepseek",
+    "generatedAt": "2026-12-07T09:44:43.204Z",
+    "profileFingerprint": "c75696b93af0ed7a663823cdff02bd84443b2783a3fbb24b8706a69536e7d2e1",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "围绕机器学习优化与统计学习理论展开，主线包括随机优化、非凸优化、鲁棒学习与学习理论；近期从经典随机梯度与最小二乘理论延伸到长上下文、下一词预测和上下文学习的理论基础。",
+    "methods": [
+      "stochastic optimization and uncertainty methods",
+      "mathematical optimization",
+      "learning-theoretic analysis"
+    ],
+    "applications": [
+      "machine learning and data science",
+      "theoretical foundations of large language models"
+    ],
+    "careerPatternZh": "公开信息显示其教育经历为 ENS 博士，随后在 Berkeley 从事博士后研究，目前在 EPFL 任 Tenure-track Assistant Professor；时间线仅列出当前 EPFL 任职。",
+    "caveatsZh": [
+      "论文计数与招聘状态需以原始来源为准。"
+    ]
   }
 }
