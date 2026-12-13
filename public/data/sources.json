@@ -9,8 +9,8 @@
     "status": "ok",
     "message": "1 candidates",
     "count": 1,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 357
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 264
   },
   {
     "id": "academic-positions",
@@ -22,8 +22,8 @@
     "status": "error",
     "message": "HTTP 403",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 82
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 76
   },
   {
     "id": "academic-transfer",
@@ -35,8 +35,8 @@
     "status": "no_candidates",
     "message": "0 candidates",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 955
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 701
   },
   {
     "id": "mathjobs",
@@ -48,8 +48,8 @@
     "status": "no_candidates",
     "message": "0 candidates",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 332
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 284
   },
   {
     "id": "academic-jobs-online",
@@ -61,8 +61,8 @@
     "status": "no_candidates",
     "message": "0 candidates",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 292
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 297
   },
   {
     "id": "jobs-ac-uk",
@@ -74,8 +74,8 @@
     "status": "ok",
     "message": "14 candidates",
     "count": 14,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 1865
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 1216
   },
   {
     "id": "polyu",
@@ -87,8 +87,8 @@
     "status": "no_candidates",
     "message": "0 candidates",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 3168
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 3358
   },
   {
     "id": "hku",
@@ -100,8 +100,8 @@
     "status": "no_candidates",
     "message": "0 candidates",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 1470
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 2009
   },
   {
     "id": "hkust-math",
@@ -113,8 +113,8 @@
     "status": "ok",
     "message": "3 candidates",
     "count": 3,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 837
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 841
   },
   {
     "id": "cuhk-math",
@@ -126,8 +126,8 @@
     "status": "ok",
     "message": "6 candidates",
     "count": 6,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 1679
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 1877
   },
   {
     "id": "nus",
@@ -139,8 +139,8 @@
     "status": "no_candidates",
     "message": "0 candidates",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 1495
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 1519
   },
   {
     "id": "ntu",
@@ -152,8 +152,8 @@
     "status": "error",
     "message": "HTTP 429",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 350
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 296
   },
   {
     "id": "astar",
@@ -165,8 +165,8 @@
     "status": "no_candidates",
     "message": "0 candidates",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 1397
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 1470
   },
   {
     "id": "chinapostdoctor",
@@ -178,8 +178,8 @@
     "status": "no_candidates",
     "message": "0 candidates",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 1373
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 1329
   },
   {
     "id": "gaoxiaojob",
@@ -191,8 +191,8 @@
     "status": "no_candidates",
     "message": "0 candidates",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 2482
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 1664
   },
   {
     "id": "microsoft-research",
@@ -204,8 +204,8 @@
     "status": "no_candidates",
     "message": "0 candidates",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 798
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 608
   },
   {
     "id": "google-research",
@@ -217,8 +217,8 @@
     "status": "no_candidates",
     "message": "0 candidates",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 204
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 175
   },
   {
     "id": "deepmind",
@@ -230,8 +230,8 @@
     "status": "no_candidates",
     "message": "0 candidates",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 279
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 309
   },
   {
     "id": "huawei-noah",
@@ -243,8 +243,8 @@
     "status": "error",
     "message": "fetch failed",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 1082
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 1062
   },
   {
     "id": "bytedance-seed",
@@ -256,7 +256,7 @@
     "status": "no_candidates",
     "message": "0 candidates",
     "count": 0,
-    "checkedAt": "2026-12-12T15:33:20.250Z",
-    "latencyMs": 655
+    "checkedAt": "2026-12-13T14:23:43.005Z",
+    "latencyMs": 2298
   }
 ]

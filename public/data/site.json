@@ -50,12 +50,12 @@
     }
   },
   "metadata": {
-    "generatedAt": "2026-12-12T15:33:20.250Z",
+    "generatedAt": "2026-12-13T14:23:43.005Z",
     "offline": false,
     "jobCount": 88,
     "alertCount": 5,
     "sourceCount": 20,
-    "builtAt": "2026-12-12T15:33:41.612Z",
+    "builtAt": "2026-12-13T14:24:04.826Z",
     "mode": "public",
     "title": "博后教职职业情报门户",
     "publicBuild": true
@@ -83,7 +83,7 @@
     "archivedJobs": 76,
     "newJobs": 3,
     "updatedJobs": 0,
-    "expiredJobs": 6,
+    "expiredJobs": 5,
     "highMatchJobs": 5,
     "dueSoonJobs": 1,
     "activeSources": 4,
@@ -126,7 +126,7 @@
       "trust": "lead",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-12-12T15:33:20.250Z",
+      "createdAt": "2026-12-13T14:23:43.005Z",
       "id": "c4f0adb87a8dfd89",
       "matchScore": 100,
       "priority": "A",
@@ -147,11 +147,11 @@
       "roleLabelZh": "博后",
       "sourceTrustLabelZh": "线索待核验",
       "simpleReason": "Global · 博后 · complementarity / stochastic complementarity",
-      "updatedAt": "2026-12-12T15:33:20.250Z",
+      "updatedAt": "2026-12-13T14:23:43.005Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-12-12T15:33:20.250Z",
+      "lastSeenAt": "2026-12-13T14:23:43.005Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -224,7 +224,7 @@
       "firstSeenAt": "2026-12-05T08:59:16.489Z",
       "lastSeenAt": "2026-12-06T08:49:51.466Z",
       "lastChangedAt": "2026-12-06T08:49:51.466Z",
-      "changeType": "expired",
+      "changeType": null,
       "archivedAt": "2026-12-06T08:49:51.466Z",
       "stale": false,
       "ai": {
@@ -258,7 +258,7 @@
       "freshness": {
         "type": "expired",
         "labelZh": "已失效/已截止",
-        "highlighted": true
+        "highlighted": false
       }
     },
     {
@@ -281,7 +281,7 @@
       "trust": "official",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-12-12T15:33:20.250Z",
+      "createdAt": "2026-12-13T14:23:43.005Z",
       "id": "1411a9a5c5c5768d",
       "matchScore": 74,
       "priority": "B",
@@ -294,11 +294,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Europe · Fellowship · scientific computing / applied mathematics",
-      "updatedAt": "2026-12-12T15:33:20.250Z",
+      "updatedAt": "2026-12-13T14:23:43.005Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-12-12T15:33:20.250Z",
+      "lastSeenAt": "2026-12-13T14:23:43.005Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -725,7 +725,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "official",
-      "fetchedAt": "2026-12-12T15:33:20.250Z",
+      "fetchedAt": "2026-12-13T14:23:43.005Z",
       "id": "e8c1c3510e8bd648",
       "matchScore": 65,
       "priority": "B",
@@ -737,11 +737,11 @@
       "roleLabelZh": "博后",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · 博后 · PDE",
-      "updatedAt": "2026-12-12T15:33:20.250Z",
+      "updatedAt": "2026-12-13T14:23:43.005Z",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-11-17T09:10:02.476Z",
-      "lastSeenAt": "2026-12-12T15:33:20.250Z",
+      "lastSeenAt": "2026-12-13T14:23:43.005Z",
       "lastChangedAt": "2026-11-17T09:10:02.476Z",
       "changeType": null,
       "archivedAt": null,
@@ -952,7 +952,7 @@
       "trust": "official",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-12-12T15:33:20.250Z",
+      "createdAt": "2026-12-13T14:23:43.005Z",
       "id": "576a05e8b695f331",
       "matchScore": 64,
       "priority": "B",
@@ -962,11 +962,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · Fellowship",
-      "updatedAt": "2026-12-12T15:33:20.250Z",
+      "updatedAt": "2026-12-13T14:23:43.005Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-12-12T15:33:20.250Z",
+      "lastSeenAt": "2026-12-13T14:23:43.005Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -1014,7 +1014,7 @@
       "trust": "official",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-12-12T15:33:20.250Z",
+      "createdAt": "2026-12-13T14:23:43.005Z",
       "id": "bbac44b5da0bc36a",
       "matchScore": 64,
       "priority": "B",
@@ -1024,11 +1024,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Singapore · Fellowship",
-      "updatedAt": "2026-12-12T15:33:20.250Z",
+      "updatedAt": "2026-12-13T14:23:43.005Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-12-12T15:33:20.250Z",
+      "lastSeenAt": "2026-12-13T14:23:43.005Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -1297,7 +1297,7 @@
       "fieldRelevantSource": false,
       "status": "active",
       "trust": "academic_board",
-      "fetchedAt": "2026-12-12T15:33:20.250Z",
+      "fetchedAt": "2026-12-13T14:23:43.005Z",
       "id": "31db78815860ced7",
       "matchScore": 60,
       "priority": "B",
@@ -1309,11 +1309,11 @@
       "roleLabelZh": "大厂研究岗",
       "sourceTrustLabelZh": "权威平台",
       "simpleReason": "Europe · 大厂研究岗 · inventory",
-      "updatedAt": "2026-12-12T15:33:20.250Z",
+      "updatedAt": "2026-12-13T14:23:43.005Z",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-12-12T15:33:20.250Z",
-      "lastSeenAt": "2026-12-12T15:33:20.250Z",
+      "lastSeenAt": "2026-12-13T14:23:43.005Z",
       "lastChangedAt": "2026-12-12T15:33:20.250Z",
       "changeType": "new",
       "archivedAt": null,
@@ -1358,7 +1358,7 @@
       "trust": "official",
       "evergreen": true,
       "fieldRelevantSource": false,
-      "createdAt": "2026-12-12T15:33:20.250Z",
+      "createdAt": "2026-12-13T14:23:43.005Z",
       "id": "e1e5047f5f87635e",
       "matchScore": 59,
       "priority": "C",
@@ -1368,11 +1368,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Europe · Fellowship",
-      "updatedAt": "2026-12-12T15:33:20.250Z",
+      "updatedAt": "2026-12-13T14:23:43.005Z",
       "lifecycleStatus": "watchlist",
       "lifecycleLabelZh": "长期关注",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-12-12T15:33:20.250Z",
+      "lastSeenAt": "2026-12-13T14:23:43.005Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "stale": false,
@@ -1634,7 +1634,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "official",
-      "fetchedAt": "2026-12-12T15:33:20.250Z",
+      "fetchedAt": "2026-12-13T14:23:43.005Z",
       "id": "590db377b3a38b8f",
       "matchScore": 55,
       "priority": "C",
@@ -1644,11 +1644,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · Fellowship",
-      "updatedAt": "2026-12-12T15:33:20.250Z",
+      "updatedAt": "2026-12-13T14:23:43.005Z",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-11-17T09:10:02.476Z",
-      "lastSeenAt": "2026-12-12T15:33:20.250Z",
+      "lastSeenAt": "2026-12-13T14:23:43.005Z",
       "lastChangedAt": "2026-11-17T09:10:02.476Z",
       "changeType": null,
       "archivedAt": null,
@@ -1701,7 +1701,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "official",
-      "fetchedAt": "2026-12-12T15:33:20.250Z",
+      "fetchedAt": "2026-12-13T14:23:43.005Z",
       "id": "90495fdf51b8a39a",
       "matchScore": 55,
       "priority": "C",
@@ -1711,11 +1711,11 @@
       "roleLabelZh": "Fellowship",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · Fellowship",
-      "updatedAt": "2026-12-12T15:33:20.250Z",
+      "updatedAt": "2026-12-13T14:23:43.005Z",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-11-17T09:10:02.476Z",
-      "lastSeenAt": "2026-12-12T15:33:20.250Z",
+      "lastSeenAt": "2026-12-13T14:23:43.005Z",
       "lastChangedAt": "2026-11-17T09:10:02.476Z",
       "changeType": null,
       "archivedAt": null,
@@ -2813,7 +2813,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "academic_board",
-      "fetchedAt": "2026-12-12T15:33:20.250Z",
+      "fetchedAt": "2026-12-13T14:23:43.005Z",
       "id": "7dcee87dc2c3f816",
       "matchScore": 50,
       "priority": "C",
@@ -2825,11 +2825,11 @@
       "roleLabelZh": "Research Fellow",
       "sourceTrustLabelZh": "权威平台",
       "simpleReason": "United Kingdom · Research Fellow · applied mathematics",
-      "updatedAt": "2026-12-12T15:33:20.250Z",
+      "updatedAt": "2026-12-13T14:23:43.005Z",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-12-10T15:20:17.118Z",
-      "lastSeenAt": "2026-12-12T15:33:20.250Z",
+      "lastSeenAt": "2026-12-13T14:23:43.005Z",
       "lastChangedAt": "2026-12-10T15:20:17.118Z",
       "changeType": "new",
       "archivedAt": null,
@@ -4268,7 +4268,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "academic_board",
-      "fetchedAt": "2026-12-12T15:33:20.250Z",
+      "fetchedAt": "2026-12-13T14:23:43.005Z",
       "id": "cd2465cef58a47fe",
       "matchScore": 48,
       "priority": "C",
@@ -4278,11 +4278,11 @@
       "roleLabelZh": "博后",
       "sourceTrustLabelZh": "权威平台",
       "simpleReason": "United Kingdom · 博后",
-      "updatedAt": "2026-12-12T15:33:20.250Z",
+      "updatedAt": "2026-12-13T14:23:43.005Z",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-12-11T16:20:29.009Z",
-      "lastSeenAt": "2026-12-12T15:33:20.250Z",
+      "lastSeenAt": "2026-12-13T14:23:43.005Z",
       "lastChangedAt": "2026-12-11T16:20:29.009Z",
       "changeType": "new",
       "archivedAt": null,
@@ -5054,7 +5054,7 @@
       "fieldRelevantSource": true,
       "status": "active",
       "trust": "official",
-      "fetchedAt": "2026-12-12T15:33:20.250Z",
+      "fetchedAt": "2026-12-13T14:23:43.005Z",
       "id": "8f0378d469afbb63",
       "matchScore": 45,
       "priority": "C",
@@ -5066,14 +5066,14 @@
       "roleLabelZh": "Research Fellow",
       "sourceTrustLabelZh": "官方源",
       "simpleReason": "Hong Kong · Research Fellow",
-      "updatedAt": "2026-12-12T15:33:20.250Z",
+      "updatedAt": "2026-12-13T14:23:43.005Z",
       "stale": false,
       "changeType": null,
       "sourceId": "hkust-math",
       "lifecycleStatus": "active",
       "lifecycleLabelZh": "当前有效",
       "firstSeenAt": "2026-07-09T16:37:03.501Z",
-      "lastSeenAt": "2026-12-12T15:33:20.250Z",
+      "lastSeenAt": "2026-12-13T14:23:43.005Z",
       "lastChangedAt": "2026-07-09T16:37:03.501Z",
       "archivedAt": null,
       "ai": {
@@ -83075,7 +83075,7 @@
           "Global PF 只面向欧盟/关联国国民或长期居民；当前应关注 European PF",
           "2026 起低于 80 分的重投受到限制"
         ],
-        "deadlineDays": -93,
+        "deadlineDays": -94,
         "lifecycle": "future"
       },
       {
@@ -83270,7 +83270,7 @@
           "host 每轮只能支持一名候选人",
           "候选人与 host 不应已有过度紧密合作"
         ],
-        "deadlineDays": -101,
+        "deadlineDays": -102,
         "lifecycle": "future"
       },
       {
@@ -83355,7 +83355,7 @@
           "必须先找到研究方向匹配的 KAUST host",
           "截止日期按官网年度节奏记录，申请前需重新核验当年 call"
         ],
-        "deadlineDays": -71,
+        "deadlineDays": -72,
         "lifecycle": "future"
       },
       {
@@ -83397,7 +83397,7 @@
           "需要两页 AI-integrated 研究计划和 NTU mentor 支持",
           "当前主论文仍需先建立核心数学贡献"
         ],
-        "deadlineDays": -42,
+        "deadlineDays": -43,
         "lifecycle": "future"
       },
       {
@@ -83477,7 +83477,7 @@
           "当前周期博士完成窗口不匹配，目标应是 2029 对应轮次",
           "无正式 host 要求不等于无需展示 Berkeley 研究连接"
         ],
-        "deadlineDays": -92,
+        "deadlineDays": -93,
         "lifecycle": "watch"
       },
       {
@@ -84081,7 +84081,7 @@
           "不是常规延续博士论文的项目",
           "需要强跨学科叙事和独立愿景"
         ],
-        "deadlineDays": 35,
+        "deadlineDays": 34,
         "lifecycle": "upcoming"
       },
       {
@@ -84160,7 +84160,7 @@
           "申请前需单独核验签证、旅行与安全条件",
           "当前轮次不适用于 2029 毕业时间，仅用于周期建模"
         ],
-        "deadlineDays": -30,
+        "deadlineDays": -31,
         "lifecycle": "watch"
       },
       {
@@ -84601,7 +84601,7 @@
           "当前并非直接可申请",
           "Ambizione 将结束，2028 新计划规则尚未公布"
         ],
-        "deadlineDays": -38,
+        "deadlineDays": -39,
         "lifecycle": "ineligible"
       },
       {
@@ -85399,8 +85399,8 @@
       "status": "ok",
       "message": "1 candidates",
       "count": 1,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 357
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 264
     },
     {
       "id": "academic-positions",
@@ -85412,8 +85412,8 @@
       "status": "error",
       "message": "HTTP 403",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 82
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 76
     },
     {
       "id": "academic-transfer",
@@ -85425,8 +85425,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 955
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 701
     },
     {
       "id": "mathjobs",
@@ -85438,8 +85438,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 332
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 284
     },
     {
       "id": "academic-jobs-online",
@@ -85451,8 +85451,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 292
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 297
     },
     {
       "id": "jobs-ac-uk",
@@ -85464,8 +85464,8 @@
       "status": "ok",
       "message": "14 candidates",
       "count": 14,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 1865
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 1216
     },
     {
       "id": "polyu",
@@ -85477,8 +85477,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 3168
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 3358
     },
     {
       "id": "hku",
@@ -85490,8 +85490,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 1470
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 2009
     },
     {
       "id": "hkust-math",
@@ -85503,8 +85503,8 @@
       "status": "ok",
       "message": "3 candidates",
       "count": 3,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 837
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 841
     },
     {
       "id": "cuhk-math",
@@ -85516,8 +85516,8 @@
       "status": "ok",
       "message": "6 candidates",
       "count": 6,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 1679
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 1877
     },
     {
       "id": "nus",
@@ -85529,8 +85529,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 1495
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 1519
     },
     {
       "id": "ntu",
@@ -85542,8 +85542,8 @@
       "status": "error",
       "message": "HTTP 429",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 350
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 296
     },
     {
       "id": "astar",
@@ -85555,8 +85555,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 1397
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 1470
     },
     {
       "id": "chinapostdoctor",
@@ -85568,8 +85568,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 1373
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 1329
     },
     {
       "id": "gaoxiaojob",
@@ -85581,8 +85581,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 2482
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 1664
     },
     {
       "id": "microsoft-research",
@@ -85594,8 +85594,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 798
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 608
     },
     {
       "id": "google-research",
@@ -85607,8 +85607,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 204
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 175
     },
     {
       "id": "deepmind",
@@ -85620,8 +85620,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 279
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 309
     },
     {
       "id": "huawei-noah",
@@ -85633,8 +85633,8 @@
       "status": "error",
       "message": "fetch failed",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 1082
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 1062
     },
     {
       "id": "bytedance-seed",
@@ -85646,8 +85646,8 @@
       "status": "no_candidates",
       "message": "0 candidates",
       "count": 0,
-      "checkedAt": "2026-12-12T15:33:20.250Z",
-      "latencyMs": 655
+      "checkedAt": "2026-12-13T14:23:43.005Z",
+      "latencyMs": 2298
     }
   ],
   "reports": [
@@ -85678,10 +85678,10 @@
   ],
   "updates": {
     "windowDays": 7,
-    "generatedAt": "2026-12-12T15:33:41.612Z",
+    "generatedAt": "2026-12-13T14:24:04.826Z",
     "newCount": 3,
     "updatedCount": 0,
-    "expiredCount": 6,
+    "expiredCount": 5,
     "items": [
       {
         "id": "31db78815860ced7",
@@ -85786,19 +85786,6 @@
         "score": 43,
         "sourceUrl": "https://www.jobs.ac.uk/job/DTV745/chair-professor-professor-associate-professor-assistant-professor-department-of-applied-mathematics",
         "changedAt": "2026-12-08T11:50:33.258Z"
-      },
-      {
-        "id": "6b48e6a0eea03469",
-        "kind": "job",
-        "type": "expired",
-        "labelZh": "已失效/已截止",
-        "title": "MATHPOSTDOC",
-        "organization": "MathJobs.org",
-        "region": "Global",
-        "priority": "A",
-        "score": 88,
-        "sourceUrl": "https://www.mathjobs.org/jobs?joblst-416-29016=",
-        "changedAt": "2026-12-06T08:49:51.466Z"
       }
     ]
   },
@@ -85824,7 +85811,7 @@
         "trust": "official",
         "evergreen": true,
         "fieldRelevantSource": false,
-        "createdAt": "2026-12-12T15:33:20.250Z",
+        "createdAt": "2026-12-13T14:23:43.005Z",
         "id": "1411a9a5c5c5768d",
         "matchScore": 74,
         "priority": "B",
@@ -85837,11 +85824,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Europe · Fellowship · scientific computing / applied mathematics",
-        "updatedAt": "2026-12-12T15:33:20.250Z",
+        "updatedAt": "2026-12-13T14:23:43.005Z",
         "lifecycleStatus": "watchlist",
         "lifecycleLabelZh": "长期关注",
         "firstSeenAt": "2026-07-09T16:37:03.501Z",
-        "lastSeenAt": "2026-12-12T15:33:20.250Z",
+        "lastSeenAt": "2026-12-13T14:23:43.005Z",
         "lastChangedAt": "2026-07-09T16:37:03.501Z",
         "archivedAt": null,
         "stale": false,
@@ -85889,7 +85876,7 @@
         "trust": "official",
         "evergreen": true,
         "fieldRelevantSource": false,
-        "createdAt": "2026-12-12T15:33:20.250Z",
+        "createdAt": "2026-12-13T14:23:43.005Z",
         "id": "576a05e8b695f331",
         "matchScore": 64,
         "priority": "B",
@@ -85899,11 +85886,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Hong Kong · Fellowship",
-        "updatedAt": "2026-12-12T15:33:20.250Z",
+        "updatedAt": "2026-12-13T14:23:43.005Z",
         "lifecycleStatus": "watchlist",
         "lifecycleLabelZh": "长期关注",
         "firstSeenAt": "2026-07-09T16:37:03.501Z",
-        "lastSeenAt": "2026-12-12T15:33:20.250Z",
+        "lastSeenAt": "2026-12-13T14:23:43.005Z",
         "lastChangedAt": "2026-07-09T16:37:03.501Z",
         "archivedAt": null,
         "stale": false,
@@ -85951,7 +85938,7 @@
         "trust": "official",
         "evergreen": true,
         "fieldRelevantSource": false,
-        "createdAt": "2026-12-12T15:33:20.250Z",
+        "createdAt": "2026-12-13T14:23:43.005Z",
         "id": "bbac44b5da0bc36a",
         "matchScore": 64,
         "priority": "B",
@@ -85961,11 +85948,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Singapore · Fellowship",
-        "updatedAt": "2026-12-12T15:33:20.250Z",
+        "updatedAt": "2026-12-13T14:23:43.005Z",
         "lifecycleStatus": "watchlist",
         "lifecycleLabelZh": "长期关注",
         "firstSeenAt": "2026-07-09T16:37:03.501Z",
-        "lastSeenAt": "2026-12-12T15:33:20.250Z",
+        "lastSeenAt": "2026-12-13T14:23:43.005Z",
         "lastChangedAt": "2026-07-09T16:37:03.501Z",
         "archivedAt": null,
         "stale": false,
@@ -86012,7 +85999,7 @@
         "trust": "official",
         "evergreen": true,
         "fieldRelevantSource": false,
-        "createdAt": "2026-12-12T15:33:20.250Z",
+        "createdAt": "2026-12-13T14:23:43.005Z",
         "id": "e1e5047f5f87635e",
         "matchScore": 59,
         "priority": "C",
@@ -86022,11 +86009,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Europe · Fellowship",
-        "updatedAt": "2026-12-12T15:33:20.250Z",
+        "updatedAt": "2026-12-13T14:23:43.005Z",
         "lifecycleStatus": "watchlist",
         "lifecycleLabelZh": "长期关注",
         "firstSeenAt": "2026-07-09T16:37:03.501Z",
-        "lastSeenAt": "2026-12-12T15:33:20.250Z",
+        "lastSeenAt": "2026-12-13T14:23:43.005Z",
         "lastChangedAt": "2026-07-09T16:37:03.501Z",
         "archivedAt": null,
         "stale": false,
@@ -86081,7 +86068,7 @@
         "fieldRelevantSource": true,
         "status": "active",
         "trust": "official",
-        "fetchedAt": "2026-12-12T15:33:20.250Z",
+        "fetchedAt": "2026-12-13T14:23:43.005Z",
         "id": "590db377b3a38b8f",
         "matchScore": 55,
         "priority": "C",
@@ -86091,11 +86078,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Hong Kong · Fellowship",
-        "updatedAt": "2026-12-12T15:33:20.250Z",
+        "updatedAt": "2026-12-13T14:23:43.005Z",
         "lifecycleStatus": "active",
         "lifecycleLabelZh": "当前有效",
         "firstSeenAt": "2026-11-17T09:10:02.476Z",
-        "lastSeenAt": "2026-12-12T15:33:20.250Z",
+        "lastSeenAt": "2026-12-13T14:23:43.005Z",
         "lastChangedAt": "2026-11-17T09:10:02.476Z",
         "changeType": null,
         "archivedAt": null,
@@ -86148,7 +86135,7 @@
         "fieldRelevantSource": true,
         "status": "active",
         "trust": "official",
-        "fetchedAt": "2026-12-12T15:33:20.250Z",
+        "fetchedAt": "2026-12-13T14:23:43.005Z",
         "id": "90495fdf51b8a39a",
         "matchScore": 55,
         "priority": "C",
@@ -86158,11 +86145,11 @@
         "roleLabelZh": "Fellowship",
         "sourceTrustLabelZh": "官方源",
         "simpleReason": "Hong Kong · Fellowship",
-        "updatedAt": "2026-12-12T15:33:20.250Z",
+        "updatedAt": "2026-12-13T14:23:43.005Z",
         "lifecycleStatus": "active",
         "lifecycleLabelZh": "当前有效",
         "firstSeenAt": "2026-11-17T09:10:02.476Z",
-        "lastSeenAt": "2026-12-12T15:33:20.250Z",
+        "lastSeenAt": "2026-12-13T14:23:43.005Z",
         "lastChangedAt": "2026-11-17T09:10:02.476Z",
         "changeType": null,
         "archivedAt": null,
@@ -86218,7 +86205,7 @@
         "fieldRelevantSource": false,
         "status": "active",
         "trust": "academic_board",
-        "fetchedAt": "2026-12-12T15:33:20.250Z",
+        "fetchedAt": "2026-12-13T14:23:43.005Z",
         "id": "31db78815860ced7",
         "matchScore": 60,
         "priority": "B",
@@ -86230,11 +86217,11 @@
         "roleLabelZh": "大厂研究岗",
         "sourceTrustLabelZh": "权威平台",
         "simpleReason": "Europe · 大厂研究岗 · inventory",
-        "updatedAt": "2026-12-12T15:33:20.250Z",
+        "updatedAt": "2026-12-13T14:23:43.005Z",
         "lifecycleStatus": "active",
         "lifecycleLabelZh": "当前有效",
         "firstSeenAt": "2026-12-12T15:33:20.250Z",
-        "lastSeenAt": "2026-12-12T15:33:20.250Z",
+        "lastSeenAt": "2026-12-13T14:23:43.005Z",
         "lastChangedAt": "2026-12-12T15:33:20.250Z",
         "changeType": "new",
         "archivedAt": null,
