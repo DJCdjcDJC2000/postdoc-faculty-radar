@@ -2645,5 +2645,146 @@
     "caveatsZh": [
       "论文计数与招聘状态需以原始来源为准。"
     ]
+  },
+  "fr-inria-hadrien-hendrikx": {
+    "status": "deepseek",
+    "generatedAt": "2026-12-14T15:31:53.970Z",
+    "profileFingerprint": "e46692318b6a4e8e3db33f9586084a57f81913a644bad929bcbbbb5df81590a5",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "研究主线为分布式与去中心化优化及随机优化理论，涵盖加速去中心化有限和优化、方差缩减、网络拓扑作用、异步与隐私学习、Byzantine 鲁棒 gossip 及镜像下降，并延伸到生态与异质科学数据的机器学习应用。",
+    "methods": [
+      "stochastic optimization and uncertainty methods",
+      "distributed and federated optimization",
+      "mathematical optimization",
+      "variance reduction and accelerated methods",
+      "Byzantine-robust gossip analysis",
+      "differential privacy mechanisms for gradient descent"
+    ],
+    "applications": [
+      "decentralized and distributed learning",
+      "privacy-preserving gradient descent",
+      "ecology and heterogeneous scientific data (per public summary)"
+    ],
+    "careerPatternZh": "公开信息显示其博士阶段在 Bach 与 Massoulié 指导下研究加速去中心化有限和优化，随后在 EPFL 的 Jaggi 组从事博后研究，现为 Inria Grenoble 的 Tenured Research Scientist；时间线仅列出当前任职，未给出具体起止年份。",
+    "caveatsZh": [
+      "论文计数与招聘状态需以原始来源为准。"
+    ]
+  },
+  "ch-uzh-anastasiia-koloskova": {
+    "status": "deepseek",
+    "generatedAt": "2026-12-14T15:31:53.970Z",
+    "profileFingerprint": "dcb4c1be0e64d957579444b715bad9dd59759d21681d4801e973e9cc3f2414bd",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "研究主线围绕去中心化与联邦优化展开，涵盖通信压缩、去中心化 SGD、动态图拓扑与协作式学习，并延伸至异步联邦学习、梯度裁剪、差分隐私、机器遗忘及可部署的协作 AI。",
+    "methods": [
+      "distributed and federated optimization",
+      "mathematical optimization"
+    ],
+    "applications": [
+      "machine learning and data science",
+      "networked and distributed systems"
+    ],
+    "careerPatternZh": "公开信息显示其博士阶段以通信压缩、去中心化 SGD、动态图拓扑和协作式学习为主线，随后在 Stanford 从事博后研究，之后于 2025 年在苏黎世大学建立独立研究组并任 Tenure-track Assistant Professor；输入未提供更早的教育与任职细节。",
+    "caveatsZh": [
+      "论文计数与招聘状态需以原始来源为准。"
+    ]
+  },
+  "fr-inria-baptiste-goujaud": {
+    "status": "deepseek",
+    "generatedAt": "2026-12-14T15:31:53.970Z",
+    "profileFingerprint": "63c85ec6c0fbb8556e3b980f583997e846224aa491b8ce44b916462a414f3a23",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "研究主线围绕一阶优化方法的最坏情形分析与性能估计：博士阶段建立一阶优化的最坏情形分析、反例构造、重球法与周期步长等理论工具，并将性能估计问题自动化为 PEPit；INRIA 博后阶段进一步转向分布式学习、鲁棒性、隐私、扩散模型与神经网络几何。",
+    "methods": [
+      "first-order methods",
+      "distributed and federated optimization",
+      "mathematical optimization",
+      "performance estimation (PEPit)",
+      "optimal transport for neural network geometry"
+    ],
+    "applications": [
+      "distributed learning",
+      "robustness and privacy",
+      "diffusion models"
+    ],
+    "careerPatternZh": "公开信息显示其博士阶段由 Taylor 与 Dieuleveut 联合指导，获 IP Paris 最佳数学博士奖；此后在 Inria Saclay 任博士后研究员，为当前公开任职。",
+    "caveatsZh": [
+      "论文计数与招聘状态需以原始来源为准。"
+    ]
+  },
+  "fr-polytechnique-luiz-chamon": {
+    "status": "deepseek",
+    "generatedAt": "2026-12-14T15:31:53.970Z",
+    "profileFingerprint": "bb68c998a1d9f980b388be6794fa4d5c8e1051e6a52b7039521afdc8889d47d7",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "研究主线围绕约束优化与约束学习展开，涵盖非凸函数优化、约束统计学习、安全约束强化学习、约束采样以及微分方程学习，并延伸至控制与动力系统、图信号采样、稀疏模型、无线资源配置、图神经网络迁移性、等变网络与统计公平约束。",
+    "methods": [
+      "optimal-control methods",
+      "reinforcement learning",
+      "mathematical optimization",
+      "primal-dual Langevin Monte Carlo",
+      "constrained learning theory"
+    ],
+    "applications": [
+      "control and dynamical systems",
+      "constrained sampling",
+      "differential equation learning",
+      "graph signal processing",
+      "wireless resource allocation"
+    ],
+    "careerPatternZh": "公开信息显示其为Penn博士，曾任ELLIS-SimTech独立组长，2025年加入École Polytechnique任Tenure-track Assistant Professor并获Hi! PARIS chair及ANR JCJC；时间线仅列出当前任职，未提供更细的教育与博后起止信息。",
+    "caveatsZh": [
+      "论文计数与招聘状态需以原始来源为准。"
+    ]
+  },
+  "fr-inria-quentin-bertrand": {
+    "status": "deepseek",
+    "generatedAt": "2026-12-14T15:31:53.970Z",
+    "profileFingerprint": "adf8fd278ea6fb20745630b68122229e426e8cb6f1227a0561c08430f60c473e",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "研究主线围绕可微优化与双层优化，早期关注高维稀疏学习、坐标下降及超参数选择的隐式微分；博后阶段转向多智能体学习与生成模型自训练稳定性；进入 Inria 后聚焦扩散与流匹配泛化、自消费生成模型、合成数据及多智能体协作。",
+    "methods": [
+      "bilevel optimization",
+      "implicit differentiation",
+      "mathematical optimization",
+      "coordinate descent"
+    ],
+    "applications": [
+      "generative models",
+      "multi-agent learning",
+      "sparse learning",
+      "synthetic data"
+    ],
+    "careerPatternZh": "公开信息显示其为 Inria 博士、Mila 博后，2024 年获 Inria 永久研究员职位并成为 CIFAR Global Scholar，现任 Inria Lyon Tenured Research Scientist / CIFAR Global Scholar。",
+    "caveatsZh": [
+      "论文计数与招聘状态需以原始来源为准。"
+    ]
+  },
+  "fr-apple-pierre-ablin": {
+    "status": "deepseek",
+    "generatedAt": "2026-12-14T15:31:53.970Z",
+    "profileFingerprint": "7be861cfd42ca7cbe1ec46fb926151b2f6fcf10339021e9126aaf0922eaffd83",
+    "notice": "AI 辅助归纳，需回到公开证据核验",
+    "researchSummaryZh": "Pierre Ablin 的研究主线是快速与流形优化及其在机器学习中的应用：早期从脑信号处理、独立成分分析和正交流形拟牛顿法切入，随后研究自动微分、隐式微分、双层优化与黎曼优化，进入 Apple 后进一步将这些工具用于神经网络动力学、最优传输、长序列训练和大模型训练分布优化。",
+    "methods": [
+      "Riemannian and manifold optimization",
+      "mathematical optimization",
+      "automatic and implicit differentiation",
+      "bilevel and stochastic optimization"
+    ],
+    "applications": [
+      "signal processing, imaging, and inverse problems",
+      "neural network dynamics",
+      "optimal transport",
+      "long-sequence and large-model training"
+    ],
+    "careerPatternZh": "公开信息显示其为 Inria 博士、ENS Peyré 博后、前 CNRS 研究员，现为 Apple Machine Learning Research（巴黎）的 Machine Learning Researcher，并联合指导学生；timeline 中仅列出当前任职，未给出各阶段起止时间。",
+    "caveatsZh": [
+      "publicationMetrics 的 worksCount=5 仅为本次逐条核验的代表作下界，作者主页列出约三十篇成果且提示 Google Scholar 更新更快，不能视为完整发表总数。",
+      "topVenueCountsLowerBound 仅统计已核验代表作中可识别的核心 venue，是保守下限。",
+      "timeline 仅含当前职位，教育、博后与 CNRS 任职信息来自研究摘要，缺少公开起止时间。",
+      "recruitmentSignals 明确为 no_public_signal，不将 Apple 通用岗位归因于个人招聘。",
+      "methods 与 applications 字段由公开研究领域标签推导，非逐项核验的完整清单。"
+    ]
   }
 }

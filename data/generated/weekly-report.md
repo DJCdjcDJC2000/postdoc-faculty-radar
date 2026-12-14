@@ -1,23 +1,24 @@
-# 职业雷达周报 · 2026-12-07
+# 职业雷达周报 · 2026-12-14
 
-- 本周新增：2
+- 本周新增：1
 - 本周更新：0
-- 本周失效：5
+- 本周失效：7
 - A/B 高匹配：4
 - 30 天内截止：1
 - 学术候选池：132
-- 完整公开档案：125
+- 完整公开档案：124
 - 导师组 / 青年学者：52 / 84
 
 ## 本周变化
 
-- **已失效/已截止** [MATHPOSTDOC](https://www.mathjobs.org/jobs?joblst-416-29016=) · MathJobs.org · Global · A 88
-- **已失效/已截止** [PhD Studentship: Advanced Turbulence Modelling and Multiphysics Coupling for Whole-Engine Simulation](https://www.jobs.ac.uk/job/DTV081/phd-studentship-advanced-turbulence-modelling-and-multiphysics-coupling-for-whole-engine-simulation) · jobs.ac.uk Mathematics · United Kingdom · C 53
-- **本周新增** [Research Fellow in Traffic Simulation and Digital Twins](https://www.jobs.ac.uk/job/DTV844/research-fellow-in-traffic-simulation-and-digital-twins) · jobs.ac.uk Mathematics · United Kingdom · C 50
-- **本周新增** [Chair Professor / Professor / Associate Professor / Assistant Professor, Department of Applied Mathematics](https://www.jobs.ac.uk/job/DTV745/chair-professor-professor-associate-professor-assistant-professor-department-of-applied-mathematics) · jobs.ac.uk Mathematics · United Kingdom · C 43
-- **已失效/已截止** [Future Leaders Fellowship - UKRI (Round 12)](https://www.jobs.ac.uk/job/DTU786/future-leaders-fellowship-ukri-round-12) · jobs.ac.uk Mathematics · United Kingdom · C 43
-- **已失效/已截止** [Research Fellow](https://www.jobs.ac.uk/job/DTU471/research-fellow) · jobs.ac.uk Mathematics · United Kingdom · C 50
-- **已失效/已截止** [SSFPOSTDOC26](https://www.mathjobs.org/jobs?joblst-481-28871=) · MathJobs.org · Global · B 64
+- **已失效/已截止** [Researcher in Forest Inventory and Remote Sensing](https://euraxess.ec.europa.eu/jobs/487075) · EURAXESS Jobs · Europe · B 60
+- **已失效/已截止** [Research Associate in the Physics of Learning (Fixed Term)](https://www.jobs.ac.uk/job/DTX846/research-associate-in-the-physics-of-learning-fixed-term) · jobs.ac.uk Mathematics · United Kingdom · C 50
+- **已失效/已截止** [FELLOWSHIP](https://www.mathjobs.org/jobs?joblst-1070-29495=) · MathJobs.org · Global · C 58
+- **本周新增** [Postdoctoral Research Associate in the Mathematical and Computational Foundations of Artificial Intelligence](https://www.jobs.ac.uk/job/DTY010/postdoctoral-research-associate-in-the-mathematical-and-computational-foundations-of-artificial-intelligence) · jobs.ac.uk Mathematics · United Kingdom · C 48
+- **已失效/已截止** [MSCA COFUND ADAPTMIF– Fellowship](https://www.jobs.ac.uk/job/DTX438/msca-cofund-adaptmif-fellowship) · jobs.ac.uk Mathematics · United Kingdom · C 43
+- **已失效/已截止** [Post-Doctoral Research Associate in Optimisation for Machine Learning](https://www.jobs.ac.uk/job/DTX381/post-doctoral-research-associate-in-optimisation-for-machine-learning) · jobs.ac.uk Mathematics · United Kingdom · C 49
+- **已失效/已截止** [Research Fellow in Traffic Simulation and Digital Twins](https://www.jobs.ac.uk/job/DTV844/research-fellow-in-traffic-simulation-and-digital-twins) · jobs.ac.uk Mathematics · United Kingdom · C 50
+- **已失效/已截止** [Chair Professor / Professor / Associate Professor / Assistant Professor, Department of Applied Mathematics](https://www.jobs.ac.uk/job/DTV745/chair-professor-professor-associate-professor-assistant-professor-department-of-applied-mathematics) · jobs.ac.uk Mathematics · United Kingdom · C 43
 
 ## 学术人物建设
 
@@ -40,8 +41,7 @@
 
 ## 数据源状态
 
-- 正常或有结果：4/20
-- 抓取失败：EURAXESS Jobs · The operation was aborted due to timeout
+- 正常或有结果：5/20
 - 抓取失败：Academic Positions · HTTP 403
 - 抓取失败：NTU Careers · HTTP 429
 - 抓取失败：Huawei Noah's Ark Lab · fetch failed
